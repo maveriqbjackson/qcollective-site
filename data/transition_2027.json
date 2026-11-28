@@ -1,6 +1,6 @@
 {
  "note": "Who is leaving office after the 2026 election, and when the handover happens. Built from called races only. Races still being counted are listed under 'pending' and are not marked as leaving until they are called.",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "dates": {
   "legislature_last_day": "2027-01-12",
   "legislature_sworn_in": "2027-01-11",
@@ -17,7 +17,7 @@
   {"id": "23996", "name": "Scott Bottoms", "chamber": "State House", "district": "15", "successor": "Jeff Livingston"},
   {"id": "26061", "name": "Rebecca Keltie", "chamber": "State House", "district": "16", "successor": "Stephanie Vigil"},
   {"id": "22233", "name": "Dan Woog", "chamber": "State House", "district": "19", "successor": "Jillaire McMillan"},
-  {"id": "22222", "name": "Mary Bradfield", "chamber": "State House", "district": "21", "successor": "Still being counted"},
+  {"id": "22222", "name": "Mary Bradfield", "chamber": "State House", "district": "21", "successor": "Michelle Tweed"},
   {"id": "20148", "name": "Monica Duran", "chamber": "State House", "district": "23", "successor": "Alexis Hoffkling", "next": "Elected to State Senate District 22"},
   {"id": "20142", "name": "Brianna Titone", "chamber": "State House", "district": "27", "successor": "Danielle Varda"},
   {"id": "23967", "name": "Sheila Lieder", "chamber": "State House", "district": "28", "successor": "David Rein", "next": "Elected to State Senate District 20"},
@@ -37,9 +37,7 @@
   {"id": "20031", "name": "Robert Rodriguez", "chamber": "State Senate", "district": "32", "successor": "Emily Sirota"},
   {"id": "20029", "name": "Julie Gonzales", "chamber": "State Senate", "district": "34", "successor": "Chela Garcia Irlando"}
  ],
- "pending": [
-  {"id": "23957", "name": "Ken DeGraaf", "chamber": "State House", "district": "22", "standing": "Leading"}
- ],
+ "pending": [],
  "statewide": [
   {"office": "Governor", "outgoing": "Jared Polis", "incoming": "Phil Weiser", "party": "D", "takes_office": "2027-01-12"},
   {"office": "Lt. Governor", "outgoing": "Dianne Primavera", "incoming": "Lesley Dahlkemper", "party": "D", "takes_office": "2027-01-12"},

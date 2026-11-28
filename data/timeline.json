@@ -272,6 +272,14 @@
    "summary": "The Secretary of State certified Colorado's 2026 general election on Nov. 27, ahead of the Nov. 30 deadline, so the results are official and final. No race we track was close enough for a mandatory recount, and there were no recounts in state legislative races. Jeff Livingston (D) won House District 15 by 551 votes, the closest legislative race."
   },
   {
+   "id": "co-house-final-2026",
+   "date": "2026-11-28",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Every Colorado state House seat is decided",
+   "summary": "After certification, Michelle Tweed (D) won House District 21, a pickup, and Rep. Ken DeGraaf (R) held District 22. Democrats will hold the state House 49 to 16."
+  },
+  {
    "id": "congress-2027",
    "date": "2027-01-03",
    "precision": "day",
