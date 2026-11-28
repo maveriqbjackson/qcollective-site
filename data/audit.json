@@ -3429,6 +3429,51 @@
      }
     ]
    }
+  },
+  {
+   "ts": "November 28, 2026 at 11:58 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "347ccf4",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/347ccf4",
+   "note": "Election results update: the last two Colorado state House races are decided after certification, so Districts 21 and 22 are now marked won and the state House tally is 49 D to 16 R.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Colorado election results",
+      "url": "election-2026.html",
+      "what": "Marked State House District 21 won for Michelle Tweed (D), a pickup, from MultiState and Poliwave after certification.",
+      "before": "Michelle Tweed (D) leads Brenda Miller (R) by 536 votes, 51.1% to 48.9% (Counting)",
+      "after": "Michelle Tweed (D), 51.1%, flipped from Republican, over Brenda Miller (R), 48.9% (Won)"
+     },
+     {
+      "page": "Colorado election results",
+      "url": "election-2026.html",
+      "what": "Marked State House District 22 won for Rep. Ken DeGraaf (R), a hold, from MultiState and Poliwave after certification.",
+      "before": "Ken DeGraaf (R) leads Michael Pierson (D) by 872 votes, 51.1% to 48.9% (Counting)",
+      "after": "Ken DeGraaf (R), 51.1%, over Michael Pierson (D), 48.9% (Won)"
+     },
+     {
+      "page": "Colorado election results",
+      "url": "election-2026.html",
+      "what": "Moved the State House tally card to every seat decided and rewrote the \"Now\" row and the legislative sources line.",
+      "before": "48 D, 15 R, with 2 still counting",
+      "after": "49 D, 16 R, every seat decided"
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "Added a Nov. 28 entry saying every Colorado state House seat is decided."
+     },
+     {
+      "page": "Past Officials",
+      "url": "past-officials.html",
+      "what": "Filled in Michelle Tweed as Mary Bradfield's successor in House District 21 and removed Ken DeGraaf from the races still pending."
+     }
+    ]
+   }
   }
  ]
 }
