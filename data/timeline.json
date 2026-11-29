@@ -583,6 +583,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "connecticut-certified-2026",
+   "date": "2026-11-25",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Connecticut certifies its results",
+   "summary": "Connecticut completed its official canvass of the 2026 congressional and legislative results on Nov. 25. The Secretary of the State, Treasurer and Comptroller declared the winners duly elected.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
