@@ -3505,6 +3505,37 @@
      }
     ]
    }
+  },
+  {
+   "ts": "November 29, 2026 at 11:44 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "0c9700f",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/0c9700f",
+   "note": "Election results update: Connecticut is now listed among the states that have certified their 2026 results, and the results pages' as of dates moved to Nov. 29. No race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "Added Connecticut (official canvass completed Nov. 25, per the Secretary of the State) to the certified states in the House note, added the source and moved the as of lines to Sunday, Nov. 29.",
+      "before": "Idaho, New Mexico and North Carolina (all Nov. 24), Iowa (reported Nov. 25) and Colorado (Nov. 27) have also certified",
+      "after": "Idaho, New Mexico and North Carolina (all Nov. 24), Connecticut (Nov. 25), Iowa (reported Nov. 25) and Colorado (Nov. 27) have also certified"
+     },
+     {
+      "page": "Colorado election results",
+      "url": "election-2026.html",
+      "what": "Added Connecticut to the certified states in the \"Now\" row, added the source and moved the as of line to Sunday, Nov. 29."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "Added a Nov. 25 entry for Connecticut's certification."
+     }
+    ]
+   }
   }
  ]
 }
