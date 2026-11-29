@@ -3474,6 +3474,37 @@
      }
     ]
    }
+  },
+  {
+   "ts": "November 28, 2026 at 5:45 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "c499613",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/c499613",
+   "note": "Election results update: Utah is now listed among the states that have certified their 2026 results, and the results pages' as of dates moved to Nov. 28. No race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "Added Utah (certified Nov. 23 by the state Board of Canvassers) to the certified states in the House note and added the source.",
+      "before": "Michigan (Nov. 23), Idaho, New Mexico and North Carolina (all Nov. 24) Iowa (reported Nov. 25)",
+      "after": "Michigan and Utah (both Nov. 23), Idaho, New Mexico and North Carolina (all Nov. 24), Iowa (reported Nov. 25)"
+     },
+     {
+      "page": "Colorado election results",
+      "url": "election-2026.html",
+      "what": "Added Utah to the certified states in the \"Now\" row, added the source and moved the as of line to Saturday, Nov. 28."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "Added a Nov. 23 entry for Utah's certification."
+     }
+    ]
+   }
   }
  ]
 }
