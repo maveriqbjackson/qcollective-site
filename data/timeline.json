@@ -569,6 +569,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "utah-certified-2026",
+   "date": "2026-11-23",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Utah certifies its results",
+   "summary": "Utah's state Board of Canvassers certified the 2026 general election results on Nov. 23. Ben McAdams (D) won the newly drawn 1st congressional district, and Republican Reps. Celeste Maloy, Mike Kennedy and Blake Moore return to Congress.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
