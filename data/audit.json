@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "November 27, 2026 at 11:58 AM MST",
+ "updated": "November 29, 2026 at 5:41 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -3535,6 +3535,37 @@
       "what": "Added a Nov. 25 entry for Connecticut's certification."
      }
     ]
+   }
+  },
+  {
+   "ts": "November 29, 2026 at 5:41 PM MST",
+   "run_type": "scheduled",
+   "engine_version": "v7.0",
+   "git_sha": "4710e29",
+   "run_id": "46330409646",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/actions/runs/46330409646",
+   "states": {
+    "CO": {
+     "legiscan": {
+      "status": "unchanged",
+      "dataset_hash": "624c60ad0a8adfd03250961b83a0042d",
+      "dataset_date": "2026-08-09"
+     },
+     "counts": {
+      "legislators": 100,
+      "champions": 7,
+      "executive_scored": 1,
+      "judicial_scored": 6
+     },
+     "changes": {
+      "legislators": [],
+      "executive": [],
+      "judicial": [],
+      "added": [],
+      "removed": []
+     },
+     "summary": "legislator scores unchanged."
+    }
    }
   }
  ]
