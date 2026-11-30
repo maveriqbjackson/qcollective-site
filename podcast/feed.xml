@@ -16,7 +16,29 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 29 Nov 2026 17:43:04 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:31:15 -0700</lastBuildDate>
+    <item>
+      <title>Thanksgiving weekend: how the holiday came to be, and our AI rules scorecard</title>
+      <description>A Thanksgiving weekend episode. How the holiday actually came about, from the 1621 harvest at Plymouth to the 1941 law that fixed the date, a few real things worth being thankful for, and the scorecard we owed you on Colorado&#x27;s new AI decision rules.</description>
+      <itunes:summary>A Thanksgiving weekend episode. How the holiday actually came about, from the 1621 harvest at Plymouth to the 1941 law that fixed the date, a few real things worth being thankful for, and the scorecard we owed you on Colorado&#x27;s new AI decision rules.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#thu-2026-11-29</link>
+      <guid isPermaLink="false">theqcollective-powerback-thu-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 18:31:15 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/podcast/episodes/thu-2026-11-29.mp3" length="152805" type="audio/mpeg"/>
+      <itunes:duration>0:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <category>Thursday with Mav</category>
+      <category>Thanksgiving</category>
+      <category>History</category>
+      <category>AI</category>
+      <category>Consumer rights</category>
+      <category>Our filings</category>
+      <itunes:image href="https://theqcollective.org/podcast/cover-thursday.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/thu-2026-11-29.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Week of November 29, 2026</title>
       <description>This week on Power Back Weekly: the headline; champion spotlight; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
