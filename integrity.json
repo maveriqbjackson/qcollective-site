@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29 18:46 UTC",
- "commit": "4873777",
+ "generated": "2026-11-30 16:13 UTC",
+ "commit": "c5bbd26",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -124,8 +124,8 @@
    "bytes": 22830
   },
   "/data/audit.json": {
-   "sha256": "854cf4f4972c68a1ddad0fb9455ecdfd98c5d8ad7977f08a5c94bb989e780bd9",
-   "bytes": 126608
+   "sha256": "30c7aa110e4c0785208ad0ec6eb14ff4ee446b3e58c37da424dffbfd53cbc4d5",
+   "bytes": 128440
   },
   "/data/canary_reminder_state.json": {
    "sha256": "51d2af7ed4f551b6ecfeded49c0c237dad0f70d2442fc17e958eefb0d8eef1a8",
@@ -144,11 +144,11 @@
    "bytes": 4990
   },
   "/data/health.json": {
-   "sha256": "68459b3ced536a2ce9f3bcff3d0fb814d17102317e9a7e4d9df5d33dc63da800",
+   "sha256": "2590116e424fdf34eda934390ea6ac70990d6a2c215f4ab5fe956978cbe06031",
    "bytes": 187
   },
   "/data/index.json": {
-   "sha256": "a58c481f1cdeb0ebfbca035b32c0e896951b1c156c15658b110b0f8fcc16027c",
+   "sha256": "903222ae4045cc40d48426f5ac6b7ea2069d0e09fe9575a75865c730a88d6366",
    "bytes": 131
   },
   "/data/judicial.json": {
@@ -172,7 +172,7 @@
    "bytes": 266
   },
   "/data/sunday_state.json": {
-   "sha256": "050789beb4ffa1dd1dfc5ee6b5459c64ddb3ee33db3809c189e9eebb7c058c70",
+   "sha256": "b351491080a91cdb37b95a0ab037231b9ea7a34dee4c4ba701fed81fc5d6b692",
    "bytes": 21300
   },
   "/data/timeline.json": {
@@ -256,12 +256,16 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "8c0c5e34f803481b0a44badfe29aa076a542852995b7b0c172b994bfb9d6dfd4",
-   "bytes": 18406
+   "sha256": "ac5f4b0894028eb10e92f176e3beb422a047fcac162ef66f6833abdfa34d5916",
+   "bytes": 18971
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "b27a6c489c7fdb0b874a7adc638f01ae69c406ddc0ad1b99566507630a5c9895",
    "bytes": 8657
+  },
+  "/notes/pbw-thu-2026-11-29.html": {
+   "sha256": "9a1df8bbdb249b48b996f14c36b270eb7ff8a47055190cc4709ec1f18405d860",
+   "bytes": 12792
   },
   "/notes/pbw-trailer-2026-11-15.html": {
    "sha256": "ae34e891cbec2b78f6183b70e4fc7616b31d94c962a258f19d93ef090da483ca",
@@ -274,6 +278,10 @@
   "/notes/pbw-weekly-2026-11-22.html": {
    "sha256": "0b9808353a236d15866bc8fac5e8f72df1dcddd562fc60d8c549dc601be63b46",
    "bytes": 6798
+  },
+  "/notes/pbw-weekly-2026-11-29.html": {
+   "sha256": "aaa1a8ad8b74faf5dc88d64eb35cd9b1885c123b102f766f5ce6771fe2ee23f3",
+   "bytes": 7203
   },
   "/official.html": {
    "sha256": "cf3164f2b26b1204c337fa10f00921819a686378ad4a165b76130bb6b579f1d3",
@@ -288,12 +296,12 @@
    "bytes": 27790
   },
   "/podcast/episodes.json": {
-   "sha256": "f3507d4fba483628d175b9474370aca2beacaec9a63d00327d688a27b0cd8920",
-   "bytes": 10970
+   "sha256": "1916eb886469247f03569e1d0af0f3c7571cd903e1952a575ab3137125ce7932",
+   "bytes": 22202
   },
   "/podcast/feed.xml": {
-   "sha256": "6b0df113bc92c29c67d972f1c66b14513f4c44a34960d863df76eb8fd64b9802",
-   "bytes": 8124
+   "sha256": "a651776e5f50bbcfe308ba8d2972e67552da3fb1d6b0d6677f1a3719327c3bbb",
+   "bytes": 11104
   },
   "/privacy.html": {
    "sha256": "f2b4f6f4de1923aac92ddbcca2cadbcf7f107f96fe124cc4c834fd964652d0be",
