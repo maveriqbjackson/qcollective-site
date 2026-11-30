@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "November 29, 2026 at 5:41 PM MST",
+ "updated": "November 30, 2026 at 9:55 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -3566,6 +3566,25 @@
      },
      "summary": "legislator scores unchanged."
     }
+   }
+  },
+  {
+   "ts": "November 30, 2026 at 9:55 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "58b6cb6",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/58b6cb6",
+   "note": "Podcast publishing safeguards. The Nov. 29 Power Back Weekly episode went out with a 13-second recording instead of the full episode. The publisher now holds any recording far shorter than its script until Mav records it again or confirms it, and when a live episode is recorded again, the new audio replaces the old under the same episode, number and page. No scores or episode text changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Podcast publisher (behind the scenes)",
+      "url": "podcast_thursday.py",
+      "what": "Recordings under a third of the script's read-aloud time (or under 45 seconds) wait instead of posting. A re-recorded live episode gets its new audio, a new file name so podcast apps fetch it, and new captions; no new listener email."
+     }
+    ]
    }
   }
  ]
