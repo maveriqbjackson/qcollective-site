@@ -597,6 +597,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "mn1-recount-90pct-2026",
+   "date": "2026-12-02",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Minnesota 1st recount nearly done",
+   "summary": "Minnesota's hand recount of the 1st congressional district was about 90% complete on the evening of Dec. 2, with Jake Johnson (D) still ahead of Rep. Brad Finstad (R). The state board meets Dec. 8 to rule on 141 challenged ballots and certify the result. Arizona (Nov. 23) and Nebraska (Nov. 30) have also certified their 2026 results.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
