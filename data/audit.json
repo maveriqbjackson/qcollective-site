@@ -3586,6 +3586,39 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 3, 2026 at 11:45 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "a9ac634",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/a9ac634",
+   "note": "Election results update: Minnesota's 1st district recount was about 90% done on Dec. 2 with Jake Johnson (D) still ahead, and Arizona and Nebraska are now listed among the states that have certified; no race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "As of line moved to Dec. 3; the U.S. House card and the What we're watching Now row now give Minnesota's 1st recount progress; Arizona and Nebraska added to the certified list.",
+      "before": "Minnesota's 1st, the last uncalled race outside Louisiana, goes to a recount from Nov. 30.",
+      "after": "Minnesota's 1st, the last uncalled race outside Louisiana, is in a hand recount that was about 90% done on the evening of Dec. 2, with Jake Johnson (D) still ahead; the state board meets Dec. 8 to rule on challenged ballots and certify the result."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "As of lines moved to Dec. 3; Minnesota's 1st recount progress added to the House paragraph; Arizona (Nov. 23) and Nebraska (Nov. 30) added to the certified states in the House note.",
+      "before": "a hand count in all 21 counties starts Nov. 30, results are expected by Dec. 3, and the board is scheduled to certify the recount on Dec. 8.",
+      "after": "a hand count in all 21 counties began Nov. 30. As of 8:21 p.m. Central time on Wednesday, Dec. 2, about 90% of ballots had been recounted (658 of 750 precincts), Johnson had 149,441 votes to Finstad's 145,521 in the precincts recounted so far, and the recount had moved each candidate's total by fewer than 100 votes. The campaigns have challenged 141 ballots, and the board meets Tuesday, Dec. 8, to rule on them and certify the result."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: Minnesota 1st recount nearly done (Dec. 2)."
+     }
+    ]
+   }
   }
  ]
 }
