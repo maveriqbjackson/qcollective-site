@@ -625,6 +625,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "mn1-called-2026",
+   "date": "2026-12-03",
+   "precision": "day",
+   "kind": "watch",
+   "title": "AP calls Minnesota 1st for Johnson",
+   "summary": "After the hand recount finished, AP called Minnesota's 1st congressional district for Jake Johnson (D) over Rep. Brad Finstad (R) on Dec. 3, a Democratic pickup, with Johnson 317 votes ahead in the unofficial recount totals. That puts Democrats at 260 House seats, with two Louisiana runoffs left on Dec. 12. Kansas certified its results Dec. 1.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
