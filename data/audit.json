@@ -3619,6 +3619,39 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 3, 2026 at 5:50 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "3f5fa30",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/3f5fa30",
+   "note": "Election results update: Minnesota's 1st district hand recount finished on Dec. 3 with Jake Johnson (D) ahead of Rep. Brad Finstad (R) by 317 votes in unofficial totals; the race stays uncalled until the state board certifies on Dec. 8.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "The U.S. House card and the What we're watching Now row now give the finished Minnesota 1st recount totals; sources updated.",
+      "before": "Minnesota's 1st, the last uncalled race outside Louisiana, is in a hand recount that was about 90% done on the evening of Dec. 2, with Jake Johnson (D) still ahead; the state board meets Dec. 8 to rule on challenged ballots and certify the result.",
+      "after": "Minnesota's 1st, the last uncalled race outside Louisiana, finished its hand recount on Dec. 3 with Jake Johnson (D) still ahead, by 317 votes in the unofficial recount totals; the state board meets Dec. 8 to rule on challenged ballots and certify the result."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "Minnesota 1st recount result added to the House paragraph; sources updated.",
+      "before": "As of 8:21 p.m. Central time on Wednesday, Dec. 2, about 90% of ballots had been recounted (658 of 750 precincts), Johnson had 149,441 votes to Finstad's 145,521 in the precincts recounted so far, and the recount had moved each candidate's total by fewer than 100 votes. The campaigns have challenged 141 ballots, and the board meets Tuesday, Dec. 8, to rule on them and certify the result.",
+      "after": "The Secretary of State reports 100% of ballots recounted: in the unofficial recount totals Johnson has 163,154 votes (49.58%) to Finstad's 162,837 (49.49%), a 317-vote lead, down from 324. Finstad had not conceded as of Thursday evening. The campaigns challenged about 150 ballots, and the board meets Tuesday, Dec. 8, to rule on them and certify the result."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: Minnesota 1st recount finished (Dec. 3)."
+     }
+    ]
+   }
   }
  ]
 }
