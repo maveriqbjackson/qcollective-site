@@ -3652,6 +3652,39 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 4, 2026 at 11:55 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "36570d1",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/36570d1",
+   "note": "Election results update: AP called Minnesota's 1st district for Jake Johnson (D) over Rep. Brad Finstad (R) on Dec. 3 after the hand recount, a Democratic pickup that puts Democrats at 260 House seats with two Louisiana runoffs left; Kansas's Dec. 1 certification was also added.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "U.S. House tally card moved from 259 to 260 Democratic seats with 2 uncalled; the What we're watching Now row records the Minnesota 1st call and Kansas certification; as-of line moved to Dec. 4; sources updated.",
+      "before": "In the U.S. House, 3 races are still uncalled: Minnesota's 1st, where Jake Johnson (D) leads Rep. Brad Finstad (R) by 324 votes in the certified count, and two Louisiana runoffs on Dec. 12. ... Until then we still show the race as uncalled.",
+      "after": "In the U.S. House, AP called Minnesota's 1st for Jake Johnson (D) over Rep. Brad Finstad (R) on Thursday, Dec. 3, after the hand recount, which began Nov. 30, finished that day. ... It is a pickup from Republicans. ... That leaves 2 House races uncalled, both Louisiana runoffs on Dec. 12."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "Minnesota 1st added as a House flip to Democrats (53 flips: 50 D, 3 R); House paragraph, House note and as-of line updated to 260 D, 173 R, 2 uncalled; sources updated.",
+      "before": "Still uncalled: Minnesota's 1st, where Jake Johnson (D) leads Rep. Brad Finstad (R) by 324 votes, and Louisiana's 5th and 6th, which go to a Dec. 12 runoff.",
+      "after": "As of Thursday, Dec. 3, Democrats had won 260 seats, Republicans 173, and 2 were still uncalled, per AP: Louisiana's 5th and 6th, which go to a Dec. 12 runoff. The newest call is Minnesota's 1st, which AP called for Jake Johnson (D) over Rep. Brad Finstad (R) on Thursday, Dec. 3, after the hand recount finished. It is a Democratic pickup."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: AP calls Minnesota 1st for Johnson (Dec. 3)."
+     }
+    ]
+   }
   }
  ]
 }
