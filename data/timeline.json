@@ -611,6 +611,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "mn1-recount-done-2026",
+   "date": "2026-12-03",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Minnesota 1st recount finished",
+   "summary": "Minnesota's hand recount of the 1st congressional district finished on Dec. 3. In the unofficial recount totals Jake Johnson (D) leads Rep. Brad Finstad (R) by 317 votes, 163,154 to 162,837. The State Canvassing Board meets Dec. 8 to rule on challenged ballots and certify the result.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
