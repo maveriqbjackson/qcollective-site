@@ -653,6 +653,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "oh-certified-2026",
+   "date": "2026-12-04",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Ohio certifies its results",
+   "summary": "Ohio's Secretary of State certified the state's Nov. 3 general election results on Dec. 4, the deadline set by state law, so its statewide and federal results are now final.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
-]
+ ]
 }
