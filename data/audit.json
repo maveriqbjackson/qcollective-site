@@ -3685,6 +3685,39 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 4, 2026 at 5:55 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "9c1efa3",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/9c1efa3",
+   "note": "Election results update: Washington certified its Nov. 3 results on Dec. 3, so it now appears among the states that have certified; no race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "What we're watching Now row adds Washington to the states that have certified; sources updated.",
+      "before": "Arizona (Nov. 23), Nebraska (Nov. 30) and Kansas (Dec. 1) have certified their results.",
+      "after": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1) and Washington (Dec. 3) have certified their results."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "House note adds Kansas and Washington to the certified states and notes the finished Minnesota 1st recount; sources updated.",
+      "before": "Arizona (Nov. 23) and Nebraska (Nov. 30) have also certified; we'll add their full counts once we confirm each seat. Minnesota's 1st is still being recounted.",
+      "after": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1) and Washington (Dec. 3) have also certified; we'll add their full counts once we confirm each seat. Minnesota's 1st finished its hand recount Dec. 3, and the State Canvassing Board meets Dec. 8 to certify it."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: Washington certifies its results (Dec. 3)."
+     }
+    ]
+   }
   }
  ]
 }
