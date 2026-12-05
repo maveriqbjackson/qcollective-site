@@ -3718,6 +3718,39 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 5, 2026 at 11:44 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "d1df7a7",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/d1df7a7",
+   "note": "Election results update: Ohio certified its Nov. 3 results on Dec. 4, so it now appears among the states that have certified; no race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "What we're watching Now row adds Ohio to the states that have certified; as-of line moved to Dec. 5; sources updated.",
+      "before": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1) and Washington (Dec. 3) have certified their results.",
+      "after": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1), Washington (Dec. 3) and Ohio (Dec. 4) have certified their results."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "House note adds Ohio to the certified states; as-of line moved to Dec. 5; sources updated.",
+      "before": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1) and Washington (Dec. 3) have also certified; we'll add their full counts once we confirm each seat.",
+      "after": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1), Washington (Dec. 3) and Ohio (Dec. 4) have also certified; we'll add their full counts once we confirm each seat."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: Ohio certifies its results (Dec. 4)."
+     }
+    ]
+   }
   }
  ]
 }
