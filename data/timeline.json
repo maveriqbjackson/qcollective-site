@@ -639,6 +639,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "wa-certified-2026",
+   "date": "2026-12-03",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Washington certifies its results",
+   "summary": "Washington's Secretary of State certified the state's Nov. 3 general election results on Dec. 3, so its results are now final. Over 3.2 million ballots were cast, just under 63% of registered voters.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
- ]
+]
 }
