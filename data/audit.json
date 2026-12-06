@@ -3751,6 +3751,39 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 5, 2026 at 6:05 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "9209f49",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/9209f49",
+   "note": "Election results update: Maryland certified its Nov. 3 results by Dec. 3, so it now appears among the states that have certified; no race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "What we're watching Now row adds Maryland to the states that have certified; sources updated.",
+      "before": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1), Washington (Dec. 3) and Ohio (Dec. 4) have certified their results.",
+      "after": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1), Washington (Dec. 3), Ohio (Dec. 4) and Maryland (by Dec. 3) have certified their results."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "House note adds Maryland to the certified states; sources updated.",
+      "before": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1), Washington (Dec. 3) and Ohio (Dec. 4) have also certified; we'll add their full counts once we confirm each seat.",
+      "after": "Arizona (Nov. 23), Nebraska (Nov. 30), Kansas (Dec. 1), Washington (Dec. 3), Ohio (Dec. 4) and Maryland (by Dec. 3) have also certified; we'll add their full counts once we confirm each seat."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: Maryland certifies its results (by Dec. 3)."
+     }
+    ]
+   }
   }
  ]
 }
