@@ -667,6 +667,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "md-certified-2026",
+   "date": "2026-12-03",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Maryland certifies its results",
+   "summary": "Maryland's Board of State Canvassers certified the state's Nov. 3 general election results for federal and statewide offices by Dec. 3, the deadline set by state law, so its results are now final. Reports differ on the exact day.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
