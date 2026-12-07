@@ -16,7 +16,23 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 29 Nov 2026 18:31:15 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:35:05 -0700</lastBuildDate>
+    <item>
+      <title>Week of December 6, 2026</title>
+      <description>This week on Power Back Weekly: the headline; a law you may have missed; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
+      <itunes:summary>This week on Power Back Weekly: the headline; a law you may have missed; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#weekly-2026-12-06</link>
+      <guid isPermaLink="false">theqcollective-powerback-weekly-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 17:35:05 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/audio/sunday/2026-12-06.mp3" length="2172235" type="audio/mpeg"/>
+      <itunes:duration>3:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <category>Sunday recap</category>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/weekly-2026-12-06.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Thanksgiving weekend: how the holiday came to be, and our AI rules scorecard</title>
       <description>A Thanksgiving weekend episode. How the holiday actually came about, from the 1621 harvest at Plymouth to the 1941 law that fixed the date, a few real things worth being thankful for, and the scorecard we owed you on Colorado&#x27;s new AI decision rules.</description>
