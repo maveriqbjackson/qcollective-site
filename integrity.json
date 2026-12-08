@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06 00:49 UTC",
- "commit": "17e0a12",
+ "generated": "2026-12-08 00:44 UTC",
+ "commit": "044b29a",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -124,8 +124,8 @@
    "bytes": 22830
   },
   "/data/audit.json": {
-   "sha256": "8aeba2a9f517eed9845c42153e63878d71b9e19ef5cae0cd60251fb14200d71a",
-   "bytes": 140737
+   "sha256": "2ac78d0c014a03beb6cb60cd235c3b0f55a5f95b3a5544f0467bc138221eebd9",
+   "bytes": 143094
   },
   "/data/canary_reminder_state.json": {
    "sha256": "0a71b652912216b6d3c7819d971fe426bfd509180747eb7ab8bb7e940170ad6c",
@@ -144,12 +144,12 @@
    "bytes": 4990
   },
   "/data/health.json": {
-   "sha256": "2590116e424fdf34eda934390ea6ac70990d6a2c215f4ab5fe956978cbe06031",
-   "bytes": 187
+   "sha256": "dd0a4064482c57f968b91b1a26ffa21341f5a4802a5616f5c3be211c446f3dd8",
+   "bytes": 185
   },
   "/data/index.json": {
-   "sha256": "903222ae4045cc40d48426f5ac6b7ea2069d0e09fe9575a75865c730a88d6366",
-   "bytes": 131
+   "sha256": "5aba3768354c00c519e47635297bd096f2e8670159f7bc17a6279b9954e4c013",
+   "bytes": 130
   },
   "/data/judicial.json": {
    "sha256": "2e433f0d0001f652b1dcf980b1236b3d4358ea2288803d09dc8384db0064706f",
@@ -172,12 +172,12 @@
    "bytes": 266
   },
   "/data/sunday_state.json": {
-   "sha256": "b351491080a91cdb37b95a0ab037231b9ea7a34dee4c4ba701fed81fc5d6b692",
+   "sha256": "188853261b239af137abdf6f28b04bb3e75b5d053fc36cf95ea69390d21781e7",
    "bytes": 21300
   },
   "/data/timeline.json": {
-   "sha256": "deb4c8f57a5269bfb0b9734e341d0316648a7ea7a10ab5518ef35b316a99f22a",
-   "bytes": 27539
+   "sha256": "84fafbfe10b6f7b4e166b446360b532aa95988ce79a28a679bd191f9afe2f8c3",
+   "bytes": 28065
   },
   "/data/transition_2027.json": {
    "sha256": "841e7221cdd9a7eea520114a6f99983e8b024a3a8911001971430dfbf3e6b5d2",
@@ -192,12 +192,12 @@
    "bytes": 40636
   },
   "/election-2026-map.html": {
-   "sha256": "ea9a1ae7e64c84b56936ade9e64ceea2b2a7feeb7900d2279fb10e06cb172355",
-   "bytes": 176944
+   "sha256": "03315a19d7fbc35c96c703845cc8f63939670656c00267a48519346af952ed2f",
+   "bytes": 177276
   },
   "/election-2026.html": {
-   "sha256": "3b2b285f5f39c3ce7c9395a37c1c1016ba39962b73c51879337170f2ca3be44e",
-   "bytes": 66515
+   "sha256": "2b5874a7e1ba19316b785556f8400bfc991f51a8f10b4868eb5a40530be01d1a",
+   "bytes": 67164
   },
   "/espanol.html": {
    "sha256": "e90471344e60b17f1b52ab402d1e071f68f920f37473e69d419697838a34b247",
@@ -256,8 +256,8 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "ac5f4b0894028eb10e92f176e3beb422a047fcac162ef66f6833abdfa34d5916",
-   "bytes": 18971
+   "sha256": "211384b101f9af05741ecae4bbc2a519940be26f5eb4e5fa38546a2e547e012d",
+   "bytes": 19387
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "b27a6c489c7fdb0b874a7adc638f01ae69c406ddc0ad1b99566507630a5c9895",
@@ -283,6 +283,10 @@
    "sha256": "aaa1a8ad8b74faf5dc88d64eb35cd9b1885c123b102f766f5ce6771fe2ee23f3",
    "bytes": 7203
   },
+  "/notes/pbw-weekly-2026-12-06.html": {
+   "sha256": "291339f7f75ddd1c096ed7f837fae1ed2e7b8fd05cce544178b079a287054c6d",
+   "bytes": 7096
+  },
   "/official.html": {
    "sha256": "cf3164f2b26b1204c337fa10f00921819a686378ad4a165b76130bb6b579f1d3",
    "bytes": 43992
@@ -296,12 +300,12 @@
    "bytes": 27790
   },
   "/podcast/episodes.json": {
-   "sha256": "1916eb886469247f03569e1d0af0f3c7571cd903e1952a575ab3137125ce7932",
-   "bytes": 22202
+   "sha256": "23901558d36ac39377546e2eee93418d492326b0097527d8ae6099077629bdca",
+   "bytes": 25057
   },
   "/podcast/feed.xml": {
-   "sha256": "a651776e5f50bbcfe308ba8d2972e67552da3fb1d6b0d6677f1a3719327c3bbb",
-   "bytes": 11104
+   "sha256": "3819f1d54f6710194a9d95d3dfa4d3ee39e3d04b5344ea35bf73dab664c24c13",
+   "bytes": 12375
   },
   "/privacy.html": {
    "sha256": "f2b4f6f4de1923aac92ddbcca2cadbcf7f107f96fe124cc4c834fd964652d0be",
