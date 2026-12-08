@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08 00:44 UTC",
- "commit": "044b29a",
+ "generated": "2026-12-08 17:01 UTC",
+ "commit": "1bf8b7f",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -124,12 +124,12 @@
    "bytes": 22830
   },
   "/data/audit.json": {
-   "sha256": "2ac78d0c014a03beb6cb60cd235c3b0f55a5f95b3a5544f0467bc138221eebd9",
-   "bytes": 143094
+   "sha256": "73f27a56d2f8d5cdea214378e386e665bef27edf5bc6a90c1006b1eede870de5",
+   "bytes": 144091
   },
   "/data/canary_reminder_state.json": {
-   "sha256": "0a71b652912216b6d3c7819d971fe426bfd509180747eb7ab8bb7e940170ad6c",
-   "bytes": 140
+   "sha256": "924f9d08362c5c967518cbde141c0dc8bd2833a330fc7f69e266880d4a09b5b2",
+   "bytes": 144
   },
   "/data/corrections.json": {
    "sha256": "49c985a9c291aebe64465529391109f661981d898988e54fc22ccd9fa402d435",
@@ -256,8 +256,8 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "211384b101f9af05741ecae4bbc2a519940be26f5eb4e5fa38546a2e547e012d",
-   "bytes": 19387
+   "sha256": "3d65e7fe3ddc16e8da6a15263a92186105934e2f1d13c31259440a17b659d5a8",
+   "bytes": 19803
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "b27a6c489c7fdb0b874a7adc638f01ae69c406ddc0ad1b99566507630a5c9895",
@@ -383,13 +383,17 @@
    "sha256": "5cb19822679844c0681b4148eb33533c406c5f161fb646bf999bc5e80749c31c",
    "bytes": 37837
   },
+  "/shutdown-deadline-troop-threat.html": {
+   "sha256": "63ec5ddd1e7e795aebb2bf2bc0d8c797c87829793e84aea330a75c26b552f4ff",
+   "bytes": 16474
+  },
   "/site-chrome.js": {
    "sha256": "03c8637dc80be37d39cb791c72e39c065ebdc47df13411e9fbf2c9c38e66e642",
    "bytes": 27110
   },
   "/sitemap.xml": {
-   "sha256": "24e57c3063760b30740ed41d7a88d78f4cc494ff40ec7c84ea5fadfe2baa2ce1",
-   "bytes": 4778
+   "sha256": "5f44625a240afc008f844279cae6381f827b073bbda787c4c65d54e1e9650905",
+   "bytes": 4916
   },
   "/state-profile.html": {
    "sha256": "6f750009deeff5666ff126d872a6cfdc6851292be8e0c39b13475275aee6be46",
