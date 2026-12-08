@@ -2,11 +2,40 @@
  "_how_to_edit": "Add a new entry by copying any block below, pasting it inside the entries list, and changing the words. Order does not matter: the site sorts by date and moves an item from 'Coming up' to 'Done' on its own once the date passes. kind can be: filing, bill, site, watch, session. precision can be day or month. points, why and links are optional. Set featured to true to give an entry the gold highlight.",
  "entries": [
   {
-   "id": "cesa-164",
+   "id": "cesa-165",
    "date": "2026-12-08",
    "precision": "day",
    "kind": "bill",
    "featured": true,
+   "title": "CESA version 16.5: health care is a right, and medical debt without fear",
+   "summary": "Health care of every kind is now declared a right of every Colorado resident, and no one should fear what a medical bill could take from them.",
+   "points": [
+    "New Section 74: health care of every kind, including physical, mental, dental, vision and preventive care, is a right of every Colorado resident. It calls for a constitutional amendment that makes the right real: a system that reaches every resident, no one turned away from medically necessary care by a provider that takes state money because they can't pay, and the right to go to court to enforce it.",
+    "Medical debt without fear: no wage garnishment, no emptying or freezing bank accounts, and no liens on or seizure of a home, car or other property, in any amount.",
+    "Paying medical debt is voluntary, a payment plan must be offered first, and a lawsuit has to be filed within one year of the date of care.",
+    "Matches the short health bill we're drafting for 2027, the Colorado Health Care Transparency and Access Act."
+   ],
+   "links": [
+    {
+     "label": "Read CESA 16.5 (PDF)",
+     "href": "cesa.pdf"
+    },
+    {
+     "label": "CESA in plain English",
+     "href": "cesa-explained.html"
+    },
+    {
+     "label": "Version 16.4 (archive)",
+     "href": "cesa-v16.4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cesa-164",
+   "date": "2026-12-08",
+   "precision": "day",
+   "kind": "bill",
+   "featured": false,
    "title": "CESA version 16.4: three first steps for 2027",
    "summary": "Our flagship bill adds three new sections that can each pass on their own in 2027, so Colorado can start where it counts without waiting for the whole bill, and it makes the medical debt protections stronger.",
    "points": [
@@ -19,7 +48,7 @@
    "links": [
     {
      "label": "Read CESA 16.4 (PDF)",
-     "href": "cesa.pdf"
+     "href": "cesa-v16.4.pdf"
     },
     {
      "label": "CESA in plain English",
