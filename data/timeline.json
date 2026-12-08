@@ -681,6 +681,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "va-certified-2026",
+   "date": "2026-12-07",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Virginia certifies its results",
+   "summary": "Virginia's State Board of Elections certified the state's Nov. 3 general election results on Monday, Dec. 7, including its U.S. Senate race, all 11 U.S. House races and three constitutional amendments, so its results are now final. No recount was reported.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
