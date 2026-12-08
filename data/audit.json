@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 8, 2026 at 10:25 AM MST",
+ "updated": "December 8, 2026 at 11:45 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -3864,6 +3864,45 @@
       "page": "Friday's shutdown deadline and the troop threat",
       "url": "shutdown-deadline-troop-threat.html",
       "what": "New note, with a card at the top of Notes and a sitemap entry."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 8, 2026 at 11:45 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "836941e2c022f83901700bb66f888964ffe16f6d",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/836941e2c022f83901700bb66f888964ffe16f6d",
+   "note": "Published CESA version 16.4. New Sections 71 (Primary Care First), 72 (Medicaid Cost Accountability) and 73 (Mental Health Parity You Can See), each able to pass as its own bill. Section 67.3(d) strengthened: no wage garnishment for medical debt, no lien on a primary home in any amount, and a one-year limit on lawsuits. Version 16.3 kept as its own file. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "CESA bill (PDF)",
+      "url": "https://theqcollective.org/cesa.pdf",
+      "what": "Now version 16.4, 456 pages: new cover, v16.4 changelog, Sections 71 to 73, and Section 67.3(d) medical debt protections."
+     },
+     {
+      "page": "CESA version 16.3 (PDF archive)",
+      "url": "https://theqcollective.org/cesa-v16.3.pdf",
+      "what": "The previous version, kept unchanged."
+     },
+     {
+      "page": "CESA in plain English",
+      "url": "https://theqcollective.org/cesa-explained.html",
+      "what": "Version, page count, the three first steps and the medical debt changes."
+     },
+     {
+      "page": "The long game",
+      "url": "https://theqcollective.org/the-long-game.html",
+      "what": "CESA status now reads version 16.4."
+     },
+     {
+      "page": "Timeline",
+      "url": "https://theqcollective.org/timeline.html",
+      "what": "New featured entry for CESA version 16.4; the 16.3 entry now links its archive copy."
      }
     ]
    }
