@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08 17:01 UTC",
- "commit": "1bf8b7f",
+ "generated": "2026-12-08 18:36 UTC",
+ "commit": "836941e",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -64,8 +64,8 @@
    "bytes": 17078
   },
   "/cesa-explained.html": {
-   "sha256": "028359889cab4e356eb14a7521e8aa4e61223d9d01fd73fadf74b570c8e96453",
-   "bytes": 16686
+   "sha256": "f1579d3eaea95d839f2d3ab6cd073248cd6195edde8e2cd390ab15133d1f1b2f",
+   "bytes": 17247
   },
   "/cesa-taxes.html": {
    "sha256": "15b75ddf5abd754573ba92fc501fcede28ee39b9bb5d0a14907a42fd6e6a233e",
@@ -75,9 +75,13 @@
    "sha256": "63c2d9d3487408646a92eab21356b343236d0f1c524f3e41e1bf2f437822ac67",
    "bytes": 7662823
   },
-  "/cesa.pdf": {
+  "/cesa-v16.3.pdf": {
    "sha256": "48f95cf776904ed82426272d67be14fb3012f49e8a0f3c033f85d61b1b879f2c",
    "bytes": 7759542
+  },
+  "/cesa.pdf": {
+   "sha256": "9fdbf6036eb5cef4375c9f8557a7ff8ec5e61669c12b6f9397c0bd83d98eb08a",
+   "bytes": 2346911
   },
   "/citizen-champion-card.pdf": {
    "sha256": "61b855bca25ab3eb7f5e3de3696bdbf78ae3a9cb5078b8825e88b2af267c4a3c",
@@ -176,8 +180,8 @@
    "bytes": 21300
   },
   "/data/timeline.json": {
-   "sha256": "84fafbfe10b6f7b4e166b446360b532aa95988ce79a28a679bd191f9afe2f8c3",
-   "bytes": 28065
+   "sha256": "af2a6fc235dd7c85884c68a1c244c868b37f87af190548d5b1048f6f2efec3ce",
+   "bytes": 29732
   },
   "/data/transition_2027.json": {
    "sha256": "841e7221cdd9a7eea520114a6f99983e8b024a3a8911001971430dfbf3e6b5d2",
@@ -408,7 +412,7 @@
    "bytes": 37788
   },
   "/the-long-game.html": {
-   "sha256": "10a940e8b548300936666cea3ad3466fefffc613b696ca89c117640facd9b9cb",
+   "sha256": "e7139f1b115ab416b50ffa04510eaf83e485f425dd833aae77840116073e42df",
    "bytes": 15065
   },
   "/the-work.html": {
