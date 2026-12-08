@@ -3815,6 +3815,39 @@
      "summary": "legislator scores unchanged."
     }
    }
+  },
+  {
+   "ts": "December 7, 2026 at 5:43 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "b9a9f46",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/b9a9f46",
+   "note": "Election results update: Virginia certified its Nov. 3 results on Dec. 7, so it now appears among the states that have certified; no race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "What we're watching Now row adds Virginia to the states that have certified; sources updated.",
+      "before": "Washington (Dec. 3), Ohio (Dec. 4) and Maryland (by Dec. 3) have certified their results.",
+      "after": "Washington (Dec. 3), Ohio (Dec. 4), Maryland (by Dec. 3) and Virginia (Dec. 7) have certified their results."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "House note adds Virginia to the certified states; results date moved to Monday, December 7; sources updated.",
+      "before": "Washington (Dec. 3), Ohio (Dec. 4) and Maryland (by Dec. 3) have also certified; we'll add their full counts once we confirm each seat.",
+      "after": "Washington (Dec. 3), Ohio (Dec. 4), Maryland (by Dec. 3) and Virginia (Dec. 7) have also certified; we'll add their full counts once we confirm each seat."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: Virginia certifies its results (Dec. 7)."
+     }
+    ]
+   }
   }
  ]
 }
