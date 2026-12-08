@@ -2,11 +2,41 @@
  "_how_to_edit": "Add a new entry by copying any block below, pasting it inside the entries list, and changing the words. Order does not matter: the site sorts by date and moves an item from 'Coming up' to 'Done' on its own once the date passes. kind can be: filing, bill, site, watch, session. precision can be day or month. points, why and links are optional. Set featured to true to give an entry the gold highlight.",
  "entries": [
   {
+   "id": "cesa-164",
+   "date": "2026-12-08",
+   "precision": "day",
+   "kind": "bill",
+   "featured": true,
+   "title": "CESA version 16.4: three first steps for 2027",
+   "summary": "Our flagship bill adds three new sections that can each pass on their own in 2027, so Colorado can start where it counts without waiting for the whole bill, and it makes the medical debt protections stronger.",
+   "points": [
+    "Section 71, Primary Care First: a voluntary primary care plan paid for by enrollment fees, not taxes. It starts in a few regions and opens only after an independent actuary certifies the fees cover the costs.",
+    "Section 72, Medicaid Cost Accountability: who owns every provider that bills Medicaid, including private equity; notice before big deals; and public reports on how much of each dollar goes to care versus overhead and profit.",
+    "Section 73, Mental Health Parity You Can See: a public dashboard of wait times, denials and provider counts for Medicaid and state-regulated plans, measured against CESA's mental health targets.",
+    "Stronger medical debt protections (Section 67.3): no wage garnishment for medical debt, no lien on a home for medical debt in any amount, and a one-year limit on lawsuits to collect it.",
+    "No program in version 16.3 was removed. Like every CESA module, none of the three new sections turns on automatically."
+   ],
+   "links": [
+    {
+     "label": "Read CESA 16.4 (PDF)",
+     "href": "cesa.pdf"
+    },
+    {
+     "label": "CESA in plain English",
+     "href": "cesa-explained.html"
+    },
+    {
+     "label": "Version 16.3 (archive)",
+     "href": "cesa-v16.3.pdf"
+    }
+   ]
+  },
+  {
    "id": "cesa-163",
    "date": "2026-10-23",
    "precision": "day",
    "kind": "bill",
-   "featured": true,
+   "featured": false,
    "title": "CESA version 16.3: the Colorado Everyday Stability Act",
    "summary": "Our flagship bill gets a new name and its biggest cleanup yet. Every new tax in it now goes to voters as its own ballot question, a 21% alcohol tax funds mental health and addiction care first, and Care Without Fear launches as a public option with full single-payer as the goal once voters approve it.",
    "points": [
@@ -19,7 +49,7 @@
    "links": [
     {
      "label": "Read CESA 16.3 (PDF)",
-     "href": "cesa.pdf"
+     "href": "cesa-v16.3.pdf"
     },
     {
      "label": "CESA in plain English",
@@ -247,7 +277,7 @@
    "precision": "day",
    "kind": "site",
    "title": "The Q Score is ready for the new legislature",
-   "summary": "Before anyone new gets a score, they need at least 5 recorded votes, so nobody is graded on a blank record. Returning lawmakers keep their 2025–26 score, clearly marked, until the new session's votes count. The finished session is saved for good.",
+   "summary": "Before anyone new gets a score, they need at least 5 recorded votes, so nobody is graded on a blank record. Returning lawmakers keep their 2025\u201326 score, clearly marked, until the new session's votes count. The finished session is saved for good.",
    "links": [
     {
      "label": "How Q Scores work",
