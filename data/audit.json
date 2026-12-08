@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 6, 2026 at 5:33 PM MST",
+ "updated": "December 8, 2026 at 10:25 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -3845,6 +3845,25 @@
       "page": "Timeline",
       "url": "timeline.html",
       "what": "New entry: Virginia certifies its results (Dec. 7)."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 8, 2026 at 10:25 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "ec03ed4",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/ec03ed4",
+   "note": "New Q Note: Friday's shutdown deadline and the troop threat, what the record shows. A nonpartisan explainer on the December 11 federal funding deadline: where the fight stands, the president's December 7 statement, what the 2026 defense law says about U.S. troops in Europe, what a shutdown would touch in Colorado, and how to call your members of Congress. Set to be checked again by December 12 so it can't go stale after the deadline. No scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Friday's shutdown deadline and the troop threat",
+      "url": "shutdown-deadline-troop-threat.html",
+      "what": "New note, with a card at the top of Notes and a sitemap entry."
      }
     ]
    }
