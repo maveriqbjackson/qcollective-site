@@ -108,3 +108,5 @@
 
 /* ---- score freshness: "Scores last updated ..." and the mild-glitch notice. Loaded site-wide from here; q-status.js decides which pages it applies to. ---- */
 (function(){function load(){try{if(window.__qStatusLoaded||document.querySelector('script[src^="q-status.js"]'))return;var s=document.createElement('script');s.src='q-status.js?v=1';s.async=true;document.body.appendChild(s);}catch(e){}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load);else load();})();
+/* Share this, on note-style pages (q-share.js). Dec 9, 2026. */
+(function(){function load(){try{if(window.__qShare||!document.querySelector('article.post'))return;window.__qShare=1;var s=document.createElement('script');s.src='q-share.js?v=1';s.async=true;document.body.appendChild(s);}catch(e){}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load);else load();})();
