@@ -3906,6 +3906,46 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 8, 2026 at 5:44 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "8543de1",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/8543de1",
+   "note": "Election results update: Pennsylvania certified its Nov. 3 results on Dec. 8, and in Minnesota's 1st district both campaigns dropped their ballot challenges and the state board certified Jake Johnson's win on Dec. 8, as reported by FOX 9; no race calls changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "National House card and What we're watching Now row: Minnesota's 1st certification and Pennsylvania added to the certified states; sources updated.",
+      "before": "AP reported no concession from Finstad. The campaigns challenged about 150 ballots, and the State Canvassing Board meets Tuesday, Dec. 8, to rule on them and certify the result.",
+      "after": "On Tuesday, Dec. 8, both campaigns withdrew their ballot challenges, and FOX 9 reported that the State Canvassing Board certified Johnson the winner that afternoon. Finstad said his term ends Jan. 3 but did not publicly concede."
+     },
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "Pennsylvania added to the states that have certified.",
+      "before": "Ohio (Dec. 4), Maryland (by Dec. 3) and Virginia (Dec. 7) have certified their results.",
+      "after": "Ohio (Dec. 4), Maryland (by Dec. 3), Virginia (Dec. 7) and Pennsylvania (Dec. 8) have certified their results."
+     },
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "Results date moved to Tuesday, December 8; House note adds Pennsylvania to the certified states; Minnesota 1st note and big-picture text updated for the certification; sources updated.",
+      "before": "The state board certifies Dec. 8.",
+      "after": "Both campaigns dropped their ballot challenges Dec. 8, and FOX 9 reported the state board certified the result that day."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entries: Pennsylvania certifies its results, and Minnesota's 1st district recount is settled (both Dec. 8)."
+     }
+    ]
+   }
   }
  ]
 }
