@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 9, 2026 at 8:51 AM MST",
+ "updated": "December 9, 2026 at 9:34 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -804,7 +804,7 @@
         "new": 89
        },
        {
-        "name": "Monica M\u00e1rquez (Chief Justice)",
+        "name": "Monica Márquez (Chief Justice)",
         "old": null,
         "new": 89
        },
@@ -2308,14 +2308,14 @@
      {
       "page": "Contact, Work With Us, Request Advocacy",
       "url": "contact.html",
-      "what": "The email the team receives is tagged [Reply \u00b7 Q].",
+      "what": "The email the team receives is tagged [Reply · Q].",
       "before": "Untagged subject",
       "after": "Tagged so it gets answered"
      },
      {
       "page": "Get Involved, Support a Bill, lawmaker and bill forms",
       "url": "get-involved.html",
-      "what": "The email the team receives is tagged [FYI \u00b7 Q].",
+      "what": "The email the team receives is tagged [FYI · Q].",
       "before": "Untagged subject",
       "after": "Tagged as a record"
      }
@@ -2792,7 +2792,7 @@
       "what": "Rewrote about 448 em dashes in visible text and page titles (now 'Page | The Q Collective') on 39 pages and the site menu and footer. Punctuation only on the Constitution."
      },
      {
-      "page": "Espa\u00f1ol",
+      "page": "Español",
       "url": "espanol.html",
       "what": "Fixed 29 accented letters that were showing as codes instead of letters."
      },
@@ -2823,7 +2823,7 @@
      {
       "page": "Podcast page",
       "url": "podcast.html",
-      "what": "Episodes show badges like 'S1 \u00b7 E2', 'Bonus' or 'Trailer', topic tags, and topic filters. The Nov 15 Sunday recap is Episode 1 and the Nov 19 Thursday episode is Episode 2. Episode links did not change."
+      "what": "Episodes show badges like 'S1 · E2', 'Bonus' or 'Trailer', topic tags, and topic filters. The Nov 15 Sunday recap is Episode 1 and the Nov 19 Thursday episode is Episode 2. Episode links did not change."
      }
     ]
    }
@@ -2843,8 +2843,8 @@
       "page": "Podcast page",
       "url": "podcast.html",
       "what": "Removed the Spotify button. Apple Podcasts and Amazon Music stay.",
-      "before": "Apple Podcasts \u00b7 Spotify \u00b7 Amazon Music",
-      "after": "Apple Podcasts \u00b7 Amazon Music"
+      "before": "Apple Podcasts · Spotify · Amazon Music",
+      "after": "Apple Podcasts · Amazon Music"
      }
     ]
    }
@@ -3122,8 +3122,8 @@
       "page": "Colorado election results",
       "url": "election-2026.html",
       "what": "Updated the national U.S. House tally card, the 'Now' row of What we're watching (national calls and Georgia's certification), the as-of line and sources. Colorado state House Districts 15, 21 and 22 still have no AP call and stay as counting.",
-      "before": "257 D \u00b7 172 R. Called as of Thursday, Nov. 19, with 6 still counting",
-      "after": "258 D \u00b7 173 R. Called as of Sunday, Nov. 22, with 4 still counting"
+      "before": "257 D · 172 R. Called as of Thursday, Nov. 19, with 6 still counting",
+      "after": "258 D · 173 R. Called as of Sunday, Nov. 22, with 4 still counting"
      },
      {
       "page": "Timeline",
@@ -3200,8 +3200,8 @@
       "page": "Colorado election results",
       "url": "election-2026.html",
       "what": "Updated the national U.S. House tally card, the 'Now' row of What we're watching (El Paso County's final official results on Nov. 24, the Nov. 25 recount request deadline passing with none reported, national calls and certifications), the as-of line and sources. State House Districts 15, 21 and 22 stay as counting until we confirm the final totals or AP calls them.",
-      "before": "258 D \u00b7 173 R. Called as of Sunday, Nov. 22, with 4 still counting",
-      "after": "259 D \u00b7 173 R. Called as of Tuesday, Nov. 24, with 3 still uncalled"
+      "before": "258 D · 173 R. Called as of Sunday, Nov. 22, with 4 still counting",
+      "after": "259 D · 173 R. Called as of Tuesday, Nov. 24, with 3 still uncalled"
      },
      {
       "page": "Timeline",
@@ -3982,6 +3982,30 @@
       "page": "Timeline",
       "url": "https://theqcollective.org/timeline.html",
       "what": "New featured entry for CESA version 16.5; the 16.4 entry now links its archive copy."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 9, 2026 at 9:34 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "2de691b6eb92dbf30f0c274793144ab81dd1dd73",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/2de691b6eb92dbf30f0c274793144ab81dd1dd73",
+   "note": "Added a Share this bar to the end of every note page: native share, copy link, text, email, Facebook, X, LinkedIn and Bluesky. Nothing is tracked and no data is stored. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Share this bar (script)",
+      "url": "https://theqcollective.org/q-share.js",
+      "what": "New. Builds the share buttons at the end of a note page."
+     },
+     {
+      "page": "Site chrome (script)",
+      "url": "https://theqcollective.org/site-chrome.js",
+      "what": "Loads the share bar on note pages only."
      }
     ]
    }
