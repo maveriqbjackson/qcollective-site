@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 8, 2026 at 11:36 AM MST",
+ "updated": "December 9, 2026 at 8:51 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -3943,6 +3943,45 @@
       "page": "Timeline",
       "url": "timeline.html",
       "what": "New entries: Pennsylvania certifies its results, and Minnesota's 1st district recount is settled (both Dec. 8)."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 9, 2026 at 8:51 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "9a932bf90db40cc7cf6e83341a4b70a8d349ed81",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/9a932bf90db40cc7cf6e83341a4b70a8d349ed81",
+   "note": "Published CESA version 16.5. New Section 74, Health Care Is a Right, with the intent to refer a constitutional amendment that makes the right enforceable and bars providers that take state money from denying medically necessary care for inability to pay. Section 67.3(d) strengthened: no bank account garnishment, levy or freeze; no lien on or seizure of a home, vehicle or other property; payment voluntary; one year from the date of care. Version 16.4 kept as its own file. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "CESA bill (PDF)",
+      "url": "https://theqcollective.org/cesa.pdf",
+      "what": "Now version 16.5, 458 pages: v16.5 changelog, new Section 74, and Section 67.3(d) medical debt protections."
+     },
+     {
+      "page": "CESA version 16.4 (PDF archive)",
+      "url": "https://theqcollective.org/cesa-v16.4.pdf",
+      "what": "The previous version, kept unchanged."
+     },
+     {
+      "page": "CESA in plain English",
+      "url": "https://theqcollective.org/cesa-explained.html",
+      "what": "Version, page count, health care as a right, and the medical debt protections."
+     },
+     {
+      "page": "The long game",
+      "url": "https://theqcollective.org/the-long-game.html",
+      "what": "CESA status now reads version 16.5."
+     },
+     {
+      "page": "Timeline",
+      "url": "https://theqcollective.org/timeline.html",
+      "what": "New featured entry for CESA version 16.5; the 16.4 entry now links its archive copy."
      }
     ]
    }
