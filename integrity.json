@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09 15:51 UTC",
- "commit": "9a932bf",
+ "generated": "2026-12-09 16:34 UTC",
+ "commit": "2de691b",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -132,8 +132,8 @@
    "bytes": 22830
   },
   "/data/audit.json": {
-   "sha256": "6e2cfaf0f198bf74517aaeeeb05309744132f48b194b23c1c7d6daf62a075410",
-   "bytes": 148214
+   "sha256": "5f876668aac3ef1003e499cbd297da36acc5027d925845937fa164639e537a68",
+   "bytes": 150074
   },
   "/data/canary_reminder_state.json": {
    "sha256": "924f9d08362c5c967518cbde141c0dc8bd2833a330fc7f69e266880d4a09b5b2",
@@ -363,6 +363,10 @@
    "sha256": "cacda2772ba1f9766d92f3b170e7005617d7a7ce91382012d521560460a15828",
    "bytes": 16844
   },
+  "/q-share.js": {
+   "sha256": "ad3310e2bc8048718af6ac5e5896d2f5387e418df6bbbbf59b686bd71736967b",
+   "bytes": 3262
+  },
   "/q-status.js": {
    "sha256": "f9edc61f076746811e5b67653ffe2e5b590614ad52f1682b750a668dcd777d02",
    "bytes": 5444
@@ -396,8 +400,8 @@
    "bytes": 16474
   },
   "/site-chrome.js": {
-   "sha256": "03c8637dc80be37d39cb791c72e39c065ebdc47df13411e9fbf2c9c38e66e642",
-   "bytes": 27110
+   "sha256": "e907d31151316994e0c070388d4fb752982ea3b423a003c9aedc6d03d9593250",
+   "bytes": 27512
   },
   "/sitemap.xml": {
    "sha256": "5f44625a240afc008f844279cae6381f827b073bbda787c4c65d54e1e9650905",
