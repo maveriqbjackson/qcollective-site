@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 9, 2026 at 9:34 AM MST",
+ "updated": "December 9, 2026 at 10:02 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4006,6 +4006,25 @@
       "page": "Site chrome (script)",
       "url": "https://theqcollective.org/site-chrome.js",
       "what": "Loads the share bar on note pages only."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 9, 2026 at 10:02 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "6a4269206192defd3116f6de3fee3dcedcdc4045",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/6a4269206192defd3116f6de3fee3dcedcdc4045",
+   "note": "Made the job that rebuilds the public file list (integrity.json) sturdier: it now builds from the newest version of the site and tries again if another change lands at the same moment. No pages changed. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Integrity list job",
+      "url": "https://github.com/maveriqbjackson/qcollective-site/blob/main/.github/workflows/integrity.yml",
+      "what": "Builds from the newest main and retries on a collision, so the public file list never falls a commit behind."
      }
     ]
    }
