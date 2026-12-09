@@ -725,6 +725,34 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "pa-certified-2026",
+   "date": "2026-12-08",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Pennsylvania certifies its results",
+   "summary": "Pennsylvania's Secretary of the Commonwealth certified the state's Nov. 3 general election results on Tuesday, Dec. 8, after a statistical recount sample in every county and a risk-limiting audit of the governor's race confirmed the outcome.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
+  },
+  {
+   "id": "mn1-certified-2026",
+   "date": "2026-12-08",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Minnesota's 1st district recount is settled",
+   "summary": "Both campaigns withdrew their ballot challenges in Minnesota's 1st congressional district on Dec. 8, and FOX 9 reported the State Canvassing Board certified Jake Johnson (D) the winner over Rep. Brad Finstad (R) by 317 votes, a pickup.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
