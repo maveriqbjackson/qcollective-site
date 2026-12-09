@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 9, 2026 at 10:02 AM MST",
+ "updated": "December 9, 2026 at 2:05 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4025,6 +4025,40 @@
       "page": "Integrity list job",
       "url": "https://github.com/maveriqbjackson/qcollective-site/blob/main/.github/workflows/integrity.yml",
       "what": "Builds from the newest main and retries on a collision, so the public file list never falls a commit behind."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 9, 2026 at 2:05 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "37e927a453a369cc158271025bcc35ac28b46eee",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/37e927a453a369cc158271025bcc35ac28b46eee",
+   "note": "Added the founder's signature to the code of every page: a short note at the top of each page's code, an author tag, humans.txt and NOTICE. Nothing on the pages looks different. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Every page (code only)",
+      "url": "https://theqcollective.org/",
+      "what": "A signed note right after the doctype line: Built by maveriQ B Jackson, founder of The Q Collective. Plus an author tag."
+     },
+     {
+      "page": "humans.txt",
+      "url": "https://theqcollective.org/humans.txt",
+      "what": "New. Who built the site, and a link to the audit log."
+     },
+     {
+      "page": "NOTICE",
+      "url": "https://github.com/maveriqbjackson/qcollective-site/blob/main/NOTICE",
+      "what": "New. Copyright line."
+     },
+     {
+      "page": "Integrity list job",
+      "url": "https://github.com/maveriqbjackson/qcollective-site/blob/main/.github/workflows/integrity.yml",
+      "what": "Signs any new page automatically before it rebuilds the public file list."
      }
     ]
    }
