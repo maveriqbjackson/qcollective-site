@@ -15,17 +15,24 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Rebuild the list
-        run: python .github/integrity.py integrity.json html,js,css,json,svg,xml,webmanifest,txt,pdf 'docs,scripts,audio,p' 
-      - name: Save it
+      - name: Rebuild and save the list
+        # Dec 9: build from the newest main, and if another push lands first, start over from it (two pushes close
+        # together used to collide on integrity.json and fail, leaving the list a commit behind).
         run: |
           git config user.name "integrity-bot"
           git config user.email "integrity-bot@users.noreply.github.com"
-          git add integrity.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Integrity list: refreshed for $(git rev-parse --short HEAD~0)"
-          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python .github/integrity.py integrity.json html,js,css,json,svg,xml,webmanifest,txt,pdf 'docs,scripts,audio,p'
+            git add integrity.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Integrity list: refreshed for $(git rev-parse --short HEAD)"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 4))
+          done
           exit 1
