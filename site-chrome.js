@@ -1,3 +1,5 @@
+/* Built by maveriQ B Jackson, founder of The Q Collective · maveriqbjackson.com */
+try { console.log('%cBuilt by maveriQ B Jackson, founder of The Q Collective · maveriqbjackson.com', 'font:600 12px system-ui;color:#B8962E'); } catch (e) {}
 /* ============================================================
    Q COLLECTIVE — SHARED SITE CHROME (top bar, nav menu, footer)
    ONE source of truth. To change a menu or footer link anywhere

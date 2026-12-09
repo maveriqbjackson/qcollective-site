@@ -28,10 +28,11 @@ jobs:
           git config user.email "integrity-bot@users.noreply.github.com"
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
+            python .github/sign.py .github/sign.json   # Mav's signature on every page (Dec 9)
             python .github/integrity.py integrity.json html,js,css,json,svg,xml,webmanifest,txt,pdf 'docs,scripts,audio,p'
-            git add integrity.json
+            git add -u . && git add integrity.json humans.txt NOTICE
             git diff --cached --quiet && exit 0
-            git commit -q -m "Integrity list: refreshed for $(git rev-parse --short HEAD)"
+            git commit -q -m "Signed and integrity list refreshed for $(git rev-parse --short HEAD)"
             git push -q origin HEAD:main && exit 0
             sleep $((i * 4))
           done
