@@ -177,6 +177,152 @@ def _vtt_time(t):
     return f"{h:02d}:{m:02d}:{s_:06.3f}"
 
 
+# ---------- transcript clean-up (Dec 10, 2026) ----------
+# Whisper hears names wrong ("Maverick B. Jackson", "Hegza", "Navy shitguards"). Three layers fix that:
+#   1. a short word list goes to Whisper as context, so it leans toward the right spellings;
+#   2. every episode is read from a script, so each heard word is lined up against the script and a word that was
+#      plainly misheard (close in spelling, same spot) takes the script's spelling. Lines Mav adds in his own words
+#      have no match in the script and stay exactly as heard;
+#   3. fixed spellings that hold no matter what: his name, the shows, The Q Collective.
+GLOSSARY = ("maveriQ B Jackson. Mav. The Q Collective. Power Back Weekly. Mav Unfiltered. Q Score. Q Notes. CESA. FWMRA. "
+            "TABOR. SNAP. WIC. theqcollective.org. Colorado General Assembly. Capitol.")
+ALWAYS = [  # heard words (lowercase, no punctuation) -> how they're written
+    (["maverick", "b", "jackson"], ["maveriQ", "B", "Jackson"]),
+    (["maverik", "b", "jackson"], ["maveriQ", "B", "Jackson"]),
+    (["maverique", "b", "jackson"], ["maveriQ", "B", "Jackson"]),
+    (["maveriq", "b", "jackson"], ["maveriQ", "B", "Jackson"]),
+    (["maverick", "jackson"], ["maveriQ", "Jackson"]),
+    (["maveriq", "jackson"], ["maveriQ", "Jackson"]),
+    (["the", "q", "collective"], ["The", "Q", "Collective"]),
+    (["q", "collective"], ["Q", "Collective"]),
+    (["power", "back", "weekly"], ["Power", "Back", "Weekly"]),
+    (["mav", "unfiltered"], ["Mav", "Unfiltered"]),
+    (["mav"], ["Mav"]),
+]
+
+
+def _norm(w):
+    return "".join(ch for ch in str(w).lower() if ch.isalnum())
+
+
+def _split_punct(w):
+    i, j = 0, len(w)
+    while i < j and not w[i].isalnum():
+        i += 1
+    while j > i and not w[j - 1].isalnum():
+        j -= 1
+    return w[:i], w[i:j], w[j:]
+
+
+def _script_words(script):
+    clean = "\n".join(ln for ln in str(script or "").splitlines() if not ln.strip().startswith("["))
+    clean = clean.replace("(pause)", " ")
+    return [w for w in clean.split() if _norm(w)]
+
+
+def _reword(heard, core):
+    lead, _, trail = _split_punct(heard)
+    return lead + core + trail
+
+
+def clean_words(words, script=""):
+    """words: the heard words in order. Returns the corrected list (same length, same order)."""
+    import difflib
+    out = list(words)
+    sw = _script_words(script)
+    if sw:
+        a = [_norm(w) for w in out]
+        b = [_norm(w) for w in sw]
+        sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+        ops = sm.get_opcodes()
+        for n, (op, i1, i2, j1, j2) in enumerate(ops):
+            if op == "replace" and (i2 - i1) == (j2 - j1) and (i2 - i1) <= 4:
+                # one word swapped with the script matching on both sides: a mishearing ("Navy shitguards")
+                boxed = (i2 - i1) == 1 and n > 0 and ops[n - 1][0] == "equal" and n + 1 < len(ops) and ops[n + 1][0] == "equal"
+                for k in range(i2 - i1):
+                    h, s = a[i1 + k], b[j1 + k]
+                    if not h or h.isdigit() or s.isdigit():
+                        continue
+                    if boxed or difflib.SequenceMatcher(None, h, s).ratio() >= 0.45:
+                        out[i1 + k] = _reword(out[i1 + k], _split_punct(sw[j1 + k])[1])
+            elif op == "equal":
+                for k in range(i2 - i1):
+                    core = _split_punct(sw[j1 + k])[1]
+                    # the script's spelling wins where case carries meaning: maveriQ, SNAP, WIC, CESA
+                    if any(c.isupper() for c in core[1:]) or (core[:1].islower() and any(c.isupper() for c in core)):
+                        out[i1 + k] = _reword(out[i1 + k], core)
+    a = [_norm(w) for w in out]
+    i = 0
+    while i < len(out):
+        for heard, fixed in ALWAYS:
+            n = len(heard)
+            if a[i:i + n] == heard:
+                for k in range(n):
+                    lead, _, trail = _split_punct(out[i + k])
+                    out[i + k] = lead + fixed[k] + (trail if k == n - 1 else trail.lstrip("."))
+                i += n - 1
+                break
+        i += 1
+    return out
+
+
+def clean_vtt(vtt, script=""):
+    """Corrects the words in a WebVTT transcript (timings untouched) and joins Whisper's split pieces
+    ("600 ,000", "U .S.", "short -term") back onto the word before them."""
+    import re
+    blocks = re.split(r"\n\s*\n", vtt.replace("\r\n", "\n").strip())
+    head, cues = [], []
+    for bl in blocks:
+        lines = bl.split("\n")
+        t = next((n for n, ln in enumerate(lines) if "-->" in ln), None)
+        if t is None:
+            (head if not cues else cues[-1]["extra"]).append(bl)
+            continue
+        cues.append({"pre": lines[:t], "time": lines[t], "words": " ".join(lines[t + 1:]).split(), "extra": []})
+    flat = [w for c in cues for w in c["words"]]
+    fixed = clean_words(flat, script)
+    k = 0
+    for c in cues:
+        n = len(c["words"]); c["words"] = fixed[k:k + n]; k += n
+    joined = []
+    for c in cues:
+        if joined and c["words"] and re.match(r"^([,%]|[.\-][A-Za-z0-9])", c["words"][0]) and joined[-1]["words"] and re.search(r"[A-Za-z0-9]$", joined[-1]["words"][-1]):
+            prev = joined[-1]
+            prev["words"][-1] += c["words"][0]
+            rest = c["words"][1:]
+            if not rest:
+                end = c["time"].split("-->")[1].strip()
+                prev["time"] = prev["time"].split("-->")[0].strip() + " --> " + end
+                prev["extra"] += c["extra"]
+                continue
+            c["words"] = rest
+        joined.append(c)
+    out = ["\n".join(head) if head else "WEBVTT"]
+    for c in joined:
+        if not c["words"]:
+            continue
+        out.append("\n".join(c["pre"] + [c["time"], " ".join(c["words"])]))
+        out += c["extra"]
+    return "\n\n".join(out) + "\n"
+
+
+RUDE = ("shit", "fuck", "bitch", "damn", "cunt", "dick", "piss", "slut", "whore", "nigg")
+
+
+def rude_words(vtt, script=""):
+    """Words in the transcript that look rude and aren't in the script: almost always a mishearing."""
+    said = {_norm(w) for w in _script_words(script)}
+    found = []
+    for ln in vtt.split("\n"):
+        if "-->" in ln:
+            continue
+        for w in ln.split():
+            n = _norm(w)
+            if n and n not in said and any(r in n for r in RUDE) and n not in found:
+                found.append(n)
+    return found
+
+
 def make_transcript(eid, audio_path, script=""):
     """Captions for podcast apps. First choice: a timed transcript (WebVTT) heard from the actual recording
     (Cloudflare Workers AI, Whisper). If that isn't available, a plain-text transcript from the saved script.
@@ -190,7 +336,8 @@ def make_transcript(eid, audio_path, script=""):
             with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as f:
                 small = f.name
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", audio_path, "-ac", "1", "-ar", "16000", "-b:a", "32k", small], check=True, timeout=600)
-            body = json.dumps({"audio": base64.b64encode(open(small, "rb").read()).decode()}).encode()
+            body = json.dumps({"audio": base64.b64encode(open(small, "rb").read()).decode(), "language": "en",
+                               "initial_prompt": GLOSSARY}).encode()
             os.remove(small)
             req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/openai/whisper-large-v3-turbo", data=body, method="POST",
                                          headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json", "User-Agent": "QCollective-podcast/1.0"})
@@ -200,6 +347,17 @@ def make_transcript(eid, audio_path, script=""):
             if not vtt and res.get("segments"):
                 vtt = "WEBVTT\n\n" + "\n".join(f"{_vtt_time(x.get('start'))} --> {_vtt_time(x.get('end'))}\n{str(x.get('text') or '').strip()}\n" for x in res["segments"] if str(x.get("text") or "").strip())
             if vtt.strip().startswith("WEBVTT"):
+                try:
+                    vtt = clean_vtt(vtt, script)
+                    rude = rude_words(vtt, script)
+                    if rude:  # never let a mishearing put a rude word on the Q: it shows as [unclear] instead
+                        import re
+                        for r in rude:
+                            vtt = re.sub(r"(?im)^(\W*)" + re.escape(r) + r"\b", r"\1[unclear]", vtt)
+                            vtt = re.sub(r"(?i)(?<=\s)" + re.escape(r) + r"\b", "[unclear]", vtt)
+                        print(f"[transcript] {eid}: shown as [unclear], not in the script: {', '.join(rude)}", flush=True)
+                except Exception as ex:
+                    print(f"[transcript] {eid}: clean-up skipped ({ex})", flush=True)
                 rel = os.path.join(DIR, "transcripts", f"{eid}.vtt")
                 open(rel, "w").write(vtt)
                 print(f"[transcript] {eid}: timed captions from the recording", flush=True)
