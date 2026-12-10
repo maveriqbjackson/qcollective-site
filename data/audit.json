@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 10, 2026 at 8:45 AM MST",
+ "updated": "December 10, 2026 at 8:35 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4112,6 +4112,54 @@
       "page": "Privacy",
       "url": "https://theqcollective.org/privacy.html",
       "what": "Now says there are no analytics of any kind, and Cloudflare's line no longer lists analytics."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 10, 2026 at 8:35 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "b09a2c1eac3d477ff40b2600959eb05930edc28d",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/b09a2c1eac3d477ff40b2600959eb05930edc28d",
+   "note": "Put the private visit counter back on every page. It counts visits without cookies, and the totals are never shown on the site. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Every page (code only)",
+      "url": "https://theqcollective.org/",
+      "what": "The visit counter removed earlier this morning is back. Nothing on the pages looks different."
+     },
+     {
+      "page": "Privacy",
+      "url": "https://theqcollective.org/privacy.html",
+      "what": "Says again that we count visits without cookies, and now adds that the totals are for us only."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 10, 2026 at 8:35 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "0e7c7878ccce9151eaf5ea6caecfa9355829b364",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/0e7c7878ccce9151eaf5ea6caecfa9355829b364",
+   "note": "Added a Save my contact link for the founder, and the founder page now lists his own cell. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Home: founder section",
+      "url": "https://theqcollective.org/",
+      "what": "New Save my contact link next to Read why my name is on this."
+     },
+     {
+      "page": "Founder",
+      "url": "https://theqcollective.org/founder.html",
+      "what": "New Save my contact button. The phone line is now the founder's own cell, labeled as his."
      }
     ]
    }
