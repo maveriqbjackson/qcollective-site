@@ -16,7 +16,29 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 06 Dec 2026 17:35:05 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:21:54 -0700</lastBuildDate>
+    <item>
+      <title>Tomorrow&#x27;s shutdown deadline, the troop threat, and what you can do</title>
+      <description>Federal funding runs out at the end of Friday, December 11. Mav explains how federal funding works, what a shutdown would and wouldn&#x27;t touch in Colorado, where the fight stands after the president&#x27;s threat to move troops and stop aid to Ukraine, what the law says about that, and the one call worth making today.</description>
+      <itunes:summary>Federal funding runs out at the end of Friday, December 11. Mav explains how federal funding works, what a shutdown would and wouldn&#x27;t touch in Colorado, where the fight stands after the president&#x27;s threat to move troops and stop aid to Ukraine, what the law says about that, and the one call worth making today.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#thu-2026-12-10</link>
+      <guid isPermaLink="false">theqcollective-powerback-thu-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:21:54 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/podcast/episodes/thu-2026-12-10.mp3" length="7656949" type="audio/mpeg"/>
+      <itunes:duration>10:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <category>Thursday with Mav</category>
+      <category>Federal budget</category>
+      <category>Shutdown</category>
+      <category>Colorado</category>
+      <category>Civics</category>
+      <category>Congress</category>
+      <itunes:image href="https://theqcollective.org/podcast/cover-thursday.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/thu-2026-12-10.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Week of December 6, 2026</title>
       <description>This week on Power Back Weekly: the headline; a law you may have missed; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
