@@ -534,7 +534,7 @@
   <p><b>If you&rsquo;re a verified elected official:</b> the responses you submit, their status, and which record they concern. Published responses are public by design.</p>
   <p><b>If you write to us</b> through a form: whatever you choose to send.</p>
   <p><b>If you answer the CESA tax poll:</b> your answers and, only if you give it, your ZIP code. To count one response per person per day we keep a one-way scrambled code made from your connection and browser. It can&rsquo;t be turned back into your IP address, and we don&rsquo;t store the address itself. Only totals are ever shown.</p>
-  <p><b>No analytics:</b> we don&rsquo;t count visits or track how you move around the site. There are no analytics of any kind here.</p>
+  <p><b>Site analytics:</b> we use privacy-focused analytics that count visits without cookies and without building a profile of you. The totals are for us only and are never shown on the site.</p>
 
   <h2>What we do with it</h2>
   <p>Only what you asked for: keep you signed in, sync your saved lists, send the alerts you requested, publish official responses, and answer your messages. We do not profile you, score you, or use your activity for anything else.</p>
@@ -544,7 +544,7 @@
   <ul>
     <li><b>Supabase</b>: stores accounts and saved lists.</li>
     <li><b>Resend</b>: delivers sign-in links and alerts.</li>
-    <li><b>Cloudflare</b>: the Ask Q assistant, and the &ldquo;are you a person?&rdquo; check on our sign-up and poll forms (Turnstile). Visitors from outside the U.S. see a welcome page first: Cloudflare tells us only which country a visit comes from, and a cookie remembers for 30 days that you passed the check. Questions sent from that page go to our team by email.</li>
+    <li><b>Cloudflare</b>: analytics, the Ask Q assistant, and the &ldquo;are you a person?&rdquo; check on our sign-up and poll forms (Turnstile). Visitors from outside the U.S. see a welcome page first: Cloudflare tells us only which country a visit comes from, and a cookie remembers for 30 days that you passed the check. Questions sent from that page go to our team by email.</li>
     <li><b>Anthropic</b>: powers the Ask Q assistant; what you type there is sent to their API to generate a reply. <b>Don&rsquo;t put sensitive personal information into the assistant.</b> If a message to the assistant threatens someone, tries to get around its rules, or tries to get at our code, we keep a copy with the address it came from, to protect people and the site. Ordinary questions aren&rsquo;t kept. If a message threatens someone&rsquo;s safety, we may share it, with the address it came from, with law enforcement.</li>
     <li><b>Stripe</b>: processes donations. <b>We never see or store your card number.</b></li>
     <li><b>GitHub Pages</b>: hosts the site.</li>
@@ -588,7 +588,7 @@ fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(f)}).t
 else{m.textContent='Something went wrong. Please email team@theQcollective.org.';m.style.color='#c0392b';}})
 .catch(function(){m.textContent='Something went wrong. Please email team@theQcollective.org.';m.style.color='#c0392b';});});})();
 </script>
- 
+ <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6aff6948b0f84ed0b1530a42458bbb3b"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="q-config.js"></script><script src="q-chat.js"></script>
 <script src="site-chrome.js"></script>
 </body></html>
