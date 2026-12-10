@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09 21:05 UTC",
- "commit": "7e83f59",
+ "generated": "2026-12-10 14:56 UTC",
+ "commit": "4570e6b",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -36,7 +36,7 @@
    "bytes": 67334
   },
   "/ask.html": {
-   "sha256": "3cb282cbf194b05ff44c542bb6babbf1f604376df73533e47459262d27481f01",
+   "sha256": "f8fa80b8f71b8713dbef3e4f8a0154094e1e26a72dc3b37ceead8637aca6a85b",
    "bytes": 40915
   },
   "/audit.html": {
@@ -132,8 +132,8 @@
    "bytes": 22969
   },
   "/data/audit.json": {
-   "sha256": "d21ea35567269c07470546da8d7430b033fdd562433e6a540cd14ec078012493",
-   "bytes": 153271
+   "sha256": "a044f9618404b84a9de2a55e7c1fb10e9a10f0f8dfa92c84720ca74fc0286fe3",
+   "bytes": 154676
   },
   "/data/canary_reminder_state.json": {
    "sha256": "924f9d08362c5c967518cbde141c0dc8bd2833a330fc7f69e266880d4a09b5b2",
@@ -268,8 +268,8 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "3fc099925a5f794d73d7f40490f9e403e56e9fc0d27e004c530f0cd946ddd863",
-   "bytes": 19942
+   "sha256": "fbe5751c53e0d8d22199e4616f6625f7dd3e3550324de8a96fa835ddd5203e37",
+   "bytes": 20534
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "27fb342a2a726554d483eb8527e5d29bcce956d65b2e370759444acc04f2bb65",
@@ -278,6 +278,10 @@
   "/notes/pbw-thu-2026-11-29.html": {
    "sha256": "23c3c23c2e4c60c8d92db30b263c8d4105f7e61c16532ff016352f78e2f79714",
    "bytes": 12931
+  },
+  "/notes/pbw-thu-2026-12-10.html": {
+   "sha256": "e3eb0306474291b6ea68153e9ecd8e7ef402c03409cd8cb3be7fd30d14827747",
+   "bytes": 13264
   },
   "/notes/pbw-trailer-2026-11-15.html": {
    "sha256": "632745f00cbb4c529e1dfde6bd20572b893964e72a1929e874dddba9d7cd5d8c",
@@ -312,12 +316,12 @@
    "bytes": 27929
   },
   "/podcast/episodes.json": {
-   "sha256": "23901558d36ac39377546e2eee93418d492326b0097527d8ae6099077629bdca",
-   "bytes": 25057
+   "sha256": "d257c9ba9a732eed088086593663bdf84274a3a01977d0b9de6c03fec5261aea",
+   "bytes": 33617
   },
   "/podcast/feed.xml": {
-   "sha256": "3819f1d54f6710194a9d95d3dfa4d3ee39e3d04b5344ea35bf73dab664c24c13",
-   "bytes": 12375
+   "sha256": "6f3ef80cc0334bb16193bea21f9d2c24137bce36802f1601a3738101dea85072",
+   "bytes": 14226
   },
   "/privacy.html": {
    "sha256": "c71169111d477f2860364d85f4751d27d72012b0474a58050a331f65b3efb3c2",
