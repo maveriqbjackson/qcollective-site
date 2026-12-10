@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 9, 2026 at 2:05 PM MST",
+ "updated": "December 10, 2026 at 8:20 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4059,6 +4059,35 @@
       "page": "Integrity list job",
       "url": "https://github.com/maveriqbjackson/qcollective-site/blob/main/.github/workflows/integrity.yml",
       "what": "Signs any new page automatically before it rebuilds the public file list."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 10, 2026 at 8:20 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "555492ef6e1b796419b08bc1ef23dca69cedda80",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/555492ef6e1b796419b08bc1ef23dca69cedda80",
+   "note": "Corrected the written transcripts of every Power Back Weekly episode. The automatic transcriber had misspelled the founder's name and misheard several words. The audio is unchanged. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Podcast transcripts (8 episodes)",
+      "url": "https://theqcollective.org/podcast/transcripts/thu-2026-12-10.vtt",
+      "what": "The founder's name is spelled maveriQ B Jackson. In the Dec 10 episode: Hegseth, Scalise, SNAP and WIC, Navy shipbuilding, raised the stakes, and other misheard words now match what was said."
+     },
+     {
+      "page": "How transcripts are made",
+      "url": "https://github.com/maveriqbjackson/qcollective-site/blob/main/podcast_lib.py",
+      "what": "Each new transcript is now checked against the script it was read from, names are always spelled right, and numbers and web addresses stay whole."
+     },
+     {
+      "page": "Ask",
+      "url": "https://theqcollective.org/ask.html",
+      "what": "The Q Collective, with a capital T."
      }
     ]
    }
