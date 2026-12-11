@@ -159,15 +159,35 @@ def stitch(body_path, out_path):
 
 
 def level(in_path, out_path):
-    """Mav's own recording (any format a phone or browser makes) -> a leveled podcast mp3, silence trimmed at both ends."""
+    """Mav's own recording (any format a phone or browser makes) -> a mastered podcast mp3, silence trimmed at both ends.
+    Dec 11, 2026: one loudness pass let quiet stretches stay quiet (episode 7 dipped 15 dB below the rest), so now it:
+    cuts rumble, takes out steady hiss, evens the voice out over time (the quiet parts come up, the loud parts don't
+    jump), gently compresses, then sets podcast loudness (-16 LUFS) in two measured passes so it lands right."""
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg is not installed")
     trim = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
             "silenceremove=start_periods=1:start_threshold=-45dB,areverse,")
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", in_path, "-af",
-           trim + "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100",
+    master = (trim + "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono,"
+              "highpass=f=70,afftdn=nr=12:nf=-45:tn=1,"
+              "dynaudnorm=f=300:g=11:m=20:p=0.9:r=0.25:s=0,"
+              "acompressor=threshold=-24dB:ratio=3:attack=10:release=250:makeup=2,"
+              "agate=threshold=0.008:ratio=2.5:attack=8:release=300:range=0.25,"
+              "alimiter=limit=0.89")
+    target = "loudnorm=I=-16:TP=-1.5:LRA=6"
+    # pass 1: measure
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", in_path, "-af", master + "," + target + ":print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True, timeout=900)
+    final = target
+    try:
+        m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
+        final = (target + ":measured_I={input_i}:measured_TP={input_tp}:measured_LRA={input_lra}:measured_thresh={input_thresh}"
+                 ":offset={target_offset}:linear=true").format(**m)
+    except Exception:
+        print("[podcast] loudness measure skipped, using one pass", flush=True)
+    # pass 2: master and encode
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", in_path, "-af", master + "," + final + ",aresample=44100",
            "-ac", "1", "-ar", "44100", "-b:a", "96k", out_path]
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=900)
     if r.returncode != 0:
         raise RuntimeError("ffmpeg: " + r.stderr[-400:])
 
