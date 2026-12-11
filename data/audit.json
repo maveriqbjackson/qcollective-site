@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 10, 2026 at 8:35 AM MST",
+ "updated": "December 10, 2026 at 5:55 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4160,6 +4160,37 @@
       "page": "Founder",
       "url": "https://theqcollective.org/founder.html",
       "what": "New Save my contact button. The phone line is now the founder's own cell, labeled as his."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 10, 2026 at 5:55 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "c15887b",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/c15887b",
+   "note": "Election results update: Oregon certified its Nov. 3 results on Thursday morning, Dec. 10; no race calls changed, and Louisiana's two House runoffs are still set for Dec. 12.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "Oregon added to the list of states that have certified; dates and sources updated.",
+      "before": "Virginia (Dec. 7) and Pennsylvania (Dec. 8) have also certified",
+      "after": "Virginia (Dec. 7), Pennsylvania (Dec. 8) and Oregon (Dec. 10) have also certified"
+     },
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "Sources lines now cite Oregon's Dec. 10 certification (KEZI 9 and Apple Valley News Now)."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: Oregon certifies its results (Dec. 10)."
      }
     ]
    }
