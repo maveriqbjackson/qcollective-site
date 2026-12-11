@@ -782,6 +782,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "or-certified-2026",
+   "date": "2026-12-10",
+   "precision": "day",
+   "kind": "watch",
+   "title": "Oregon certifies its results",
+   "summary": "Oregon Secretary of State Tobias Read certified the state's Nov. 3 general election results on Thursday morning, Dec. 10, so its results are now final. No recount was reported.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
