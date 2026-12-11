@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 10, 2026 at 5:55 PM MST",
+ "updated": "December 11, 2026 at 10:04 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4191,6 +4191,25 @@
       "page": "Timeline",
       "url": "timeline.html",
       "what": "New entry: Oregon certifies its results (Dec. 10)."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 11, 2026 at 10:04 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "cbffa6cce0d56131efb0ae62f1250b528ed980b5",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/cbffa6cce0d56131efb0ae62f1250b528ed980b5",
+   "note": "Power Back Weekly episode 7: the audio was leveled so the quieter stretches are as easy to hear as the rest. Same words, same length. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Podcast: Tomorrow's shutdown deadline, the troop threat, and what you can do",
+      "url": "https://theqcollective.org/notes/pbw-thu-2026-12-10.html",
+      "what": "Audio leveled (steadier volume, podcast-standard loudness). The words and running time are unchanged."
      }
     ]
    }
