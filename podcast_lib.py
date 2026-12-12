@@ -35,7 +35,7 @@ SHOW = {
     "title": "Power Back Weekly",
     "author": "The Q Collective",
     "owner": "The Q Collective",
-    "email": "team@theqcollective.org",
+    "email": "maveriqbjackson@proton.me",  # feed owner email: Apple and Spotify send ownership codes here (Mav, Dec 12, 2026)
     "language": "en-us",
     "category": ("Government", None),
     "category2": ("News", "Politics"),
