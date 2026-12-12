@@ -23,7 +23,7 @@
     "#qa-back.on #qa-card{transform:none}" +
     "#qa-top{background:#122848;color:#fff;padding:22px 24px 18px;position:relative}" +
     "#qa-top .q{position:absolute;right:-8px;top:-26px;font-family:'Playfair Display',serif;font-weight:900;font-size:120px;color:rgba(255,255,255,.06);pointer-events:none}" +
-    "#qa-kick{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#D4AF50;margin-bottom:6px}" +
+    "#qa-kick{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#D4AF50;margin-bottom:6px}" +
     "#qa-top h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:800;line-height:1.15;margin:0;position:relative}" +
     "#qa-x{position:absolute;top:14px;right:16px;width:28px;height:28px;border:0;background:rgba(255,255,255,.12);color:#fff;border-radius:50%;font-size:16px;line-height:1;cursor:pointer}" +
     "#qa-x:hover{background:rgba(255,255,255,.25)}" +
@@ -41,7 +41,7 @@
     "#qa-go:hover{background:#D4AF50}#qa-go:disabled{opacity:.6;cursor:default}" +
     "#qa-msg{font-size:13px;margin-top:9px;min-height:18px}" +
     "#qa-msg.ok{color:#1f7a44}#qa-msg.err{color:#b23b3b}" +
-    "#qa-later{display:block;width:100%;text-align:center;margin-top:14px;background:none;border:0;color:#8a8a8a;font-size:12px;cursor:pointer;font-family:'DM Mono',monospace}" +
+    "#qa-later{display:block;width:100%;min-height:40px;text-align:center;margin-top:6px;background:none;border:0;color:#8a8a8a;font-size:12px;cursor:pointer;font-family:'DM Mono',monospace}" +
     "#qa-later:hover{color:#122848}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 

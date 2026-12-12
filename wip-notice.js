@@ -71,6 +71,7 @@
       + 'html.qc-wip-on .qc-bubble{bottom:calc(var(--qc-wip-h,0px) + 24px)}'
       + 'html.qc-wip-on .qcb{bottom:calc(var(--qc-wip-h,0px) + 92px)}'
       + 'html.qc-wip-on .qc-tip{display:none}}'
+      + '@media(max-width:460px){html.qc-wip-on .qc-bubble{bottom:calc(var(--qc-wip-h,0px) + 20px)}html.qc-wip-on .qcb{bottom:calc(var(--qc-wip-h,0px) + 29px)}}'
       + '@media(prefers-reduced-motion:reduce){.qc-wip{transition:opacity .2s ease}.qc-wip{transform:none}}';
     var s = document.createElement("style");
     s.id = "qc-wip-css";
