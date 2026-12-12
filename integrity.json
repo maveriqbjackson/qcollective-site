@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12 00:44 UTC",
- "commit": "47eeed1",
+ "generated": "2026-12-12 16:06 UTC",
+ "commit": "d7f9f6d",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -132,8 +132,8 @@
    "bytes": 22969
   },
   "/data/audit.json": {
-   "sha256": "9c0bf7e1069b144196ca1bd5e84d44deafe6eb4765b12af90bb77725d15f1624",
-   "bytes": 161599
+   "sha256": "df6da2e883e7feae0ee1127473fa6813db81aa1dd6181e90019be363ca04fb14",
+   "bytes": 162881
   },
   "/data/canary_reminder_state.json": {
    "sha256": "924f9d08362c5c967518cbde141c0dc8bd2833a330fc7f69e266880d4a09b5b2",
@@ -268,8 +268,8 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "fbe5751c53e0d8d22199e4616f6625f7dd3e3550324de8a96fa835ddd5203e37",
-   "bytes": 20534
+   "sha256": "33ddc7a6ced57f0fcb42bb7a6698d40649462b5f22f7fe57bd0678ee34b17f73",
+   "bytes": 20925
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "27fb342a2a726554d483eb8527e5d29bcce956d65b2e370759444acc04f2bb65",
@@ -320,8 +320,8 @@
    "bytes": 33617
   },
   "/podcast/feed.xml": {
-   "sha256": "6f3ef80cc0334bb16193bea21f9d2c24137bce36802f1601a3738101dea85072",
-   "bytes": 14226
+   "sha256": "b59f0f20089c60601468788bb855108cd61776735331a94f72e7d716a8321f4e",
+   "bytes": 14228
   },
   "/privacy.html": {
    "sha256": "f2d29e20431d268bb4e847aac76a4417f6b95adbe70dcab8b250abdc9300e5f6",
@@ -403,6 +403,10 @@
    "sha256": "7c9c705c67000a8c2d2b437ba1f84a1b3458982537a7b18ef607d6a7510b135f",
    "bytes": 37976
   },
+  "/shutdown-averted-what-passed.html": {
+   "sha256": "6e20a514603ff06a0c73eaf837c72b7b8f34339da6c36729dbd4edcbf382765a",
+   "bytes": 14431
+  },
   "/shutdown-deadline-troop-threat.html": {
    "sha256": "cf605721b7c48055032b8c27fa4f7fe787a72ba96fc9f676f2410014a2376c1b",
    "bytes": 16613
@@ -412,8 +416,8 @@
    "bytes": 27756
   },
   "/sitemap.xml": {
-   "sha256": "5f44625a240afc008f844279cae6381f827b073bbda787c4c65d54e1e9650905",
-   "bytes": 4916
+   "sha256": "832ac6a6911ce0ae94e998ce71e22d7d418ca359bc88e404e4029fa4df5ba9cd",
+   "bytes": 5052
   },
   "/state-profile.html": {
    "sha256": "1b027aa151b51db32eb9071558994a4341a10a1f262e02478f2a3fde915a721a",
