@@ -796,6 +796,20 @@
      "href": "election-2026-map.html"
     }
    ]
+  },
+  {
+   "id": "ca-certified-2026",
+   "date": "2026-12-11",
+   "precision": "day",
+   "kind": "watch",
+   "title": "California certifies its results",
+   "summary": "California Secretary of State Shirley N. Weber certified the state's Nov. 3 general election results on Friday, Dec. 11, so its results are now final. About 13.5 million Californians voted, 58.15% of registered voters.",
+   "links": [
+    {
+     "label": "National map",
+     "href": "election-2026-map.html"
+    }
+   ]
   }
  ]
 }
