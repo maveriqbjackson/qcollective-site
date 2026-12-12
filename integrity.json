@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12 20:24 UTC",
- "commit": "9befd72",
+ "generated": "2026-12-12 22:55 UTC",
+ "commit": "b56a7a8",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -132,8 +132,8 @@
    "bytes": 22969
   },
   "/data/audit.json": {
-   "sha256": "ad03387b277614815f09443b0210c0de247fece13749bdcceb3b379d18393ecb",
-   "bytes": 166062
+   "sha256": "ea60bba18654a9b1139c4a71e632675ce2f43b93652533208fc1a5b447797f6f",
+   "bytes": 167008
   },
   "/data/canary_reminder_state.json": {
    "sha256": "924f9d08362c5c967518cbde141c0dc8bd2833a330fc7f69e266880d4a09b5b2",
@@ -312,8 +312,8 @@
    "bytes": 15483
   },
   "/podcast.html": {
-   "sha256": "5901dba9e6819cbc365844a39a45cf1051bfc4d11bff7b81febe445c4b7ecf69",
-   "bytes": 27929
+   "sha256": "34a29a020acf16a4496403ca14fd3546e12f89afb50ab22baa099ee5400d8f24",
+   "bytes": 28020
   },
   "/podcast/episodes.json": {
    "sha256": "524334f4b8d7e0d6af742a29081c5caeaba1ff77b0f024dcfadc50446ee28450",
