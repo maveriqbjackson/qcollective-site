@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 11, 2026 at 10:28 AM MST",
+ "updated": "December 11, 2026 at 5:43 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4229,6 +4229,37 @@
       "page": "Podcast publishing (behind the scenes)",
       "url": "https://theqcollective.org/podcast/",
       "what": "Each recording is evened out, cleaned of steady hiss and set to podcast loudness before it goes up. Episodes already posted are unchanged except episode 7, fixed earlier today."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 11, 2026 at 5:43 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "e09d9cb",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/e09d9cb",
+   "note": "Election results update: California certified its Nov. 3 results on Friday, Dec. 11; no race calls changed, and Louisiana's two House runoffs are still set for Dec. 12.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "National election map",
+      "url": "election-2026-map.html",
+      "what": "California added to the list of states that have certified; dates and sources updated.",
+      "before": "Pennsylvania (Dec. 8) and Oregon (Dec. 10) have also certified",
+      "after": "Pennsylvania (Dec. 8), Oregon (Dec. 10) and California (Dec. 11) have also certified"
+     },
+     {
+      "page": "Election 2026 (Colorado)",
+      "url": "election-2026.html",
+      "what": "Sources lines now cite California's Dec. 11 certification (Secretary of State press release)."
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry: California certifies its results (Dec. 11)."
      }
     ]
    }
