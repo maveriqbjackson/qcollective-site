@@ -37,10 +37,10 @@
     "#qa-list li b{color:#122848}" +
     "#qa-sub{border-top:1px solid #eee;padding-top:16px}" +
     "#qa-sub p{font-size:13.5px;color:#4a4a4a;margin:0 0 10px}#qa-sub p b{color:#122848}" +
-    "#qa-form{display:flex;gap:8px}" +
+    "#qa-form{display:flex;flex-wrap:wrap;gap:8px}#qa-form input{flex:1 1 180px;min-width:0}" +
     "#qa-email{flex:1;border:1px solid #d8d2c4;border-radius:8px;padding:11px 12px;font-size:14px;font-family:inherit}" +
     "#qa-email:focus{outline:none;border-color:#B8962E}" +
-    "#qa-go{border:0;background:#B8962E;color:#122848;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.5px;text-transform:uppercase;font-weight:600;padding:0 16px;border-radius:8px;cursor:pointer}" +
+    "#qa-go{border:0;background:#B8962E;color:#122848;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.5px;text-transform:uppercase;font-weight:600;padding:0 16px;border-radius:8px;cursor:pointer;min-height:44px;white-space:nowrap;flex:0 0 auto}" +
     "#qa-go:hover{background:#D4AF50}#qa-go:disabled{opacity:.6;cursor:default}" +
     "#qa-msg{font-size:13px;margin-top:9px;min-height:18px}" +
     "#qa-msg.ok{color:#1f7a44}#qa-msg.err{color:#b23b3b}" +
