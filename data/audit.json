@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 12, 2026 at 1:20 PM MST",
+ "updated": "December 12, 2026 at 3:54 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4360,6 +4360,27 @@
       "what": "Title and summary no longer say tomorrow, and note that the shutdown was averted. The recording and transcript stay as spoken.",
       "before": "Tomorrow's shutdown deadline, the troop threat, and what you can do",
       "after": "The December 11 shutdown deadline, the troop threat, and what you can do"
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 12, 2026 at 3:54 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "1c97ffb",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/1c97ffb",
+   "note": "Power Back Weekly page: the line shown when the episode list hasn't loaded no longer says the first episode is coming, since episodes are out.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Power Back Weekly",
+      "url": "podcast.html",
+      "what": "The episode list's fallback line now points to the feed and episode emails, and names no date or count so it stays accurate.",
+      "before": "The first episode is on its way. Get the Sunday Update by email and you'll hear it first.",
+      "after": "Every episode is listed right here. If you don't see them, follow the feed in any podcast app or get each new episode by email."
      }
     ]
    }
