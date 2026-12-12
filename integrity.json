@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12 16:06 UTC",
- "commit": "d7f9f6d",
+ "generated": "2026-12-12 20:20 UTC",
+ "commit": "2e2a874",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -60,8 +60,8 @@
    "bytes": 56881
   },
   "/canary.html": {
-   "sha256": "228d9bb5db97f47e7b803f46dcb677c1e647337a1ba65998a126372043c1c7fc",
-   "bytes": 17217
+   "sha256": "550d56271596cd8aa4b3d55c55c0cdfcc1cf58cdffcd0ba738564a82aa7a1ae4",
+   "bytes": 17663
   },
   "/cesa-explained.html": {
    "sha256": "d7b291f55fce2a62ab1316ed52824d92f1db8ed2a1799bd4c299ab5e8fb8e6ae",
@@ -132,8 +132,8 @@
    "bytes": 22969
   },
   "/data/audit.json": {
-   "sha256": "df6da2e883e7feae0ee1127473fa6813db81aa1dd6181e90019be363ca04fb14",
-   "bytes": 162881
+   "sha256": "ad03387b277614815f09443b0210c0de247fece13749bdcceb3b379d18393ecb",
+   "bytes": 166062
   },
   "/data/canary_reminder_state.json": {
    "sha256": "924f9d08362c5c967518cbde141c0dc8bd2833a330fc7f69e266880d4a09b5b2",
@@ -184,8 +184,8 @@
    "bytes": 21300
   },
   "/data/timeline.json": {
-   "sha256": "aa0f49383884631d3dcef4cffc0bb5841feea5d27bb9de2cdf0349cb4a194c40",
-   "bytes": 33200
+   "sha256": "63159000a54b19a703d21ebdbdb68e5594349dca56f6a42703df08ac20ec66cd",
+   "bytes": 33417
   },
   "/data/transition_2027.json": {
    "sha256": "841e7221cdd9a7eea520114a6f99983e8b024a3a8911001971430dfbf3e6b5d2",
@@ -244,8 +244,8 @@
    "bytes": 33564
   },
   "/hub.html": {
-   "sha256": "2ba56311db18843b965d74e0ece5c76d76ff4a57696e687b7ea20235659eb2e9",
-   "bytes": 77236
+   "sha256": "503d321d9cdc939d30b237e72e4bfcdd18d42e0b6562488bff9a0db4b9b9ab31",
+   "bytes": 77849
   },
   "/humans.txt": {
    "sha256": "2a7acf99a5e273b7f9554d93e927a2d6c290a2c82ebfb9569f7e16e1e7c9b4f7",
@@ -268,8 +268,8 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "33ddc7a6ced57f0fcb42bb7a6698d40649462b5f22f7fe57bd0678ee34b17f73",
-   "bytes": 20925
+   "sha256": "7cd47cc7700ad5fc37aecb6998ffe1f737146fee8717c8524fe545a87b56123b",
+   "bytes": 21114
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "27fb342a2a726554d483eb8527e5d29bcce956d65b2e370759444acc04f2bb65",
@@ -280,8 +280,8 @@
    "bytes": 12931
   },
   "/notes/pbw-thu-2026-12-10.html": {
-   "sha256": "e3eb0306474291b6ea68153e9ecd8e7ef402c03409cd8cb3be7fd30d14827747",
-   "bytes": 13264
+   "sha256": "ba04b8394c937029328ff927b641fa6c48f22186bbd93cc6c3fc56ddf8478ce1",
+   "bytes": 13831
   },
   "/notes/pbw-trailer-2026-11-15.html": {
    "sha256": "632745f00cbb4c529e1dfde6bd20572b893964e72a1929e874dddba9d7cd5d8c",
@@ -316,12 +316,12 @@
    "bytes": 27929
   },
   "/podcast/episodes.json": {
-   "sha256": "d257c9ba9a732eed088086593663bdf84274a3a01977d0b9de6c03fec5261aea",
-   "bytes": 33617
+   "sha256": "a3c1a25df09dacbb9ab36b07e51beff685cc9aa88ca0943da58bc203ba17f58b",
+   "bytes": 33806
   },
   "/podcast/feed.xml": {
-   "sha256": "b59f0f20089c60601468788bb855108cd61776735331a94f72e7d716a8321f4e",
-   "bytes": 14228
+   "sha256": "e95345b8651cb1bf7de6345db5e32cc09ea506f18dde80011914f8c3558dab8d",
+   "bytes": 14606
   },
   "/privacy.html": {
    "sha256": "f2d29e20431d268bb4e847aac76a4417f6b95adbe70dcab8b250abdc9300e5f6",
@@ -344,8 +344,8 @@
    "bytes": 6115
   },
   "/q-chat.js": {
-   "sha256": "a12cb4498c2baae68a5e2fb4b5f616fad9849b03b44dc69438c43461cba8c5c9",
-   "bytes": 17993
+   "sha256": "c80d46b86fe30124ccad65b949467e6f702da15b0e5a66649662cdc7de44d5fd",
+   "bytes": 18026
   },
   "/q-chrome.css": {
    "sha256": "005712a354a5c4330dbefe566028de58868410c285a98bc9167b1f12bb822c31",
@@ -392,8 +392,8 @@
    "bytes": 11668
   },
   "/q-timeline.js": {
-   "sha256": "102ab5ee8ca6b8abebb4d4e93fe2c1423d085ade0d8784de984244b14f3fd847",
-   "bytes": 13780
+   "sha256": "ffe7fdb98115f022d2f2d0884b38c15df22d499000ff6d57cc4d81f9da3b8689",
+   "bytes": 13839
   },
   "/request-advocacy.html": {
    "sha256": "3a0d643e223cc8b2ef5fd830507d7bad201b8580f30c095433e0207db34216d3",
@@ -464,8 +464,8 @@
    "bytes": 13769
   },
   "/wip-notice.js": {
-   "sha256": "30d97f15b5be718c7c52ef942a3ea5621e867ca44d3973866805a3821367a4e8",
-   "bytes": 5056
+   "sha256": "bae815a626f144d1ff03c4d52a64df48f9d5786d9f2ef5aaa4d6e37d8f472d4f",
+   "bytes": 5674
   },
   "/work-with-us.html": {
    "sha256": "ddc6a4890f57518305939282a537bf5c932dd3b61da78fc10e86ad45321dc4d1",
