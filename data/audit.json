@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 12, 2026 at 9:20 AM MST",
+ "updated": "December 12, 2026 at 1:20 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4296,6 +4296,70 @@
       "what": "Feed owner email changed so Apple Podcasts and Spotify send ownership codes to the founder.",
       "before": "team@theqcollective.org",
       "after": "maveriqbjackson@proton.me"
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 12, 2026 at 1:20 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "3131bb7",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/3131bb7",
+   "note": "Fixes from a review of the public site: clearer dates on the Hub, the 2027 session countdown, election results under their own label, canary times in Mountain Time, the canary's co-sign rule, a notice that covered buttons on phones, and an episode title that had gone out of date. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Accountability Hub",
+      "url": "hub.html",
+      "what": "The status line now shows when our engine last checked the scores, next to the date the voting data last changed. Between sessions the voting data doesn't move, so it no longer reads as overdue.",
+      "before": "last updated August 9, 2026 · refresh may be overdue",
+      "after": "scores last checked December 6, 2026 · voting data current as of August 9, 2026"
+     },
+     {
+      "page": "Accountability Hub",
+      "url": "hub.html",
+      "what": "The 2027 session countdown now counts to Monday, January 11, 2027, the date set by HJR26-1031.",
+      "before": "Counted to January 13",
+      "after": "Counts to January 11"
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "Election calls and certifications, in Colorado and other states, now carry the label Election results. Colorado law we're watching is kept for the AI laws we follow.",
+      "before": "Colorado law we're watching (on California, Oregon and other states' results)",
+      "after": "Election results"
+     },
+     {
+      "page": "Home",
+      "url": "index.html",
+      "what": "What we just did shows the same corrected labels."
+     },
+     {
+      "page": "Canary",
+      "url": "canary.html",
+      "what": "Every signing time now shows in Mountain Time for every reader, instead of the reader's own clock.",
+      "before": "Times in the reader's time zone (UTC on some devices)",
+      "after": "Times in Mountain Time"
+     },
+     {
+      "page": "Canary",
+      "url": "canary.html#signers",
+      "what": "New: how a signing counts. The founder's signature renews the canary on its own. Anyone else who signs in his place needs a second signer before it renews. Our signing system now enforces this."
+     },
+     {
+      "page": "Every page with an in-progress notice",
+      "url": "hub.html",
+      "what": "On phones, the in-progress notice no longer covers the chat button and the canary badge. They move up above it while it shows."
+     },
+     {
+      "page": "Power Back Weekly: The December 11 shutdown deadline, the troop threat, and what you can do",
+      "url": "notes/pbw-thu-2026-12-10.html",
+      "what": "Title and summary no longer say tomorrow, and note that the shutdown was averted. The recording and transcript stay as spoken.",
+      "before": "Tomorrow's shutdown deadline, the troop threat, and what you can do",
+      "after": "The December 11 shutdown deadline, the troop threat, and what you can do"
      }
     ]
    }
