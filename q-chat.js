@@ -162,7 +162,7 @@
         if (!s) { txt = "Not signed yet"; col = "#b23b2a"; word = "not signed yet"; }
         else {
           var at = new Date(s.signed_at), days = Math.floor((Date.now() - at.getTime()) / 864e5), iv = d.interval_days || 7, gr = d.grace_days || 3;
-          txt = "Signed " + at.toLocaleDateString([], { month: "short", day: "numeric" });
+          txt = "Signed " + at.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "America/Denver" });
           if (days <= iv) { col = "#2e7d4f"; word = "current"; }
           else if (days <= iv + gr) { col = "#c9971c"; word = "due for renewal"; }
           else { col = "#b23b2a"; word = "overdue"; txt = "Overdue · " + txt; }

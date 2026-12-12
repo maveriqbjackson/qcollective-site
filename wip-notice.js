@@ -63,7 +63,11 @@
       + '.qc-wip-x{flex:0 0 auto;background:none;border:none;color:#9db4d0;font-size:18px;'
       + 'line-height:1;cursor:pointer;padding:0 2px;margin:-2px -2px 0 4px}'
       + '.qc-wip-x:hover{color:#fff}'
-      + '@media(max-width:520px){.qc-wip{left:12px;right:12px;bottom:12px;max-width:none}}'
+      + '@media(max-width:520px){.qc-wip{left:12px;right:12px;bottom:12px;max-width:none}'
+      /* On a phone the notice spans the bottom edge, so the chat button and the canary badge move up above it while it shows. */
+      + 'html.qc-wip-on .qc-bubble{bottom:calc(var(--qc-wip-h,0px) + 24px)}'
+      + 'html.qc-wip-on .qcb{bottom:calc(var(--qc-wip-h,0px) + 92px)}'
+      + 'html.qc-wip-on .qc-tip{display:none}}'
       + '@media(prefers-reduced-motion:reduce){.qc-wip{transition:opacity .2s ease}.qc-wip{transform:none}}';
     var s = document.createElement("style");
     s.id = "qc-wip-css";
@@ -97,12 +101,16 @@
       + '</div>';
 
     document.body.appendChild(el);
+    var root = document.documentElement;
+    function lift() { root.style.setProperty("--qc-wip-h", el.offsetHeight + "px"); }
+    window.addEventListener("resize", function () { if (el.parentNode) lift(); });
     el.querySelector(".qc-wip-x").addEventListener("click", function () {
       el.classList.remove("show");
+      root.classList.remove("qc-wip-on");
       remember();
       setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 400);
     });
-    setTimeout(function () { el.classList.add("show"); }, cfg.delay);
+    setTimeout(function () { lift(); el.classList.add("show"); root.classList.add("qc-wip-on"); }, cfg.delay);
   }
 
   if (document.readyState === "loading") {

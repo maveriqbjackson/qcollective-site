@@ -1,5 +1,5 @@
 {
- "_how_to_edit": "Add a new entry by copying any block below, pasting it inside the entries list, and changing the words. Order does not matter: the site sorts by date and moves an item from 'Coming up' to 'Done' on its own once the date passes. kind can be: filing, bill, site, watch, session. precision can be day or month. points, why and links are optional. Set featured to true to give an entry the gold highlight.",
+ "_how_to_edit": "Add a new entry by copying any block below, pasting it inside the entries list, and changing the words. Order does not matter: the site sorts by date and moves an item from 'Coming up' to 'Done' on its own once the date passes. kind can be: filing, bill, site, watch, election, session. Use watch for Colorado laws we follow, and election for election results and certifications, in any state. precision can be day or month. points, why and links are optional. Set featured to true to give an entry the gold highlight.",
  "entries": [
   {
    "id": "cesa-165",
@@ -263,7 +263,7 @@
    "id": "election-day-2026",
    "date": "2026-11-03",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Colorado and the country vote",
    "summary": "Colorado elects a new governor, attorney general, secretary of state and treasurer, all 65 state House seats, 21 state Senate seats, eight U.S. House seats and 14 statewide ballot measures."
   },
@@ -318,7 +318,7 @@
    "id": "county-certify-2026",
    "date": "2026-11-25",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Colorado counties certify their results",
    "summary": "Every county canvass board has until today to certify its count. It's also the last day to request a recount."
   },
@@ -326,7 +326,7 @@
    "id": "state-certify-2026",
    "date": "2026-11-27",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Colorado certifies the 2026 results",
    "summary": "The Secretary of State certified Colorado's 2026 general election on Nov. 27, ahead of the Nov. 30 deadline, so the results are official and final. No race we track was close enough for a mandatory recount, and there were no recounts in state legislative races. Jeff Livingston (D) won House District 15 by 551 votes, the closest legislative race."
   },
@@ -334,7 +334,7 @@
    "id": "co-house-final-2026",
    "date": "2026-11-28",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Every Colorado state House seat is decided",
    "summary": "After certification, Michelle Tweed (D) won House District 21, a pickup, and Rep. Ken DeGraaf (R) held District 22. Democrats will hold the state House 49 to 16."
   },
@@ -365,7 +365,7 @@
    "id": "co5-called-2026",
    "date": "2026-11-05",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Colorado's 5th District is called",
    "summary": "The AP called the 5th Congressional District for Jessica Killin (D) over Jeff Crank (R). It's the first time a Democrat has won the seat. The 3rd and 4th are still being counted.",
    "links": [
@@ -379,7 +379,7 @@
    "id": "co3-called-2026",
    "date": "2026-11-06",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Colorado's 3rd District is called",
    "summary": "The AP called the 3rd Congressional District for Jeff Hurd (R), re-elected over Dwayne Romero (D). Colorado voters also passed Amendment 87, the graduated income tax, and rejected Prop 136. The 4th is still being counted.",
    "links": [
@@ -393,7 +393,7 @@
    "id": "co-senate-called-2026",
    "date": "2026-11-06",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Every Colorado state Senate race is called",
    "summary": "Tony Exum Sr. (D) held Senate District 11, giving Democrats 24 of 35 seats, a two-thirds supermajority. Republicans held state House Districts 14, 48 and 64. Prop 135 passed and Amendment 85 failed. The 4th Congressional District, six state House races and Prop 137 are still being counted.",
    "links": [
@@ -407,7 +407,7 @@
    "id": "co-prop137-called-2026",
    "date": "2026-11-07",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Prop 137 passes; two more Colorado House seats called",
    "summary": "Colorado voters passed Prop 137, so the sporting goods sales tax goes to conservation and wildfire work. Every statewide measure is now decided. Republicans held state House Districts 39 and 44. The 4th Congressional District and four state House races are still being counted.",
    "links": [
@@ -435,7 +435,7 @@
    "id": "co-hd51-called-2026",
    "date": "2026-11-07",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Colorado House District 51 is called",
    "summary": "The AP called state House District 51 for Jacki Marsh (D) over Amy Parks (R), a pickup from Republicans. Democrats now hold 47 of 65 state House seats, with Districts 15, 21 and 22 and the 4th Congressional District still being counted.",
    "links": [
@@ -449,7 +449,7 @@
    "id": "ms-senate-called-2026",
    "date": "2026-11-11",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Mississippi's U.S. Senate race is called",
    "summary": "AP called Mississippi's U.S. Senate race for Scott Colom (D), and Cindy Hyde-Smith (R) conceded. Democrats now hold at least 55 Senate seats, with Alaska still counting. Mississippi certifies Dec. 3.",
    "links": [
@@ -463,7 +463,7 @@
    "id": "me-2-called-2026",
    "date": "2026-11-12",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Maine's 2nd District goes to Paul LePage",
    "summary": "Maine's ranked-choice tally confirmed Paul LePage (R) over Matt Dunlap (D), 50.8% to 49.2%, in a seat Democrats held. It is the third U.S. House seat Republicans picked up this year. Vermont and Wyoming have also certified their results.",
    "links": [
@@ -477,7 +477,7 @@
    "id": "ks-gov-called-2026",
    "date": "2026-11-12",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Kansas governor's race goes to Cindy Holscher",
    "summary": "AP called the Kansas governor's race for Cindy Holscher (D) over Ty Masterson (R), nine days after Election Day, with Holscher just over 7,000 votes ahead. Democrats keep the seat Gov. Laura Kelly leaves. Masterson had not conceded, and a recount must be requested by Nov. 17.",
    "links": [
@@ -491,7 +491,7 @@
    "id": "co-4-called-2026",
    "date": "2026-11-13",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Colorado's 4th District goes to Eileen Laubacher",
    "summary": "AP called Colorado's 4th congressional district for Eileen Laubacher (D) over Rep. Lauren Boebert (R), 48.8% to 47.9%, a margin of about 3,500 votes. That is outside Colorado's automatic recount range, and Boebert said she called Laubacher to congratulate her. All 8 of Colorado's U.S. House seats are now called.",
    "links": [
@@ -505,7 +505,7 @@
    "id": "ak-gov-called-2026",
    "date": "2026-11-13",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Alaska's governor's race goes to Jonathan Kreiss-Tomkins",
    "summary": "AP called Alaska's governor's race for Jonathan Kreiss-Tomkins (D) after he topped 50% of first choices, so no ranked-choice tally was needed. It is a pickup from Republicans, the sixth governorship Democrats flipped this year.",
    "links": [
@@ -519,7 +519,7 @@
    "id": "ak-senate-called-2026",
    "date": "2026-11-17",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Alaska's Senate race goes to Mary Peltola, the last Senate call",
    "summary": "AP called Alaska's U.S. Senate race for Mary Peltola (D) over Sen. Dan Sullivan (R), with Peltola at 50.1% of first choices, so no ranked-choice tally was needed. Every Senate race is now called, and Democrats will hold 56 seats, counting the two independents who vote with them. Alaska certifies Nov. 25.",
    "links": [
@@ -533,7 +533,7 @@
    "id": "ak-house-called-2026",
    "date": "2026-11-18",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Alaska's U.S. House seat stays with Nick Begich",
    "summary": "AP called Alaska's at-large U.S. House seat for Rep. Nick Begich (R) after the state's ranked-choice tally, 51.4% to 48.6% over independent Bill Hill, who conceded. It is a Republican hold. That leaves 6 House races uncalled nationally, two of them headed to Louisiana runoffs on Dec. 12.",
    "links": [
@@ -547,7 +547,7 @@
    "id": "mn-certify-cd1-recount-2026",
    "date": "2026-11-19",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Minnesota certifies; its 1st district goes to a recount",
    "summary": "Minnesota's State Canvassing Board certified the state's results, with Jake Johnson (D) ahead of Rep. Brad Finstad (R) by 324 votes in the 1st congressional district. Finstad requested a publicly funded recount, a hand count starting Nov. 30, with the board set to certify it Dec. 8. AP has not called the race.",
    "links": [
@@ -591,7 +591,7 @@
    "id": "nc5-called-hubbard-2026",
    "date": "2026-11-22",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "North Carolina's 5th goes to Chuck Hubbard after a recount",
    "summary": "AP called North Carolina's 5th congressional district for Chuck Hubbard (D) over Rep. Virginia Foxx (R) after a machine recount changed one vote, leaving Hubbard about 330 votes ahead. Foxx conceded. It is a Democratic pickup. Two days earlier, Ashley Bell (D) conceded the 10th district to Rep. Pat Harrigan (R). That leaves 4 House races uncalled nationally.",
    "links": [
@@ -605,7 +605,7 @@
    "id": "tn4-called-broderick-2026",
    "date": "2026-11-24",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Tennessee's 4th goes to Victoria Broderick",
    "summary": "AP called Tennessee's 4th congressional district for Victoria Broderick (D) over Rep. Scott DesJarlais (R), with Broderick about 360 votes ahead. DesJarlais had conceded Nov. 16. It is a Democratic pickup and gives Democrats 259 House seats. Alaska (Nov. 23) and North Carolina (Nov. 24) also certified their results. That leaves 3 House races uncalled nationally: Minnesota's 1st, headed to a recount from Nov. 30, and two Louisiana runoffs on Dec. 12.",
    "links": [
@@ -619,7 +619,7 @@
    "id": "certifications-nov24-2026",
    "date": "2026-11-24",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "More states certify their results",
    "summary": "Idaho, New Mexico and North Carolina certified their 2026 results on Nov. 24, after Michigan on Nov. 23 and North Dakota on Nov. 18. Iowa's board of canvassers had also certified by Nov. 25. New Mexico reported no race close enough for an automatic recount. Colorado certifies Nov. 30, and Minnesota's 1st district recount starts the same day.",
    "links": [
@@ -633,7 +633,7 @@
    "id": "utah-certified-2026",
    "date": "2026-11-23",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Utah certifies its results",
    "summary": "Utah's state Board of Canvassers certified the 2026 general election results on Nov. 23. Ben McAdams (D) won the newly drawn 1st congressional district, and Republican Reps. Celeste Maloy, Mike Kennedy and Blake Moore return to Congress.",
    "links": [
@@ -647,7 +647,7 @@
    "id": "connecticut-certified-2026",
    "date": "2026-11-25",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Connecticut certifies its results",
    "summary": "Connecticut completed its official canvass of the 2026 congressional and legislative results on Nov. 25. The Secretary of the State, Treasurer and Comptroller declared the winners duly elected.",
    "links": [
@@ -661,7 +661,7 @@
    "id": "mn1-recount-90pct-2026",
    "date": "2026-12-02",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Minnesota 1st recount nearly done",
    "summary": "Minnesota's hand recount of the 1st congressional district was about 90% complete on the evening of Dec. 2, with Jake Johnson (D) still ahead of Rep. Brad Finstad (R). The state board meets Dec. 8 to rule on 141 challenged ballots and certify the result. Arizona (Nov. 23) and Nebraska (Nov. 30) have also certified their 2026 results.",
    "links": [
@@ -675,7 +675,7 @@
    "id": "mn1-recount-done-2026",
    "date": "2026-12-03",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Minnesota 1st recount finished",
    "summary": "Minnesota's hand recount of the 1st congressional district finished on Dec. 3. In the unofficial recount totals Jake Johnson (D) leads Rep. Brad Finstad (R) by 317 votes, 163,154 to 162,837. The State Canvassing Board meets Dec. 8 to rule on challenged ballots and certify the result.",
    "links": [
@@ -689,7 +689,7 @@
    "id": "mn1-called-2026",
    "date": "2026-12-03",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "AP calls Minnesota 1st for Johnson",
    "summary": "After the hand recount finished, AP called Minnesota's 1st congressional district for Jake Johnson (D) over Rep. Brad Finstad (R) on Dec. 3, a Democratic pickup, with Johnson 317 votes ahead in the unofficial recount totals. That puts Democrats at 260 House seats, with two Louisiana runoffs left on Dec. 12. Kansas certified its results Dec. 1.",
    "links": [
@@ -703,7 +703,7 @@
    "id": "wa-certified-2026",
    "date": "2026-12-03",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Washington certifies its results",
    "summary": "Washington's Secretary of State certified the state's Nov. 3 general election results on Dec. 3, so its results are now final. Over 3.2 million ballots were cast, just under 63% of registered voters.",
    "links": [
@@ -717,7 +717,7 @@
    "id": "oh-certified-2026",
    "date": "2026-12-04",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Ohio certifies its results",
    "summary": "Ohio's Secretary of State certified the state's Nov. 3 general election results on Dec. 4, the deadline set by state law, so its statewide and federal results are now final.",
    "links": [
@@ -731,7 +731,7 @@
    "id": "md-certified-2026",
    "date": "2026-12-03",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Maryland certifies its results",
    "summary": "Maryland's Board of State Canvassers certified the state's Nov. 3 general election results for federal and statewide offices by Dec. 3, the deadline set by state law, so its results are now final. Reports differ on the exact day.",
    "links": [
@@ -745,7 +745,7 @@
    "id": "va-certified-2026",
    "date": "2026-12-07",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Virginia certifies its results",
    "summary": "Virginia's State Board of Elections certified the state's Nov. 3 general election results on Monday, Dec. 7, including its U.S. Senate race, all 11 U.S. House races and three constitutional amendments, so its results are now final. No recount was reported.",
    "links": [
@@ -759,7 +759,7 @@
    "id": "pa-certified-2026",
    "date": "2026-12-08",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Pennsylvania certifies its results",
    "summary": "Pennsylvania's Secretary of the Commonwealth certified the state's Nov. 3 general election results on Tuesday, Dec. 8, after a statistical recount sample in every county and a risk-limiting audit of the governor's race confirmed the outcome.",
    "links": [
@@ -773,7 +773,7 @@
    "id": "mn1-certified-2026",
    "date": "2026-12-08",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Minnesota's 1st district recount is settled",
    "summary": "Both campaigns withdrew their ballot challenges in Minnesota's 1st congressional district on Dec. 8, and FOX 9 reported the State Canvassing Board certified Jake Johnson (D) the winner over Rep. Brad Finstad (R) by 317 votes, a pickup.",
    "links": [
@@ -787,7 +787,7 @@
    "id": "or-certified-2026",
    "date": "2026-12-10",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "Oregon certifies its results",
    "summary": "Oregon Secretary of State Tobias Read certified the state's Nov. 3 general election results on Thursday morning, Dec. 10, so its results are now final. No recount was reported.",
    "links": [
@@ -801,7 +801,7 @@
    "id": "ca-certified-2026",
    "date": "2026-12-11",
    "precision": "day",
-   "kind": "watch",
+   "kind": "election",
    "title": "California certifies its results",
    "summary": "California Secretary of State Shirley N. Weber certified the state's Nov. 3 general election results on Friday, Dec. 11, so its results are now final. About 13.5 million Californians voted, 58.15% of registered voters.",
    "links": [

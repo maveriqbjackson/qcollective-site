@@ -510,7 +510,13 @@ def post_html(e):
     url = f"{SITE}/{NOTES_DIR}/pbw-{e['id']}.html"
     kind = {"weekly": "Sunday recap", "thursday": "Thursday with Mav", "bonus": "Special Session", "guest": "On the Record", "trailer": "Trailer"}.get(e["type"], "Episode")
     mins = max(1, round((e.get("seconds") or 60) / 60))
-    return f"""<!DOCTYPE html><html lang="en"><head>
+    return f"""<!DOCTYPE html>
+<!--
+  Built by maveriQ B Jackson, founder of The Q Collective
+  maveriqbjackson.com
+-->
+<html lang="en"><head>
+<meta name="author" content="maveriQ B Jackson">
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <base href="/">
 <title>{_x(e['title'])} | Power Back Weekly | The Q Collective</title>

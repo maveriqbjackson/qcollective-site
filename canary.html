@@ -152,6 +152,7 @@
 
 <h2>Who signs it</h2>
 <p>A small group of people we trust, each with their own sign-in. Every signing is dated, shown below, and logged in our public <a href="audit.html">audit log</a>. A signer can only renew the exact statement above. Nobody can change its wording from the signing page.</p>
+<p><strong>How a signing counts.</strong> When our founder signs, his signature renews the canary on its own. When anyone else signs in his place, a second signer has to sign too before it renews. One person acting alone can never renew it unless it's the founder, who answers for every word.</p>
 <p>Every signer has one instruction: if any part of the statement might no longer be true, or if they've been told not to say so, <strong>don't sign</strong>. Let it lapse.</p>
 
 <p id="signers"><strong>Why some signings say &ldquo;A signer.&rdquo;</strong> Our founder, maveriQ B Jackson, signs under his own name. He puts his name and his credibility behind every word of this statement. Everyone else who signs shows as <strong>&ldquo;A signer.&rdquo;</strong> They&rsquo;re private people who volunteered to help keep this honest, and naming them would make them a target for pressure. Protecting them is part of what keeps the canary trustworthy.</p>
@@ -174,7 +175,8 @@ window.QC_CANARY_STATE=function(d){
   return {state: days<=iv?"alive":(days<=iv+gr?"due":"dead"), days:days, last:last, by:s.signed_by, iv:iv, gr:gr};
 };
 function qcEsc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-function qcFmt(d){return d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+" at "+d.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit",timeZoneName:"short"});}
+/* Every time on this page is Colorado time (Mountain), whatever the reader's own clock says. */
+function qcFmt(d){return d.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"America/Denver"})+" at "+d.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit",timeZone:"America/Denver",timeZoneName:"short"});}
 function qcCard(d){
   var st=QC_CANARY_STATE(d), lab={alive:"Signed and current",due:"Due for renewal",dead:"Overdue. Read the silence.",none:"Not signed yet"}[st.state];
   var lines=String(d.statement||"").split("\n").filter(function(x){return x.trim();}).map(function(x){return "<p>"+qcEsc(x)+"</p>";}).join("");
