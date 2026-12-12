@@ -585,9 +585,11 @@ a.hrow:hover{border-left-color:var(--navy-deep);box-shadow:0 3px 12px rgba(0,0,0
 .offfold summary::-webkit-details-marker{display:none}
 .offfold .chev{width:22px;height:22px;flex:0 0 auto;color:#B8962E;transition:transform .2s}
 .offfold[open] .chev{transform:rotate(90deg)}
+/* On a phone the status badge drops under the office name so the name and description get the full width. */
+@media(max-width:520px){.offfold summary{flex-wrap:wrap;gap:6px 12px;padding:14px 16px}.offfold summary>div{flex:1 1 calc(100% - 40px);min-width:0}.off-badge{margin-left:34px}}
 .off-t{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:#122848}
 .off-m{font-family:'DM Mono',monospace;font-size:11px;color:#5a5a5a;margin-top:2px}
-.off-badge{margin-left:auto;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.5px;text-transform:uppercase;background:#f2efe8;color:#5a5a5a;border-radius:12px;padding:4px 10px;white-space:nowrap}
+.off-badge{margin-left:auto;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.5px;text-transform:uppercase;background:#f2efe8;color:#5a5a5a;border-radius:12px;padding:4px 10px;white-space:nowrap}
 .off-body{padding:2px 20px 20px}
 .off-body .nat-glabel{margin-top:14px}
 .off-statesel{display:flex;align-items:center;gap:10px;margin:4px 0 16px;flex-wrap:wrap}

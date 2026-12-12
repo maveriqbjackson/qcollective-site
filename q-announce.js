@@ -17,7 +17,10 @@
   if (seen()) return;
 
   var css =
-    "#qa-back{position:fixed;inset:0;background:rgba(10,23,48,.55);backdrop-filter:blur(3px);z-index:9998;opacity:0;transition:opacity .25s;display:flex;align-items:center;justify-content:center;padding:20px}" +
+    "#qa-back{position:fixed;inset:0;background:rgba(10,23,48,.55);backdrop-filter:blur(3px);z-index:9998;opacity:0;transition:opacity .25s;display:flex;align-items:center;justify-content:center;padding:20px;overflow-y:auto}" +
+    /* The window scrolls when the screen is short (a phone turned sideways), and the chat button, canary badge and in-progress notice step aside while it is open so nothing sits on top of it. */
+    "#qa-back #qa-card{max-height:calc(100vh - 40px);overflow-y:auto;-webkit-overflow-scrolling:touch}" +
+    "html.qa-open .qc-bubble,html.qa-open .qcb,html.qa-open .qc-wip,html.qa-open .qc-tip{visibility:hidden}" +
     "#qa-back.on{opacity:1}" +
     "#qa-card{background:#fff;max-width:440px;width:100%;border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(10,23,48,.4);transform:translateY(14px) scale(.98);transition:transform .25s;font-family:'DM Sans',system-ui,sans-serif}" +
     "#qa-back.on #qa-card{transform:none}" +
@@ -75,12 +78,12 @@
     document.head.appendChild(sc);
   }
 
-  function close() { back.classList.remove("on"); markSeen(); setTimeout(function () { if (back.parentNode) back.parentNode.removeChild(back); }, 260); document.removeEventListener("keydown", onKey); }
+  function close() { back.classList.remove("on"); document.documentElement.classList.remove("qa-open"); markSeen(); setTimeout(function () { if (back.parentNode) back.parentNode.removeChild(back); }, 260); document.removeEventListener("keydown", onKey); }
   function onKey(e) { if (e.key === "Escape") close(); }
 
   function mount() {
     document.body.appendChild(back);
-    requestAnimationFrame(function () { back.classList.add("on"); });
+    requestAnimationFrame(function () { back.classList.add("on"); document.documentElement.classList.add("qa-open"); });
     document.addEventListener("keydown", onKey);
     back.addEventListener("click", function (e) { if (e.target === back) close(); });
     document.getElementById("qa-x").addEventListener("click", close);
