@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 11, 2026 at 5:43 PM MST",
+ "updated": "December 12, 2026 at 9:20 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4260,6 +4260,42 @@
       "page": "Timeline",
       "url": "timeline.html",
       "what": "New entry: California certifies its results (Dec. 11)."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 12, 2026 at 9:20 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "37c0c2e",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/37c0c2e",
+   "note": "New Q Note on the Dec. 11 stopgap: the Senate passed it 82 to 14, what it funds, what didn't make it, and the next deadline on March 19. Power Back Weekly's feed owner email changed at the founder's request.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Shutdown averted: what passed and what's next",
+      "url": "shutdown-averted-what-passed.html",
+      "what": "New Q Note. Facts from The Associated Press and NPR, with Fox News for the House vote."
+     },
+     {
+      "page": "Notes",
+      "url": "notes.html",
+      "what": "New card for the Q Note under Looking ahead."
+     },
+     {
+      "page": "Sitemap",
+      "url": "sitemap.xml",
+      "what": "Added the new Q Note."
+     },
+     {
+      "page": "Power Back Weekly feed",
+      "url": "podcast/feed.xml",
+      "what": "Feed owner email changed so Apple Podcasts and Spotify send ownership codes to the founder.",
+      "before": "team@theqcollective.org",
+      "after": "maveriqbjackson@proton.me"
      }
     ]
    }
