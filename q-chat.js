@@ -42,8 +42,11 @@
   ".qc-input textarea:focus{outline:none;border-color:#B8962E}" +
   ".qc-input button{border:none;cursor:pointer;padding:0 16px;border-radius:8px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;background:#B8962E;color:#122848}" +
   ".qc-input button:disabled{opacity:.5;cursor:default}" +
-  ".qc-disc{font-size:10px;color:#8a8a8a;text-align:center;padding:7px 14px 10px;background:#fbf9f4;line-height:1.5}" +
-  "@media(max-width:460px){.qc-panel{right:8px;left:8px;width:auto;bottom:84px}.qc-tip{display:none}}";
+  ".qc-disc{font-size:11px;color:#8a8a8a;text-align:center;padding:7px 14px 10px;background:#fbf9f4;line-height:1.5}" +
+  "@media(max-width:460px){.qc-panel{right:8px;left:8px;width:auto;bottom:84px}.qc-tip{display:none}.qc-bubble{width:52px;height:52px;right:14px;bottom:16px;font-size:23px}}" +
+  /* Phone turned sideways: the chat opens beside the Q button and uses the full height, so it is not squeezed into a thin strip. Inputs use 16px text so an iPhone does not zoom in when you tap to type. */
+  "@media(max-height:500px) and (orientation:landscape){.qc-panel{bottom:10px;right:88px;max-height:calc(100vh - 20px)}}" +
+  "@media(max-width:820px){.qc-input textarea{font-size:16px}}";
 
   var s = document.createElement("style"); s.textContent = CSS; document.head.appendChild(s);
 

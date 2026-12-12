@@ -57,11 +57,14 @@
       + '.qc-wip-dot{flex:0 0 auto;width:20px;height:20px;border-radius:50%;background:#c9a23a;'
       + 'color:#0a2540;font-weight:700;display:grid;place-items:center;font-size:13px;margin-top:1px}'
       + '.qc-wip-body{flex:1 1 auto}'
-      + '.qc-wip-tag{display:block;font-size:10.5px;letter-spacing:.5px;text-transform:uppercase;'
+      + '.qc-wip-tag{display:block;font-size:11px;letter-spacing:.5px;text-transform:uppercase;'
       + 'color:#c9a23a;font-weight:700;margin-bottom:2px}'
       + '.qc-wip-body a{color:#e9d9a3;text-decoration:underline;white-space:nowrap}'
-      + '.qc-wip-x{flex:0 0 auto;background:none;border:none;color:#9db4d0;font-size:18px;'
-      + 'line-height:1;cursor:pointer;padding:0 2px;margin:-2px -2px 0 4px}'
+      /* The close button gets a 44px tap area (the size phones and tablets need) without making the notice taller. */
+      + '.qc-wip-x{flex:0 0 auto;background:none;border:none;color:#9db4d0;font-size:22px;'
+      + 'line-height:1;cursor:pointer;padding:0;width:44px;height:44px;display:grid;place-items:center;'
+      + 'margin:-12px -14px -14px -4px;border-radius:8px}'
+      + '.qc-wip-x:focus-visible{outline:2px solid #c9a23a;outline-offset:-4px}'
       + '.qc-wip-x:hover{color:#fff}'
       + '@media(max-width:520px){.qc-wip{left:12px;right:12px;bottom:12px;max-width:none}'
       /* On a phone the notice spans the bottom edge, so the chat button and the canary badge move up above it while it shows. */

@@ -66,7 +66,7 @@
   .ss-errlist{margin-top:12px;font-family:'DM Mono',monospace;font-size:12.5px;color:var(--bad);background:#fff;border:1px solid #e6c3c3;border-radius:8px;padding:11px 13px;white-space:pre-wrap;line-height:1.55}
   .ss-strip{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:16px;padding-top:15px;border-top:1px solid var(--border)}
   .ss-item{display:flex;flex-direction:column;gap:2px}
-  .ss-k{font-family:'DM Mono',monospace;font-size:9.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--text-muted)}
+  .ss-k{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--text-muted)}
   .ss-v{font-family:'DM Mono',monospace;font-size:13px;color:var(--navy-deep)}
   .ss-actions{margin-top:15px}
   .ss-actions a{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--border);padding-bottom:2px}
@@ -83,9 +83,9 @@
   .run{background:#fff;border:1px solid var(--border);border-radius:10px;margin-bottom:16px;overflow:hidden}
   .run-head{display:flex;align-items:center;gap:12px;padding:15px 20px;background:#fbf8f1;border-bottom:1px solid var(--border);flex-wrap:wrap}
   .run-ts{font-family:'DM Mono',monospace;font-size:13.5px;color:var(--navy-deep);font-weight:500}
-  .rtype{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:12px;background:#eef1f6;color:var(--navy)}
+  .rtype{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:12px;background:#eef1f6;color:var(--navy)}
   .rtype.scheduled{background:#e7eefb}.rtype.manual{background:#fdf3d4;color:#7a5c12}.rtype.genesis{background:#e4f1e8;color:var(--good)}.rtype.correction{background:#fbe9e7;color:#a33f2b}.rtype.site_change{background:#efe9fb;color:#4b3a8a}.rtype.canary{background:#e4f1e8;color:#1f5a33}
-  .sc-item{border:1px solid var(--border,#E0D5BE);border-radius:8px;padding:12px 14px;margin:10px 0;background:#fff}.sc-page{font-weight:700;color:var(--navy);font-size:15px;margin:0 0 4px}.sc-k{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--text-muted);margin:8px 0 2px}.sc-what{font-size:14.5px;color:var(--text-light);margin:0}.sc-ba{font-size:14px;margin:2px 0;padding:6px 10px;border-radius:6px}.sc-ba.b{background:#fbe9e7;color:#7a2e20;text-decoration:line-through;text-decoration-color:rgba(122,46,32,.4)}.sc-ba.a{background:#e4f1e8;color:#1f5a33}.sc-go{display:inline-block;margin-top:10px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--gold)}
+  .sc-item{border:1px solid var(--border,#E0D5BE);border-radius:8px;padding:12px 14px;margin:10px 0;background:#fff}.sc-page{font-weight:700;color:var(--navy);font-size:15px;margin:0 0 4px}.sc-k{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--text-muted);margin:8px 0 2px}.sc-what{font-size:14.5px;color:var(--text-light);margin:0}.sc-ba{font-size:14px;margin:2px 0;padding:6px 10px;border-radius:6px}.sc-ba.b{background:#fbe9e7;color:#7a2e20;text-decoration:line-through;text-decoration-color:rgba(122,46,32,.4)}.sc-ba.a{background:#e4f1e8;color:#1f5a33}.sc-go{display:inline-block;margin-top:10px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--gold)}
   .run-meta{margin-left:auto;font-family:'DM Mono',monospace;font-size:11px;color:var(--text-muted);display:flex;gap:12px;flex-wrap:wrap}
   .run-meta a{color:var(--gold);text-decoration:none}
   .run-body{padding:16px 20px}
@@ -111,6 +111,8 @@
   .devnote a{color:var(--text-muted);text-decoration:none;border-bottom:1px solid var(--border)}
   .devnote a:hover{color:var(--navy)}
   @media(max-width:640px){.run-meta{margin-left:0;width:100%}}
+.controls label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.controls input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--navy)}
 </style></head><body>
 <div id="q-chrome-top"></div>
 
