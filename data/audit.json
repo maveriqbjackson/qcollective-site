@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 12, 2026 at 3:54 PM MST",
+ "updated": "December 12, 2026 at 5:12 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4381,6 +4381,62 @@
       "what": "The episode list's fallback line now points to the feed and episode emails, and names no date or count so it stays accurate.",
       "before": "The first episode is on its way. Get the Sunday Update by email and you'll hear it first.",
       "after": "Every episode is listed right here. If you don't see them, follow the feed in any podcast app or get each new episode by email."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 12, 2026 at 5:12 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "92fe917",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/92fe917",
+   "note": "Layout fixes so every page works well on phones, tablets and computers. We checked all 51 pages at six screen sizes. Nothing was removed and no content changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Every page",
+      "url": "index.html",
+      "what": "Small text in the footer is easier to read, and footer links are easier to tap with a finger.",
+      "before": "Footer labels at 9 to 10 point, footer links about 19 pixels tall.",
+      "after": "Footer labels at 11.5 point, footer links about 33 pixels tall."
+     },
+     {
+      "page": "Every page",
+      "url": "index.html",
+      "what": "On phones, the chat button and the canary badge sit side by side instead of stacked, so they cover less of the page.",
+      "before": "Badge stacked above the chat button.",
+      "after": "Badge beside the chat button."
+     },
+     {
+      "page": "Every page",
+      "url": "index.html",
+      "what": "Typing boxes no longer make an iPhone zoom in, and tick boxes and close buttons are bigger.",
+      "before": "Text boxes under 16 point; tick boxes 13 pixels; the In progress close button about 14 pixels.",
+      "after": "Text boxes at 16 point on phones and tablets; tick boxes 20 pixels; close button 44 pixels."
+     },
+     {
+      "page": "New on the Q Collective window",
+      "url": "hub.html",
+      "what": "On phones, the In progress notice and floating buttons step aside while the window is open, the window scrolls if it is taller than the screen, and the email row wraps.",
+      "before": "The email box and Maybe later could sit under the In progress notice.",
+      "after": "Everything in the window can be reached and tapped."
+     },
+     {
+      "page": "Hub",
+      "url": "hub.html",
+      "what": "Federal office cards show the full office name in larger text instead of cutting it off, and the office sections fit narrow phones.",
+      "before": "Office names at 8.5 point and cut off.",
+      "after": "Office names at 10 point and wrap to a second line."
+     },
+     {
+      "page": "Audit, lawmaker and bill pages",
+      "url": "audit.html",
+      "what": "Small labels are larger, and the audit filter tick boxes and the bill text toggle are easier to tap.",
+      "before": "Labels at 8.5 to 10 point.",
+      "after": "Labels at 10.5 to 11 point."
      }
     ]
    }
