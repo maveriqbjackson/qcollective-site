@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13 00:11 UTC",
- "commit": "6bb5582",
+ "generated": "2026-12-13 13:25 UTC",
+ "commit": "d937ee8",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -184,8 +184,8 @@
    "bytes": 21300
   },
   "/data/timeline.json": {
-   "sha256": "63159000a54b19a703d21ebdbdb68e5594349dca56f6a42703df08ac20ec66cd",
-   "bytes": 33417
+   "sha256": "e573bed89a85168bf46ba1aa4621182280b53f48da45d92c4c70ceee0cb2eb3d",
+   "bytes": 34012
   },
   "/data/transition_2027.json": {
    "sha256": "841e7221cdd9a7eea520114a6f99983e8b024a3a8911001971430dfbf3e6b5d2",
@@ -200,12 +200,12 @@
    "bytes": 40775
   },
   "/election-2026-map.html": {
-   "sha256": "805e3e812804dd8bcd8a958871a8cf741c7e4272715abee9b9a2afb305485c81",
-   "bytes": 178994
+   "sha256": "eb743a3f273a46ff046723fe8f33077ad3d57b4a88fbddcfdf60aa59908dc86e",
+   "bytes": 179921
   },
   "/election-2026.html": {
-   "sha256": "d5d7592518a9cc357d17cfdcf8f7663bbc5e1014b3b6414796c006e798b2bc0b",
-   "bytes": 69991
+   "sha256": "8a2860a487c24dc4e6e7d9537ed80e013861657571ca6705ae5b5779b83af362",
+   "bytes": 71338
   },
   "/espanol.html": {
    "sha256": "8d6bcf2c1f89f1a7f56e430169f13a9fe82a4049809908ffae988aed19d6279e",
