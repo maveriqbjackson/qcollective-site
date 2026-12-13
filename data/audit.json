@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 12, 2026 at 5:12 PM MST",
+ "updated": "December 13, 2026 at 6:27 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4437,6 +4437,46 @@
       "what": "Small labels are larger, and the audit filter tick boxes and the bill text toggle are easier to tap.",
       "before": "Labels at 8.5 to 10 point.",
       "after": "Labels at 10.5 to 11 point."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 13, 2026 at 6:27 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "d937ee8",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/d937ee8",
+   "note": "Election results update: AP called Louisiana's two U.S. House runoffs on Dec. 12, so every House seat is now called, 260 Democrats and 175 Republicans. No Q Scores changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "2026 results, state by state",
+      "url": "election-2026-map.html",
+      "what": "Louisiana's 5th and 6th are called. The 6th changes from Democratic to Republican and is added to the House view.",
+      "before": "Louisiana's 5th and 6th, which go to a Dec. 12 runoff",
+      "after": "Gabe Firment (R), 5th, seat stays Republican; Blake Miguez (R), 6th, seat changes from Democratic to Republican"
+     },
+     {
+      "page": "2026 results, state by state",
+      "url": "election-2026-map.html",
+      "what": "The date line, the House note and the House count now show every seat called.",
+      "before": "Democrats 260, Republicans 173, 2 still uncalled",
+      "after": "Democrats 260, Republicans 175, every seat called"
+     },
+     {
+      "page": "2026 election results",
+      "url": "election-2026.html",
+      "what": "The national U.S. House tally, the top date line and the Now row show the Louisiana results and the final count. The Now row also lists Oregon and California as certified.",
+      "before": "260 D, 173 R; 53 seats changed parties (50 to D, 3 to R)",
+      "after": "260 D, 175 R; 54 seats changed parties (50 to D, 4 to R)"
+     },
+     {
+      "page": "Timeline",
+      "url": "timeline.html",
+      "what": "New entry for Dec. 12: Louisiana runoffs settle the last two House seats."
      }
     ]
    }
