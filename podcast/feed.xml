@@ -16,7 +16,23 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sat, 12 Dec 2026 13:19:00 -0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:13:27 -0700</lastBuildDate>
+    <item>
+      <title>Week of December 13, 2026</title>
+      <description>This week on Power Back Weekly: the headline; champion spotlight; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
+      <itunes:summary>This week on Power Back Weekly: the headline; champion spotlight; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#weekly-2026-12-13</link>
+      <guid isPermaLink="false">theqcollective-powerback-weekly-2026-12-13</guid>
+      <pubDate>Mon, 14 Dec 2026 01:13:27 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/audio/sunday/2026-12-13.mp3" length="2196059" type="audio/mpeg"/>
+      <itunes:duration>3:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <category>Sunday recap</category>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/weekly-2026-12-13.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>The December 11 shutdown deadline, the troop threat, and what you can do</title>
       <description>Released December 10, the day before federal funding was set to run out at the end of Friday, December 11. Mav explains how federal funding works, what a shutdown would and wouldn&#x27;t touch in Colorado, where the fight stood after the president&#x27;s threat to move troops and stop aid to Ukraine, what the law says about that, and the one call worth making that day. Update, December 11: the shutdown was averted. Our follow-up, Shutdown averted: what passed and what&#x27;s next, is on theqcollective.org.</description>
