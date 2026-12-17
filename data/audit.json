@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 14, 2026 at 1:12 AM MST",
+ "updated": "December 17, 2026 at 8:20 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4510,6 +4510,27 @@
      },
      "summary": "legislator scores unchanged."
     }
+   }
+  },
+  {
+   "ts": "December 17, 2026 at 8:20 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "ef1209f",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/ef1209f",
+   "note": "Election 2026 page: the intro now says the results are final and certified, since every race we track has been certified.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "election-2026.html",
+      "url": "https://theqcollective.org/election-2026.html",
+      "what": "Intro line updated to match the certified results.",
+      "before": "Who won, what's still being counted, and what changes when the new lawmakers take office in January.",
+      "after": "Who won, the final certified results, and what changes when the new lawmakers take office in January."
+     }
+    ]
    }
   }
  ]
