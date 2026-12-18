@@ -8,17 +8,20 @@
    "kind": "Rulemaking",
    "level": "State",
    "status": "adopted",
-   "status_label": "Adopted, not yet final",
+   "status_label": "Adopted, takes effect January 14, 2027",
    "summary": "The rules that decide how Colorado's new right works: when a computer helped turn you down for housing, a job, credit, care or school, you're owed a notice, the names of the data sources, and a real human review.",
    "our_role": "We filed a 9-page comment on October 2. Most of our asks were adopted on November 19. The biggest one wasn't: the definition of a trivial factor. Next we're asking the legislature's rule reviewers to look at it, and working on a fix for 2027.",
    "dates": [
     { "date": "2026-10-02", "label": "We filed our comment" },
     { "date": "2026-10-26", "label": "Public hearing and comment deadline" },
     { "date": "2026-11-19", "label": "Rules adopted" },
-    { "date": "2027-01-01", "label": "The law's main duties start (the rules' own final date isn't set yet)" },
+    { "date": "2026-12-09", "label": "Attorney General's formal opinion on the rules" },
+    { "date": "2026-12-25", "label": "Published in the Colorado Register (scheduled)" },
+    { "date": "2027-01-01", "label": "The law's main duties start" },
+    { "date": "2027-01-14", "label": "The rules take effect" },
     { "date": "2027-05-15", "label": "Rules the legislature's reviewers object to can expire" }
    ],
-   "next_check": "2026-12-15",
+   "next_check": "2026-12-28",
    "page": "colorado-ai-law.html",
    "links": [
     { "label": "What we asked for, and what we got", "href": "colorado-ai-law.html#scorecard" },
@@ -40,7 +43,7 @@
     { "date": "2027-01-11", "label": "The 2027 session opens" },
     { "date": "2027-01-15", "label": "Last day for any bill drafting request" }
    ],
-   "next_check": "2026-12-01",
+   "next_check": "2027-01-13",
    "page": "cesa-explained.html",
    "links": [
     { "label": "CESA in plain English", "href": "cesa-explained.html" },
@@ -61,7 +64,7 @@
     { "date": "2026-12-01", "label": "Lawmakers' deadline to request most 2027 bills" },
     { "date": "2027-01-11", "label": "The 2027 session opens" }
    ],
-   "next_check": "2026-12-01",
+   "next_check": "2027-01-13",
    "page": "fwmra-explained.html",
    "links": [
     { "label": "FWMRA in plain English", "href": "fwmra-explained.html" },
