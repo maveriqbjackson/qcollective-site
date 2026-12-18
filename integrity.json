@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17 14:57 UTC",
- "commit": "959267d",
+ "generated": "2026-12-18 22:50 UTC",
+ "commit": "455a08c",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -20,7 +20,7 @@
    "bytes": 113880
   },
   "/ai-rules-scorecard.html": {
-   "sha256": "425e38cbe1a75f0b3b166732f0c94047c4fe4268491a6236ef2578782c2eaf89",
+   "sha256": "0a5f3645b72767c1938c1fb6862c32efbd711abd998625f50f48f085101fab40",
    "bytes": 14878
   },
   "/alerts.html": {
@@ -96,8 +96,8 @@
    "bytes": 6687
   },
   "/colorado-ai-law.html": {
-   "sha256": "17702fa02d86efdf471ff02e68a2850041b988768586e3cfaf9f612c15cb685c",
-   "bytes": 20329
+   "sha256": "5d0742bdcffa4c35a4a0020e504a314d33a134508794ede5f1cde26f84a40b41",
+   "bytes": 20426
   },
   "/constitution.html": {
    "sha256": "4cddc57ab97f1c275b2e5369d6b6cc28e1ffa02a6e431f10b0f7df1aacd8ce17",
@@ -132,8 +132,8 @@
    "bytes": 22969
   },
   "/data/audit.json": {
-   "sha256": "0697519402404934bddcd8e9e63cb07ab472293c44deabafadffe2f076930e73",
-   "bytes": 173157
+   "sha256": "99c72101db6db2c32a548ac825d70f46b3ac346f8025548c9b8b42dd60ff2c8e",
+   "bytes": 175271
   },
   "/data/canary_reminder_state.json": {
    "sha256": "aeb4e97495d0ecd8db95b1cdec3c247080f72253ee6951fc0482d433a382281a",
@@ -192,8 +192,8 @@
    "bytes": 4691
   },
   "/data/work.json": {
-   "sha256": "053eb0677b4b690e739e26a17e93b946921e3ce006de52198bd1390a2a0388f6",
-   "bytes": 5841
+   "sha256": "6f5a3dff73073cebdfa32e98ad6266f4238f66bf5a4a0ba6e4df0dc2df0476cd",
+   "bytes": 6057
   },
   "/donate.html": {
    "sha256": "315693a8812bae77844901a8279b19c0ce4ff174fc2bf788b4e830ae6afc5264",
@@ -204,7 +204,7 @@
    "bytes": 179921
   },
   "/election-2026.html": {
-   "sha256": "9f8ec73e9951547fc41f5cd2f0ce72ffffd6d64a53f3e782b2c7ee8f6f1ef012",
+   "sha256": "e0bf3b87efe090f0e5deed6ae02dbf98b482dc676e1e861428957d8437734d10",
    "bytes": 71339
   },
   "/espanol.html": {
@@ -412,8 +412,8 @@
    "bytes": 14431
   },
   "/shutdown-deadline-troop-threat.html": {
-   "sha256": "cf605721b7c48055032b8c27fa4f7fe787a72ba96fc9f676f2410014a2376c1b",
-   "bytes": 16613
+   "sha256": "b6f9ad7774808af6be6086f159debba4a5dd4f431ac6bd91e2afe450cd75fa9f",
+   "bytes": 17213
   },
   "/site-chrome.js": {
    "sha256": "d273b8922e9feb2d9f895129f62e0787e117a64651ff3a018af05b2501259331",
@@ -476,7 +476,7 @@
    "bytes": 38048
   },
   "/work.html": {
-   "sha256": "640a0d1076a6d98000ffd1b1f856f640ad2e4099290fb99692671f3139b295e5",
+   "sha256": "ad9d855665ca05d26c58e87c0af0cbbca47c21dfa7d4c5bb5d64461393d42adb",
    "bytes": 16313
   }
  }
