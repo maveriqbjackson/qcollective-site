@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 17, 2026 at 8:20 AM MST",
+ "updated": "December 18, 2026 at 4:30 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4529,6 +4529,48 @@
       "what": "Intro line updated to match the certified results.",
       "before": "Who won, what's still being counted, and what changes when the new lawmakers take office in January.",
       "after": "Who won, the final certified results, and what changes when the new lawmakers take office in January."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 18, 2026 at 4:30 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "9ba8548",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/9ba8548",
+   "note": "Routine fact refresh: the December 11 shutdown deadline passed without a shutdown, and Colorado's AI rules now have an effective date. Check dates on five pages and three Our work entries moved forward.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "shutdown-deadline-troop-threat.html",
+      "url": "https://theqcollective.org/shutdown-deadline-troop-threat.html",
+      "what": "Update box: no shutdown. Senate 82 to 14 on December 11, signed December 12, most of the government funded through March 19, 2027, no Iran war limits in the bill. Wording moved to past tense.",
+      "before": "Deadline: the end of Friday, December 11",
+      "after": "Update: no shutdown. The next deadline is March 19, 2027"
+     },
+     {
+      "page": "colorado-ai-law.html",
+      "url": "https://theqcollective.org/colorado-ai-law.html",
+      "what": "Update box: Attorney General's opinion signed December 9, Colorado Register publication scheduled December 25, rules take effect January 14, 2027.",
+      "before": "Update: the rules were adopted November 19",
+      "after": "Update: the rules take effect January 14, 2027"
+     },
+     {
+      "page": "data/work.json",
+      "url": "https://theqcollective.org/work.html",
+      "what": "Colorado's AI rules: status label and dates (December 9 opinion, December 25 Register, January 14 effective). Next check dates moved for the AI rules, CESA and FWMRA.",
+      "before": "Adopted, not yet final",
+      "after": "Adopted, takes effect January 14, 2027"
+     },
+     {
+      "page": "ai-rules-scorecard.html, work.html, election-2026.html",
+      "url": "https://theqcollective.org/work.html",
+      "what": "Check-by dates only, no wording changed.",
+      "before": "2026-12-10, 2026-12-15, 2026-12-08",
+      "after": "2027-01-15, 2026-12-28, 2027-01-12"
      }
     ]
    }
