@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18 22:50 UTC",
- "commit": "455a08c",
+ "generated": "2026-12-20 21:18 UTC",
+ "commit": "5fa414c",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -132,8 +132,8 @@
    "bytes": 22969
   },
   "/data/audit.json": {
-   "sha256": "99c72101db6db2c32a548ac825d70f46b3ac346f8025548c9b8b42dd60ff2c8e",
-   "bytes": 175271
+   "sha256": "8e447550997ea53eea5cc442ef2c49fad7e6cc5c15d9caa07046a2e77291723a",
+   "bytes": 176040
   },
   "/data/canary_reminder_state.json": {
    "sha256": "aeb4e97495d0ecd8db95b1cdec3c247080f72253ee6951fc0482d433a382281a",
@@ -196,8 +196,8 @@
    "bytes": 6057
   },
   "/donate.html": {
-   "sha256": "315693a8812bae77844901a8279b19c0ce4ff174fc2bf788b4e830ae6afc5264",
-   "bytes": 40775
+   "sha256": "47f53d553e196d9cf8d65fa7ed99d4b7855a0865f4430e3c3e884c640aa44b20",
+   "bytes": 40778
   },
   "/election-2026-map.html": {
    "sha256": "eb743a3f273a46ff046723fe8f33077ad3d57b4a88fbddcfdf60aa59908dc86e",
@@ -232,8 +232,8 @@
    "bytes": 93826
   },
   "/get-involved.html": {
-   "sha256": "6bde6c540dc04e0686533831eeee8f8ff013356cd6a1cdc1ed84ed2a6deaddfc",
-   "bytes": 36886
+   "sha256": "774754a5e0d8e93b6366be3f3de124def07c3c8a58f88d2479fc1fc6723b5cae",
+   "bytes": 37122
   },
   "/how-q-scores-work.html": {
    "sha256": "d396614ecbae9e8b96d7400c877f73b7ed17cca98b047703de6de4e8695ae032",
@@ -252,8 +252,8 @@
    "bytes": 258
   },
   "/index.html": {
-   "sha256": "282cd9d08072332a4d16f5c7e88549d6dbea9e320ee29faf895c07ce1c736a5a",
-   "bytes": 53029
+   "sha256": "c87b2d663d34e29788735c5a5bdffd61b07b69878ea039f04e023f6683d5d1ad",
+   "bytes": 53092
   },
   "/legislator.html": {
    "sha256": "1820c6d65c0b18ff4bd4329524a70d3eade24ce60991f2fb70af8079d0a3b8ba",
