@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 18, 2026 at 4:30 PM MST",
+ "updated": "December 20, 2026 at 2:15 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4571,6 +4571,25 @@
       "what": "Check-by dates only, no wording changed.",
       "before": "2026-12-10, 2026-12-15, 2026-12-08",
       "after": "2027-01-15, 2026-12-28, 2027-01-12"
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 20, 2026 at 2:15 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "f745878",
+   "run_id": "",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/commit/f745878",
+   "note": "Correction on the donate page. It said The Q Collective is an LLC, and it is not registered as one. It now says we are not a nonprofit yet, which is why gifts are not tax-deductible. No score moved and no policy wording changed.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Support the work",
+      "url": "donate.html",
+      "what": "\"The Q Collective is currently an LLC\" changed to \"The Q Collective is not a nonprofit yet\". Nothing else changed."
      }
     ]
    }
