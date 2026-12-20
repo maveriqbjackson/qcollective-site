@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 20, 2026 at 2:15 PM MST",
+ "updated": "December 20, 2026 at 2:52 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4592,6 +4592,37 @@
       "what": "\"The Q Collective is currently an LLC\" changed to \"The Q Collective is not a nonprofit yet\". Nothing else changed."
      }
     ]
+   }
+  },
+  {
+   "ts": "December 20, 2026 at 2:52 PM MST",
+   "run_type": "scheduled",
+   "engine_version": "v7.0",
+   "git_sha": "1bc730e",
+   "run_id": "50684862803",
+   "run_url": "https://github.com/maveriqbjackson/qcollective-site/actions/runs/50684862803",
+   "states": {
+    "CO": {
+     "legiscan": {
+      "status": "unchanged",
+      "dataset_hash": "624c60ad0a8adfd03250961b83a0042d",
+      "dataset_date": "2026-08-09"
+     },
+     "counts": {
+      "legislators": 100,
+      "champions": 7,
+      "executive_scored": 1,
+      "judicial_scored": 6
+     },
+     "changes": {
+      "legislators": [],
+      "executive": [],
+      "judicial": [],
+      "added": [],
+      "removed": []
+     },
+     "summary": "legislator scores unchanged."
+    }
    }
   }
  ]
