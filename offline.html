@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!--
+  Built by maveriQ B Jackson, founder of The Q Collective
+  maveriqbjackson.com
+-->
+<html lang="en"><head>
+<meta name="author" content="maveriQ B Jackson">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>You're offline | The Q Collective</title>
+<meta name="description" content="You're offline. The pages you have opened before still work.">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="q-chrome.css">
+<link rel="stylesheet" href="q-humanize.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #1B3A6B; --navy-deep: #122848; --navy-mid: #243f72;
+    --gold: #B8962E; --gold-light: #D4AF50; --gold-pale: #F5EDD4;
+    --white: #FFFFFF; --off-white: #F9F6F0; --off-white2: #F2EFE8;
+    --text: #1a1a1a; --text-light: #4a4a4a; --text-muted: #5a5a5a; --border: #E0D5BE;
+  }
+  body { background: var(--off-white); font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+
+  /* ---------- masthead ---------- */
+  .nf-head { background: var(--navy-deep); padding: 76px 32px 70px; position: relative; overflow: hidden; }
+  .nf-wm { position: absolute; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 480px; line-height: 1; color: rgba(255,255,255,0.05); top: -130px; right: -50px; pointer-events: none; user-select: none; }
+  .nf-head-in { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
+  .nf-code { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: var(--gold-light); border: 1px solid rgba(184,150,46,0.45); border-radius: 4px; padding: 4px 11px; margin-bottom: 20px; }
+  .nf-head h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: clamp(36px, 6vw, 62px); font-weight: 700; color: #fff; line-height: 1.05; letter-spacing: -0.02em; margin-bottom: 20px; max-width: 15ch; }
+  .nf-head p { color: rgba(255,255,255,0.74); font-size: 18.5px; line-height: 1.75; max-width: 56ch; }
+
+  /* ---------- destinations ---------- */
+  .nf-body { max-width: 900px; margin: 0 auto; padding: 58px 32px 0; }
+  .nf-lead { font-family: 'Source Serif 4', Georgia, serif; font-size: 25px; font-weight: 600; color: var(--navy-deep); line-height: 1.3; margin-bottom: 26px; }
+
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .card { display: block; background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 24px 24px 22px; text-decoration: none; transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease; }
+  .card:hover { border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 6px 22px rgba(18,40,72,0.10); }
+  .card h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 21px; font-weight: 600; color: var(--navy-deep); line-height: 1.25; margin-bottom: 8px; }
+  .card p { font-size: 15.5px; line-height: 1.68; color: var(--text-light); }
+
+  /* ---------- report a broken link ---------- */
+  .nf-help { background: var(--navy-deep); border-radius: 10px; padding: 34px 32px; margin: 34px 0 80px; color: #fff; }
+  .nf-help h2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 24px; font-weight: 600; margin-bottom: 11px; }
+  .nf-help p { color: rgba(255,255,255,0.76); font-size: 16.5px; line-height: 1.75; max-width: 58ch; margin-bottom: 20px; }
+  .nf-help a.btn { display: inline-block; background: var(--gold); color: var(--navy-deep); font-weight: 600; font-size: 15px; padding: 13px 26px; border-radius: 5px; text-decoration: none; }
+  .nf-help a.btn:hover { background: var(--gold-light); }
+
+  @media (max-width: 760px) {
+    .nf-head { padding: 50px 22px 48px; }
+    .nf-wm { font-size: 300px; top: -70px; right: -40px; }
+    .nf-head p { font-size: 17px; }
+    .nf-body { padding: 42px 22px 0; }
+    .nf-lead { font-size: 22px; }
+    .cards { grid-template-columns: 1fr; gap: 13px; }
+    .card { padding: 20px 20px 18px; }
+    .nf-help { padding: 26px 22px; margin-bottom: 60px; }
+  }
+</style>
+</head>
+<body>
+<div id="q-chrome-top"></div>
+
+<header class="nf-head">
+  <div class="nf-wm">Q</div>
+  <div class="nf-head-in">
+    <span class="nf-code">No connection</span>
+    <h1>You're offline.</h1>
+    <p>This page hasn't been saved on this device yet, so it needs the internet the first time. Every page you've opened before still works with no signal.</p>
+  </div>
+</header>
+
+<div class="nf-body">
+  <p class="nf-lead">These are saved on this device and open right now.</p>
+
+  <div class="cards">
+    <a class="card" href="hub.html">
+      <h2>Accountability Hub</h2>
+      <p>Every Colorado lawmaker and their Q Score, as of the last time this device was online.</p>
+    </a>
+    <a class="card" href="the-work.html">
+      <h2>The bills</h2>
+      <p>Ready-to-file legislation. The documents themselves open once you're back online.</p>
+    </a>
+    <a class="card" href="how-q-scores-work.html">
+      <h2>How the Q Score works</h2>
+      <p>The formula and the weights, published in full.</p>
+    </a>
+    <a class="card" href="index.html">
+      <h2>Home</h2>
+      <p>The front page of The Q Collective.</p>
+    </a>
+  </div>
+
+  <div class="nf-help">
+    <h2>Back online?</h2>
+    <p>Try the page again and it loads as usual.</p>
+    <a class="btn" href="javascript:location.reload()">Try again</a>
+  </div>
+</div>
+
+<div id="q-chrome-footer"></div>
+<script src="q-config.js"></script>
+<script src="site-chrome.js"></script>
+</body></html>

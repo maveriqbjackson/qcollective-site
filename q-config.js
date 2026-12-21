@@ -14,3 +14,11 @@ window.Q_WORKER_URL = "https://q-assistant.maveriqbjackson.workers.dev";   // e.
    The SECRET key never goes here. It goes in Supabase only.
    ============================================================ */
 window.Q_TURNSTILE_SITEKEY = "0x4AAAAAAFiiYOU9M5lZKjjn";
+
+
+/* ============================================================
+   OFFLINE (Dec 20, 2026)
+   Keeps the site on the device once it has been opened, so it
+   (and The Q's phone app) still opens with no signal. See sw.js.
+   ============================================================ */
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/sw.js').catch(function () {});
