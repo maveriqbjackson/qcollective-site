@@ -527,7 +527,7 @@ def post_html(e):
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="application/rss+xml" title="Power Back Weekly" href="{SITE}/{FEED}">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/q-fonts.css">
 <link rel="stylesheet" href="q-chrome.css">
 <style>
   body{{margin:0;background:#F9F6F0;font-family:'DM Sans',sans-serif;color:#1a1a1a;line-height:1.75;-webkit-font-smoothing:antialiased}}

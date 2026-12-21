@@ -6,10 +6,14 @@
    - Network first, always: with a connection you see the newest version and the newest scores, never an old copy.
      The saved copy is only used when there's no connection.
    - PDFs, audio and anything on another site are left alone, except the fonts, which are kept once loaded. */
-const C = 'q-site-v1', FONTS = 'q-fonts-v1';
+const C = 'q-site-v2', FONTS = 'q-fonts-v1';
+const OWN_FONTS = ['/fonts/q-fonts.css', '/fonts/public-sans-latin-wght-normal.woff2', '/fonts/public-sans-latin-wght-italic.woff2',
+  '/fonts/source-serif-4-latin-opsz-normal.woff2', '/fonts/source-serif-4-latin-opsz-italic.woff2', '/fonts/dm-sans-latin-opsz-normal.woff2',
+  '/fonts/dm-sans-latin-opsz-italic.woff2', '/fonts/dm-mono-latin-400-normal.woff2', '/fonts/dm-mono-latin-500-normal.woff2',
+  '/fonts/playfair-display-latin-wght-normal.woff2', '/fonts/playfair-display-latin-wght-italic.woff2'];
 const DATA = ['/data/CO.json', '/data/CO_bills.json', '/data/timeline.json', '/data/transition_2027.json', '/data/executive.json', '/data/judicial.json',
   '/data/health.json', '/data/index.json', '/data/work.json', '/data/corrections.json', '/data/past_officials.json'];
-const KEEP = /^\/[^/]+\.(html|js|css|svg|webmanifest)$/;
+const KEEP = /^\/([^/]+\.(html|js|css|svg|webmanifest)|fonts\/[\w.-]+\.(woff2|css))$/; // pages, scripts, styles and (since Dec 21) our own typefaces
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
@@ -19,7 +23,7 @@ self.addEventListener('install', (e) => {
       const j = await (await fetch('/integrity.json', { cache: 'reload' })).json();
       list = list.concat(Object.keys(j.files || {}).filter((p) => KEEP.test(p) && p !== '/sw.js'));
     } catch (err) { /* the essentials above are still kept */ }
-    await Promise.all([...new Set(list.concat(DATA))].map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => {})));
+    await Promise.all([...new Set(list.concat(OWN_FONTS, DATA))].map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => {})));
     self.skipWaiting();
   })());
 });
