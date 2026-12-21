@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20 21:18 UTC",
- "commit": "5fa414c",
+ "generated": "2026-12-21 12:59 UTC",
+ "commit": "0ecad58",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
-   "sha256": "db32f6f7ad8ee8d843e495391ed411b9ee37b0b26d1b22ede3d1b0365d60b8e4",
-   "bytes": 7743
+   "sha256": "213667e03d076c1ea4f4c3b26c3fd2ee7503650a4fabdd51f7f03bdfc7739976",
+   "bytes": 11373
   },
   "/about.html": {
    "sha256": "b6ca632ee271d4fa950cd5c31b1bae6b68af8afe429e5cf31a302216d09a8baf",
@@ -132,8 +132,8 @@
    "bytes": 22969
   },
   "/data/audit.json": {
-   "sha256": "8e447550997ea53eea5cc442ef2c49fad7e6cc5c15d9caa07046a2e77291723a",
-   "bytes": 176040
+   "sha256": "0101915598cebd0e920bd007c745eeac5bb84c15be0f6f7a3dfcff7d47ccd863",
+   "bytes": 176796
   },
   "/data/canary_reminder_state.json": {
    "sha256": "aeb4e97495d0ecd8db95b1cdec3c247080f72253ee6951fc0482d433a382281a",
@@ -152,11 +152,11 @@
    "bytes": 4990
   },
   "/data/health.json": {
-   "sha256": "9b93582e6e6727471ae36471586aa7bc68901367235618f470f5f78102110472",
+   "sha256": "080259c2382f218ce78116f7c8d4496d30e6de11ea60645774af69d76bbce90d",
    "bytes": 187
   },
   "/data/index.json": {
-   "sha256": "b8cb6278505753de28b152275c7a34c8d7e6354ab1b3ea46bfd7151948cec2af",
+   "sha256": "991f9b1748fa2503201806150f228091493f06cf0b32bcc50fb56d13d8d70516",
    "bytes": 131
   },
   "/data/judicial.json": {
@@ -180,7 +180,7 @@
    "bytes": 266
   },
   "/data/sunday_state.json": {
-   "sha256": "9a7529f187e20b257a65360bb34238aa86481a9b7c14743432bae2dbb5ad3285",
+   "sha256": "f1daeb5a283519efc303d503a9580b863546c79cb6f46398e6b825d0348783bf",
    "bytes": 21300
   },
   "/data/timeline.json": {
@@ -311,6 +311,10 @@
    "sha256": "057b965efd306f3cf6269ce00cf9cab5de3a8fabfcbf911172d440e04b24d52f",
    "bytes": 44131
   },
+  "/offline.html": {
+   "sha256": "e2426bc2eacd3c315abdc5cf45df2cf626ca812f30e00abe030747e268e0d1df",
+   "bytes": 9635
+  },
   "/past-officials.html": {
    "sha256": "48e9a9f394010fa7ab477c5c414f35e6608c73cf190e31359c669cb48eeacba3",
    "bytes": 15483
@@ -360,8 +364,8 @@
    "bytes": 51267
   },
   "/q-config.js": {
-   "sha256": "d0288e8644e0b011c111faaa29f9e674d309dc799482379d5692b54b2b004042",
-   "bytes": 935
+   "sha256": "ec48a29a6ef1cd6241af217d23916c5da711cfbb809fa7a0c8affdd722882347",
+   "bytes": 1357
   },
   "/q-handover.js": {
    "sha256": "e1578379981b0b278efbd12d443692e3eaaccd2ef00bdc765e9bb6fe61da5209",
@@ -434,6 +438,10 @@
   "/support-a-bill.html": {
    "sha256": "60aeab363aadb050380c59cb9922a663c15c56efb45667db2eaa21906ae0472d",
    "bytes": 37927
+  },
+  "/sw.js": {
+   "sha256": "6c1f1ffd342aaf9a5213ab4985071efb0c87329cbd14a424db6312137096068f",
+   "bytes": 3133
   },
   "/the-long-game.html": {
    "sha256": "01601097ca4ae668b608be0cde30ef4d4859f643b2756657d6b75563a1027316",
