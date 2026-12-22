@@ -61,8 +61,19 @@ def fetch_and_level(date, out):
     with tempfile.NamedTemporaryFile(suffix=".audio", delete=False) as f:
         f.write(audio)
         raw = f.name
-    P.level(raw, out)
-    os.remove(raw)
+    # Dec 22, 2026: a near-silent recording (the Nov 29 re-recording, 13 seconds) made the loudness step fail, and
+    # that stopped every run from Dec 12 on, so no newer episode could go out. Now a recording that can't be
+    # leveled is reported and left alone, and the run carries on.
+    try:
+        P.level(raw, out)
+    except Exception as ex:
+        log(f"{date}: the recording couldn't be leveled (it may be silent or broken), so it's left alone: {str(ex).splitlines()[0][:160]}")
+        if os.path.exists(out):
+            os.remove(out)
+        return None
+    finally:
+        if os.path.exists(raw):
+            os.remove(raw)
     return P.seconds(out)
 
 
@@ -94,6 +105,11 @@ def replace_audio(d, pub, ep, date):
     out = os.path.join(P.DIR, "episodes", f"{eid}-r{stamp}.mp3")
     secs = fetch_and_level(date, out)
     if secs is None:
+        return False
+    live_secs = int(pub.get("seconds") or 0)
+    if live_secs and secs < live_secs // 3:   # Dec 22, 2026: a re-recording far shorter than the live audio never replaces it
+        log(f"{eid}: the new recording is only {secs}s and the live audio is {live_secs}s; the live audio stays.")
+        os.remove(out)
         return False
     if too_short(secs, ep):
         log(f"{eid}: the new recording is only {secs}s for a script of about {ep.get('expected_seconds')}s; the live audio stays.")
@@ -188,8 +204,16 @@ def main():
     if not pend:
         log("nothing new to publish.")
         return
+    # Dec 22, 2026: one episode that fails no longer stops the others (Dec 24 was stuck behind Nov 29).
+    failed = []
     for e in pend:
-        publish_one(d, e["date"], e.get("kind"))
+        try:
+            publish_one(d, e["date"], e.get("kind"))
+        except Exception as ex:
+            log(f"{e.get('id') or e['date']}: failed ({str(ex).splitlines()[0][:200]}); moving on to the next episode.")
+            failed.append(e.get("id") or e["date"])
+    if failed:
+        raise RuntimeError("these episodes failed: " + ", ".join(failed))
 
 
 if __name__ == "__main__":
