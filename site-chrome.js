@@ -120,6 +120,7 @@ try { console.log('%cBuilt by maveriQ B Jackson, founder of The Q Collective · 
   css.textContent=
     '.footer .footer-balance-label,.footer .footer-col-title,.footer .footer-bottom-left a,.footer-bottom-left a{color:#D4AF50!important}'+
     '.footer .footer-tagline,.footer .footer-bottom-left,.footer .footer-bottom-link,.footer .footer-li,.footer a.footer-link,.footer-state-finder label,.footer .footer-links a{color:#C3CCDD!important;opacity:1!important}'+
+    'a:has(> .brand-q){text-decoration:none!important}'+
     '.footer-bottom-left a{text-decoration:underline!important}'+
     '#q-chrome-footer>div:last-child{color:#56607a!important}'+
     'a[href="mailto:team@theQcollective.org"],a[href^="tel:"],.kicker a,.kicker a:link,#q-status-line a,#hubUpdated a{text-decoration:underline!important;text-underline-offset:3px}'+
