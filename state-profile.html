@@ -58,7 +58,7 @@
   .grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:start}
   @media(max-width:820px){.grid{grid-template-columns:1fr}}
   .card{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:26px 28px;margin-bottom:22px}
-  .section-label{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+  .section-label{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-ink,#7A6119);margin-bottom:4px}
   .section-title{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:var(--navy-deep);margin-bottom:4px}
   .divider{height:2px;width:44px;background:var(--gold);margin:8px 0 18px}
 
@@ -96,7 +96,7 @@
   .chip.block{background:#f6e4e4;color:var(--bad)}
   .chip.na{background:#efece3;color:var(--text-muted)}
   .ev .note{font-size:13px;color:var(--text-muted)}
-  .ev a.src{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--gold);text-decoration:none}
+  .ev a.src{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--gold-ink,#7A6119);text-decoration:none}
   .ev a.src:hover{text-decoration:underline}
 
   .kv{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px}
@@ -201,7 +201,7 @@ function renderJud(j,court){
     '<div class="kv"><span class="k">State recommendation</span><span class="v">'+esc(j.ojpe_recommendation||'–')+'</span></div>'+
     '<div class="kv"><span class="k">Evaluation year</span><span class="v">'+esc(j.evaluation_year||'–')+'</span></div>'+
     '<div class="kv"><span class="k">Next retention</span><span class="v">'+esc(j.next_retention||'–')+'</span></div>'+
-    (j.source?'<p style="margin-top:12px"><a class="src" style="font-family:\'DM Mono\',monospace;font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--gold);text-decoration:none" href="'+esc(j.source.split(' ')[0])+'" target="_blank" rel="noopener">Read the state\'s evaluation &rarr;</a></p>':'')+
+    (j.source?'<p style="margin-top:12px"><a class="src" style="font-family:\'DM Mono\',monospace;font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--gold-ink,#7A6119);text-decoration:none" href="'+esc(j.source.split(' ')[0])+'" target="_blank" rel="noopener">Read the state\'s evaluation &rarr;</a></p>':'')+
     '<p class="note" style="margin-top:10px;color:var(--text-muted)">This score measures how the justice does the job (integrity, access, competence, transparency), not the direction of their rulings. It is built on Colorado\'s own Office of Judicial Performance Evaluation data.</p></div>';
   document.getElementById('wrap').innerHTML=
     '<div class="grid"><div>'+

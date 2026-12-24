@@ -61,8 +61,19 @@ def fetch_and_level(date, out):
     with tempfile.NamedTemporaryFile(suffix=".audio", delete=False) as f:
         f.write(audio)
         raw = f.name
-    P.level(raw, out)
-    os.remove(raw)
+    # Dec 22, 2026: a near-silent recording (the Nov 29 re-recording, 13 seconds) made the loudness step fail, and
+    # that stopped every run from Dec 12 on, so no newer episode could go out. Now a recording that can't be
+    # leveled is reported and left alone, and the run carries on.
+    try:
+        P.level(raw, out)
+    except Exception as ex:
+        log(f"{date}: the recording couldn't be leveled (it may be silent or broken), so it's left alone: {str(ex).splitlines()[0][:160]}")
+        if os.path.exists(out):
+            os.remove(out)
+        return None
+    finally:
+        if os.path.exists(raw):
+            os.remove(raw)
     return P.seconds(out)
 
 
@@ -95,6 +106,11 @@ def replace_audio(d, pub, ep, date):
     secs = fetch_and_level(date, out)
     if secs is None:
         return False
+    live_secs = int(pub.get("seconds") or 0)
+    if live_secs and secs < live_secs // 3:   # Dec 22, 2026: a re-recording far shorter than the live audio never replaces it
+        log(f"{eid}: the new recording is only {secs}s and the live audio is {live_secs}s; the live audio stays.")
+        os.remove(out)
+        return False
     if too_short(secs, ep):
         log(f"{eid}: the new recording is only {secs}s for a script of about {ep.get('expected_seconds')}s; the live audio stays.")
         os.remove(out)
@@ -109,6 +125,8 @@ def replace_audio(d, pub, ep, date):
         tr, trt = P.make_transcript(eid, out, ep.get("script") or "")
     except Exception as ex:
         log(f"transcript skipped: {ex}")
+    # Who read it can change with the new audio, so the description, the page and the transcript change with it.
+    pub.update({"ai": bool(ep.get("ai")), "summary": ep.get("summary") or pub.get("summary") or "", "script": ep.get("script") or pub.get("script") or ""})
     pub.update({"audio": out, "bytes": os.path.getsize(out), "seconds": secs, "audio_at": ep["recorded_at"],
                 "transcript": tr, "transcript_type": trt, "audio_replaced": dt.datetime.now(ZoneInfo("America/Denver")).isoformat(timespec="seconds")})
     P.save(d)
@@ -146,7 +164,7 @@ def publish_one(d, date, kind_hint=None):
         os.remove(out)
         return False
     P.add_episode(d, eid=eid, kind=kind, title=ep["title"], date=date, summary=ep.get("summary") or "", audio_path=out, script=ep.get("script") or "",
-                  tags=ep.get("tags") or [], season=ep.get("season"))
+                  tags=ep.get("tags") or [], season=ep.get("season"), ai=bool(ep.get("ai")))
     for e in d["episodes"]:
         if e["id"] == eid and ep.get("recorded_at"):
             e["audio_at"] = ep["recorded_at"]
@@ -188,8 +206,16 @@ def main():
     if not pend:
         log("nothing new to publish.")
         return
+    # Dec 22, 2026: one episode that fails no longer stops the others (Dec 24 was stuck behind Nov 29).
+    failed = []
     for e in pend:
-        publish_one(d, e["date"], e.get("kind"))
+        try:
+            publish_one(d, e["date"], e.get("kind"))
+        except Exception as ex:
+            log(f"{e.get('id') or e['date']}: failed ({str(ex).splitlines()[0][:200]}); moving on to the next episode.")
+            failed.append(e.get("id") or e["date"])
+    if failed:
+        raise RuntimeError("these episodes failed: " + ", ".join(failed))
 
 
 if __name__ == "__main__":

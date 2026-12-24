@@ -12,6 +12,8 @@
   var STORE_KEY = "qc_announce_seen";
   var DELAY_MS = 900;
 
+  // Never over the accessibility page: someone there may be telling us a pop-up is what they can't get past.
+  if (/accessibility(\.html)?$/.test(location.pathname)) return;
   function seen() { try { return localStorage.getItem(STORE_KEY) === ANNOUNCE_VERSION; } catch (e) { return false; } }
   function markSeen() { try { localStorage.setItem(STORE_KEY, ANNOUNCE_VERSION); } catch (e) {} }
   if (seen()) return;
@@ -33,7 +35,7 @@
     "#qa-body{padding:20px 24px 24px}" +
     "#qa-list{list-style:none;margin:0 0 18px;padding:0}" +
     "#qa-list li{display:flex;gap:10px;font-size:14px;color:#3a3a3a;line-height:1.5;margin-bottom:9px}" +
-    "#qa-list li span{color:#B8962E;font-weight:700;flex:0 0 auto}" +
+    "#qa-list li span{color:var(--gold-ink,#7A6119);font-weight:700;flex:0 0 auto}" +
     "#qa-list li b{color:#122848}" +
     "#qa-sub{border-top:1px solid #eee;padding-top:16px}" +
     "#qa-sub p{font-size:13.5px;color:#4a4a4a;margin:0 0 10px}#qa-sub p b{color:#122848}" +
@@ -44,7 +46,7 @@
     "#qa-go:hover{background:#D4AF50}#qa-go:disabled{opacity:.6;cursor:default}" +
     "#qa-msg{font-size:13px;margin-top:9px;min-height:18px}" +
     "#qa-msg.ok{color:#1f7a44}#qa-msg.err{color:#b23b3b}" +
-    "#qa-later{display:block;width:100%;min-height:40px;text-align:center;margin-top:6px;background:none;border:0;color:#8a8a8a;font-size:12px;cursor:pointer;font-family:'DM Mono',monospace}" +
+    "#qa-later{display:block;width:100%;min-height:40px;text-align:center;margin-top:6px;background:none;border:0;color:#5c5c5c;font-size:12px;cursor:pointer;font-family:'DM Mono',monospace}" +
     "#qa-later:hover{color:#122848}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 

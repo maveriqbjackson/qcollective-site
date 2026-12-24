@@ -24,7 +24,7 @@
     ".qcb-netrow{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}" +
     ".qcb-net{background:#0e1f3a;border-radius:12px;overflow:hidden;width:300px;max-width:100%}.qcb-net svg{width:100%;height:auto;display:block}" +
     ".qcb-netnote{flex:1;min-width:180px;font-size:12.5px;color:#4a4a4a;line-height:1.55}.qcb-netnote b{color:#122848}" +
-    ".sp-q{display:inline-flex;align-items:center;gap:4px;margin-left:8px;font-family:'DM Mono',monospace;font-size:11px;color:#5a5a5a;background:#f2efe8;border-radius:10px;padding:2px 8px;white-space:nowrap}.sp-q b{color:#122848}.sp-q.champ{background:#fbf1cf;color:#8a6d12}.sp-q .st{color:#B8962E}";
+    ".sp-q{display:inline-flex;align-items:center;gap:4px;margin-left:8px;font-family:'DM Mono',monospace;font-size:11px;color:#5a5a5a;background:#f2efe8;border-radius:10px;padding:2px 8px;white-space:nowrap}.sp-q b{color:#122848}.sp-q.champ{background:#fbf1cf;color:#8a6d12}.sp-q .st{color:var(--gold-ink,#7A6119)}";
   var stEl = document.createElement("style"); stEl.textContent = css; document.head.appendChild(stEl);
 
   Promise.all([

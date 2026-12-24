@@ -42,7 +42,7 @@ SHOW = {
     "summary": ("The record, read out loud. Every Sunday, Power Back Weekly walks through what your "
                 "lawmakers actually did that week: the votes, the bills that moved, and whose record changed, "
                 "straight from the public record and in plain English. Every Thursday, founder maveriQ B Jackson, "
-                "in his own voice, on what it means and what you can do about it. Special Session episodes drop when "
+                "on what it means and what you can do about it, usually in his own voice; when an AI voice reads his words, the episode says so. Special Session episodes drop when "
                 "something big moves, and On the Record brings lawmakers and Coloradans on the show. "
                 "From The Q Collective, a nonpartisan, citizen-powered accountability project. "
                 "Sunday episodes open with Mav and are read by an AI voice from our published data; "
@@ -392,10 +392,11 @@ def make_transcript(eid, audio_path, script=""):
     return None, None
 
 
-def add_episode(d, *, eid, kind, title, date, summary, audio_path, script="", tags=None, season=None, episode=None):
+def add_episode(d, *, eid, kind, title, date, summary, audio_path, script="", tags=None, season=None, episode=None, ai=False):
     """Adds (or replaces) one episode. audio_path is relative to the repo root.
     tags: topic tags (Sunday and Thursday episodes always get their own tag first). season defaults to 1.
-    episode: leave it out and save() numbers it (full episodes only); replacing an episode keeps its number."""
+    episode: leave it out and save() numbers it (full episodes only); replacing an episode keeps its number.
+    ai: an AI voice read it (the summary Ash HQ sends already says so; this makes the episode's page say so too)."""
     old = next((e for e in d["episodes"] if e["id"] == eid), None)
     d["episodes"] = [e for e in d["episodes"] if e["id"] != eid]
     tr, trt = (None, None)
@@ -407,7 +408,7 @@ def add_episode(d, *, eid, kind, title, date, summary, audio_path, script="", ta
         "id": eid, "type": kind, "title": title, "date": date, "summary": summary,
         "audio": audio_path, "bytes": os.path.getsize(audio_path), "seconds": seconds(audio_path),
         "published": dt.datetime.now(TZ).isoformat(timespec="seconds"),
-        "script": script, "transcript": tr, "transcript_type": trt,
+        "script": script, "transcript": tr, "transcript_type": trt, "ai": bool(ai),
         # no season given: keep the old one, or carry on in the latest season used (so the Sunday recap follows a new season)
         "season": _int(season) or (old or {}).get("season") or max([_int(e.get("season")) or 1 for e in d["episodes"]] or [1]),
         "episode": _int(episode) or (old or {}).get("episode"),
@@ -565,7 +566,7 @@ def post_html(e):
 </div></header>
 <main><div class="in">
 <h2>Read the episode</h2>
-<p class="note">{"The full script, read by founder maveriQ B Jackson in his own voice." if e["type"] == "thursday" else "The full transcript. The opening is founder maveriQ B Jackson in his own voice; the rest is read by an AI voice from our published data. Every fact is on the public record at theqcollective.org."}</p>
+<p class="note">{"The full script. Founder maveriQ B Jackson wrote it, and an AI voice reads it." if e.get("ai") else "The full script, read by founder maveriQ B Jackson in his own voice." if e["type"] == "thursday" else "The full transcript. The opening is founder maveriQ B Jackson in his own voice; the rest is read by an AI voice from our published data. Every fact is on the public record at theqcollective.org."}</p>
 {_paras(e.get('script')) or '<p>The transcript for this episode is on its way.</p>'}
 <p class="back"><a href="notes.html">&larr; All Q Notes</a> &middot; <a href="podcast.html">Power Back Weekly</a> &middot; <a href="hub.html">Look up your lawmakers</a></p>
 </div></main>

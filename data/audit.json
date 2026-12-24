@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 20, 2026 at 2:52 PM MST",
+ "updated": "December 24, 2026 at 3:16 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -804,7 +804,7 @@
         "new": 89
        },
        {
-        "name": "Monica M\u00e1rquez (Chief Justice)",
+        "name": "Monica Márquez (Chief Justice)",
         "old": null,
         "new": 89
        },
@@ -2308,14 +2308,14 @@
      {
       "page": "Contact, Work With Us, Request Advocacy",
       "url": "contact.html",
-      "what": "The email the team receives is tagged [Reply \u00b7 Q].",
+      "what": "The email the team receives is tagged [Reply · Q].",
       "before": "Untagged subject",
       "after": "Tagged so it gets answered"
      },
      {
       "page": "Get Involved, Support a Bill, lawmaker and bill forms",
       "url": "get-involved.html",
-      "what": "The email the team receives is tagged [FYI \u00b7 Q].",
+      "what": "The email the team receives is tagged [FYI · Q].",
       "before": "Untagged subject",
       "after": "Tagged as a record"
      }
@@ -2792,7 +2792,7 @@
       "what": "Rewrote about 448 em dashes in visible text and page titles (now 'Page | The Q Collective') on 39 pages and the site menu and footer. Punctuation only on the Constitution."
      },
      {
-      "page": "Espa\u00f1ol",
+      "page": "Español",
       "url": "espanol.html",
       "what": "Fixed 29 accented letters that were showing as codes instead of letters."
      },
@@ -2823,7 +2823,7 @@
      {
       "page": "Podcast page",
       "url": "podcast.html",
-      "what": "Episodes show badges like 'S1 \u00b7 E2', 'Bonus' or 'Trailer', topic tags, and topic filters. The Nov 15 Sunday recap is Episode 1 and the Nov 19 Thursday episode is Episode 2. Episode links did not change."
+      "what": "Episodes show badges like 'S1 · E2', 'Bonus' or 'Trailer', topic tags, and topic filters. The Nov 15 Sunday recap is Episode 1 and the Nov 19 Thursday episode is Episode 2. Episode links did not change."
      }
     ]
    }
@@ -2843,8 +2843,8 @@
       "page": "Podcast page",
       "url": "podcast.html",
       "what": "Removed the Spotify button. Apple Podcasts and Amazon Music stay.",
-      "before": "Apple Podcasts \u00b7 Spotify \u00b7 Amazon Music",
-      "after": "Apple Podcasts \u00b7 Amazon Music"
+      "before": "Apple Podcasts · Spotify · Amazon Music",
+      "after": "Apple Podcasts · Amazon Music"
      }
     ]
    }
@@ -3122,8 +3122,8 @@
       "page": "Colorado election results",
       "url": "election-2026.html",
       "what": "Updated the national U.S. House tally card, the 'Now' row of What we're watching (national calls and Georgia's certification), the as-of line and sources. Colorado state House Districts 15, 21 and 22 still have no AP call and stay as counting.",
-      "before": "257 D \u00b7 172 R. Called as of Thursday, Nov. 19, with 6 still counting",
-      "after": "258 D \u00b7 173 R. Called as of Sunday, Nov. 22, with 4 still counting"
+      "before": "257 D · 172 R. Called as of Thursday, Nov. 19, with 6 still counting",
+      "after": "258 D · 173 R. Called as of Sunday, Nov. 22, with 4 still counting"
      },
      {
       "page": "Timeline",
@@ -3200,8 +3200,8 @@
       "page": "Colorado election results",
       "url": "election-2026.html",
       "what": "Updated the national U.S. House tally card, the 'Now' row of What we're watching (El Paso County's final official results on Nov. 24, the Nov. 25 recount request deadline passing with none reported, national calls and certifications), the as-of line and sources. State House Districts 15, 21 and 22 stay as counting until we confirm the final totals or AP calls them.",
-      "before": "258 D \u00b7 173 R. Called as of Sunday, Nov. 22, with 4 still counting",
-      "after": "259 D \u00b7 173 R. Called as of Tuesday, Nov. 24, with 3 still uncalled"
+      "before": "258 D · 173 R. Called as of Sunday, Nov. 22, with 4 still counting",
+      "after": "259 D · 173 R. Called as of Tuesday, Nov. 24, with 3 still uncalled"
      },
      {
       "page": "Timeline",
@@ -4315,8 +4315,8 @@
       "page": "Accountability Hub",
       "url": "hub.html",
       "what": "The status line now shows when our engine last checked the scores, next to the date the voting data last changed. Between sessions the voting data doesn't move, so it no longer reads as overdue.",
-      "before": "last updated August 9, 2026 \u00b7 refresh may be overdue",
-      "after": "scores last checked December 6, 2026 \u00b7 voting data current as of August 9, 2026"
+      "before": "last updated August 9, 2026 · refresh may be overdue",
+      "after": "scores last checked December 6, 2026 · voting data current as of August 9, 2026"
      },
      {
       "page": "Accountability Hub",
@@ -4623,6 +4623,118 @@
      },
      "summary": "legislator scores unchanged."
     }
+   }
+  },
+  {
+   "ts": "December 24, 2026 at 7:58 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Correction to the Sunday Update and Power Back Weekly. From November 15 to December 13, the Sunday recap said 501 bills became law in 2026. That count included resolutions, which are not laws. Of the 626 bills introduced, 435 were signed into law and 12 were vetoed. The recap now counts only House and Senate bills. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Power Back Weekly",
+      "url": "podcast.html",
+      "what": "A correction was added to the description of 5 Sunday episodes (November 15 through December 13, 2026)."
+     },
+     {
+      "page": "The Sunday Update",
+      "url": "sunday.html",
+      "what": "The session numbers now count only bills, not resolutions or memorials."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 24, 2026 at 2:20 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Eight of our PDFs now work better with screen readers. We added headings, lists, tables, reading order and titles behind the page. No words changed and every page looks the same. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "PDF",
+      "url": "cesa.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     },
+     {
+      "page": "PDF",
+      "url": "us-rapa.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     },
+     {
+      "page": "PDF",
+      "url": "fwmra-v6.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     },
+     {
+      "page": "PDF",
+      "url": "american-covenant.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     },
+     {
+      "page": "PDF",
+      "url": "q-collective-constitution.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     },
+     {
+      "page": "PDF",
+      "url": "western-states.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     },
+     {
+      "page": "PDF",
+      "url": "admt-comment-2026-10-02.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     },
+     {
+      "page": "PDF",
+      "url": "citizen-champion-card.pdf",
+      "what": "Marked up for screen readers. Same words, same look."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 24, 2026 at 3:16 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Layout fixes in four of our PDFs. The American Covenant now has the contents list its contents page was missing. No other words changed, and no score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "PDF",
+      "url": "us-rapa.pdf",
+      "what": "Set in larger, easier-to-read pages, so it runs 23 pages instead of 15. Same words."
+     },
+     {
+      "page": "PDF",
+      "url": "american-covenant.pdf",
+      "what": "Filled in the contents list, which was blank. Every other word is the same."
+     },
+     {
+      "page": "PDF",
+      "url": "cesa.pdf",
+      "what": "Fixed section titles that were cut off or crowded on five pages. Same words."
+     },
+     {
+      "page": "PDF",
+      "url": "q-collective-constitution.pdf",
+      "what": "Moved the QM mark back into its corner so it no longer covers text. Same words."
+     }
+    ]
    }
   }
  ]

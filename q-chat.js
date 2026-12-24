@@ -30,7 +30,7 @@
   ".qc-b.a{align-self:flex-start;background:#fff;border:1px solid #E0D5BE;border-bottom-left-radius:4px;color:#1a1a1a}" +
   ".qc-b.a a{color:#1B3A6B;text-decoration:underline;font-weight:500}" +
   ".qc-b.u{align-self:flex-end;background:#1B3A6B;color:#fff;border-bottom-right-radius:4px}" +
-  ".qc-b.a .qc-who{display:block;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:#B8962E;margin-bottom:4px}" +
+  ".qc-b.a .qc-who{display:block;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold-ink,#7A6119);margin-bottom:4px}" +
   ".qc-typing{align-self:flex-start;color:#5a5a5a;font-size:13px;font-style:italic;padding:2px 4px}" +
   ".qc-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 15px 10px;background:#F9F6F0}" +
   ".qc-chip{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.4px;background:#fff;border:1px solid #E0D5BE;color:#1B3A6B;padding:6px 10px;border-radius:16px;cursor:pointer}" +
@@ -149,7 +149,7 @@
   var css = ".qcb{position:fixed;right:20px;bottom:92px;z-index:2147482999;display:flex;align-items:center;gap:8px;height:38px;padding:0 13px 0 4px;border-radius:999px;background:#fff;border:1px solid #E0D5BE;box-shadow:0 4px 14px rgba(18,40,72,.18);text-decoration:none;color:#122848;font:600 12.5px/1 'DM Sans',system-ui,sans-serif;transition:transform .15s,box-shadow .15s}" +
     ".qcb:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(18,40,72,.24)}.qcb:focus-visible{outline:2px solid #B8962E;outline-offset:2px}" +
     ".qcb i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#8a8f99;transition:background .3s}.qcb i svg{width:20px;height:20px}" +
-    ".qcb small{display:block;font:500 11px/1.2 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#7a7a7a;margin-bottom:2px}" +
+    ".qcb small{display:block;font:500 11px/1.2 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#5c5c5c;margin-bottom:2px}" +
     /* On phones, and on any short sideways screen, the canary badge sits beside the Q button instead of stacked above it, so less of the page is covered. */
     "@media(max-width:460px){.qcb{right:76px;bottom:25px;height:34px;padding-right:11px}.qcb i{width:26px;height:26px}}" +
     "@media(max-height:500px) and (orientation:landscape){.qcb{right:92px;bottom:31px}}" +
@@ -158,7 +158,7 @@
   function add() {
     var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
     var a = document.createElement("a"); a.className = "qcb"; a.href = "canary.html";
-    a.setAttribute("aria-label", "The Q Collective canary: checking");
+    a.setAttribute("aria-label", "Canary, checking. The Q Collective");
     a.innerHTML = '<i>' + bird + '</i><span><small>Canary</small><b id="qcbT">Checking…</b></span>';
     document.body.appendChild(a);
     fetch("https://asjvyhppqclglafueppb.supabase.co/rest/v1/rpc/canary_status", { method: "POST", headers: { apikey: K, Authorization: "Bearer " + K, "Content-Type": "application/json" }, body: "{}" })
@@ -174,7 +174,7 @@
         }
         document.getElementById("qcbT").textContent = txt;
         a.querySelector("i").style.background = col;
-        a.setAttribute("aria-label", "The Q Collective canary is " + word + ". " + txt + ". Read the statement.");
+        a.setAttribute("aria-label", "Canary, " + txt + ". The Q Collective canary is " + word + ". Read the statement.");
         a.title = "Canary " + word;
       }).catch(function () { document.getElementById("qcbT").textContent = "See the canary"; });
   }

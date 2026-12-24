@@ -102,8 +102,10 @@ html body .hero-eyebrow {
 html body .section-label {
   font-size: 14px;
   font-weight: 600;
-  color: var(--gold, #B8962E);
+  color: var(--gold-ink, #7A6119);   /* the gold when it's words on a light page (4.5 to 1 or better) */
 }
+html body .pillars .section-label,
+html body .contact .section-label { color: #D4AF50; }
 
 html body .stat-label {
   font-size: 12.5px;
