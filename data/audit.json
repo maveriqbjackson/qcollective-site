@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 24, 2026 at 3:16 PM MST",
+ "updated": "December 24, 2026 at 4:23 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4733,6 +4733,46 @@
       "page": "PDF",
       "url": "q-collective-constitution.pdf",
       "what": "Moved the QM mark back into its corner so it no longer covers text. Same words."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 24, 2026 at 4:23 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Brought our shutdown page up to date: the funding bill was signed, the farm bill became law, and the defense policy bill stalled. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Shutdown averted: what passed and what's next",
+      "url": "shutdown-averted-what-passed.html",
+      "what": "Added the signing date, the farm bill and defense bill votes, and seven sources.",
+      "before": "It then went to the president for his signature.",
+      "after": "President Trump signed it on Saturday, December 12."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 24, 2026 at 4:23 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Our pages now load their typefaces from our own site, not from Google. The pages look the same. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Every page",
+      "url": "index.html",
+      "what": "The lettering files are stored on theqcollective.org, so opening a page no longer contacts Google for them."
      }
     ]
    }
