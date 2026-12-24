@@ -1,79 +1,79 @@
 {
- "generated": "2026-12-24 22:17 UTC",
- "commit": "f54495a",
+ "generated": "2026-12-24 23:26 UTC",
+ "commit": "6562a53",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
-   "sha256": "213667e03d076c1ea4f4c3b26c3fd2ee7503650a4fabdd51f7f03bdfc7739976",
-   "bytes": 11373
+   "sha256": "31822f4e397f7cfc9c103d2080fa2d6ba0a71c42f0d50e378b2d7d2aba79c911",
+   "bytes": 11072
   },
   "/about.html": {
-   "sha256": "c0c7b67d218275eb51679d94a5339ccf3134fbe5efe7f8666862499e66bdd71b",
-   "bytes": 35988
+   "sha256": "942ba67718d98fd36e61c3d8135da68b9ce7914495c94cd826103f0d045abef0",
+   "bytes": 35854
   },
   "/accessibility.html": {
-   "sha256": "d23ac5074fef3bf409bbce4bf7f33a357b772be2c2c5234a5add7051e21aecd1",
-   "bytes": 39659
+   "sha256": "84c2c523d60e662bde1ebe981a5676027391c5e17a741b7cf9331f7f100bdfe6",
+   "bytes": 39525
   },
   "/account.html": {
-   "sha256": "5546f4bc535ee24f1a775bfe704f0fada2fbb896a392269ac343cbca897e3b2c",
-   "bytes": 50581
+   "sha256": "1f76536c989aa9acd13e9afa8231fa6635b068269fe6f07251394d5d62c55e0b",
+   "bytes": 50446
   },
   "/admt-comment-2026-10-02.pdf": {
    "sha256": "aaeb12c8fc72aed828d0e287a213749a9e0406d9bed1b72874a9cdb011f123cf",
    "bytes": 109062
   },
   "/ai-rules-scorecard.html": {
-   "sha256": "0a5f3645b72767c1938c1fb6862c32efbd711abd998625f50f48f085101fab40",
-   "bytes": 14878
+   "sha256": "4e394d9c11c3f10896bf13ce1fb1f3c886dc4947db42b8858b0eb3c8b0d9f68d",
+   "bytes": 14577
   },
   "/alerts.html": {
-   "sha256": "106c563e215d66323d41ca6e0bf474552cd9c8a0882b6543906d865420b3fab0",
-   "bytes": 35629
+   "sha256": "c701683333556b4f229a64a207ab74bcfab50e8fea66d51bcb07d94135687e26",
+   "bytes": 35495
   },
   "/american-covenant.pdf": {
    "sha256": "5dc2c8a77285cece4dcb7f97524073db65e1146bd500332a4f272e3544a4acac",
    "bytes": 365119
   },
   "/anatomy.html": {
-   "sha256": "f1362dbebc750c15d636713abe476a321d5cfe2edd8908afc162f6bf74fb6e62",
-   "bytes": 67670
+   "sha256": "ed41c9a994df618f288c58c5cf71c0d392bdcc55a343b23f3613f4121539abbf",
+   "bytes": 67536
   },
   "/ask.html": {
-   "sha256": "9f8df04203c99d65c90cdb98f9e57dc6a4c95266fbe871027dda7b588c38619b",
-   "bytes": 41083
+   "sha256": "052fd07cdec6f9f24ffff13973767e14c92d21d783ff350cbdb7b65526c50723",
+   "bytes": 40949
   },
   "/audit.html": {
-   "sha256": "b55cb6832e703972baa88648fda7aac6966efc3f941a2f6e50e3066c5ebc0b74",
-   "bytes": 26619
+   "sha256": "3faf9300bc5896071fd156708eb00a05d0ad85d68bc53ba8fc80ea33ed05b48c",
+   "bytes": 26269
   },
   "/ballot.html": {
-   "sha256": "94ae5216a5fb528d9c6f82b615f5df60a5d8c0a0de708f7ab1b8368c86c9f67e",
-   "bytes": 14389
+   "sha256": "db3612b0cabee73b86c6b770f68c468cde952e704c98d417a3831ae77f0ca337",
+   "bytes": 14088
   },
   "/beyond-colorado.html": {
-   "sha256": "0ea84782067151c804bf849940e03c5f774caf9a87b30247cd6bc5bfd4805edc",
-   "bytes": 13447
+   "sha256": "9a6ec614c6816da01b1c95d728c52739422d0cb9e8ec6a44f6ad705c20697ce4",
+   "bytes": 13146
   },
   "/bill-sponsors.js": {
    "sha256": "64b617c61500f7d88eac03fad2e1509ef9a32b837e2ed2628a4ba0987ae26fa1",
    "bytes": 9498
   },
   "/bill.html": {
-   "sha256": "02033c6ba79c1b79c0e92b109b9b0e543263b5c8239d78e62f7a08dc7a89bba8",
-   "bytes": 57146
+   "sha256": "24d163a451b65b3edc32f44ea7157ddd8acf1b4e20552efae1236c8ecf02fd80",
+   "bytes": 57012
   },
   "/canary.html": {
-   "sha256": "550d56271596cd8aa4b3d55c55c0cdfcc1cf58cdffcd0ba738564a82aa7a1ae4",
-   "bytes": 17663
+   "sha256": "9c7fa29735ebc67cb03606389cf46725b88e0d7a1aa7e357bbc0c9161fd6f5af",
+   "bytes": 17362
   },
   "/cesa-explained.html": {
-   "sha256": "d7b291f55fce2a62ab1316ed52824d92f1db8ed2a1799bd4c299ab5e8fb8e6ae",
-   "bytes": 17824
+   "sha256": "cb91401cfb5b3712a28958c863278244505b4623ac3ecc322a523b3e15bdbe3d",
+   "bytes": 17523
   },
   "/cesa-taxes.html": {
-   "sha256": "7cbc42907565ce9018b11250a945b227db8aabc3cd50e10d2b854a52bb4fcdb2",
-   "bytes": 10534
+   "sha256": "d51c04a39dfe4289d6977ed3fc111c40762e9d437f07315647516c7755a2a703",
+   "bytes": 10233
   },
   "/cesa-v16.2.pdf": {
    "sha256": "63c2d9d3487408646a92eab21356b343236d0f1c524f3e41e1bf2f437822ac67",
@@ -96,20 +96,20 @@
    "bytes": 15676
   },
   "/citizen-champion.html": {
-   "sha256": "f5a2a1e0597ecef2c12f68c7b4dae60d204086a2941a2b891b4ea871d247a187",
-   "bytes": 6711
+   "sha256": "0303258e0a7ce7b062e88735eb2239c68375876d605b5feee1dcf3d72d97cc6c",
+   "bytes": 6361
   },
   "/colorado-ai-law.html": {
-   "sha256": "5d0742bdcffa4c35a4a0020e504a314d33a134508794ede5f1cde26f84a40b41",
-   "bytes": 20426
+   "sha256": "91537c5be4570321d6e13128c23ebfbcf9cb686f318a755f8ad10e54e50877dc",
+   "bytes": 20125
   },
   "/constitution.html": {
-   "sha256": "0d8ceaab32a6c94c919f221b39db04c353550960551c2e74e086b651c7eb518f",
-   "bytes": 48319
+   "sha256": "234dacbe29577061a78e090ca83d0718be114b63edfb554365f9f902157851bb",
+   "bytes": 48185
   },
   "/contact.html": {
-   "sha256": "237346592a10164999350bf4bd93568d24d38fb5ecff7353d04cf8884a4c0d85",
-   "bytes": 35511
+   "sha256": "0205ab943b47751a1e195ab6eda64eda7ceafeb6ec45b10a6cfb33400172ccc1",
+   "bytes": 35377
   },
   "/data/CO.json": {
    "sha256": "8d098dbe482e97b8baf0d16348518a1d70ef444c7016d1e95c83e8d0858dcaaa",
@@ -132,12 +132,12 @@
    "bytes": 19028
   },
   "/data/audit.html": {
-   "sha256": "56a527543b8eb2b460c2c7d1fac1ca28f1b0699178f4249cfce51999d82a079b",
-   "bytes": 23016
+   "sha256": "b1f510d1042ff2328748d7882ac4adb594fa23f8bbc62d8cd13d1ef71dd0b527",
+   "bytes": 22887
   },
   "/data/audit.json": {
-   "sha256": "8799b02ea56a7fe7baed68fa50b9921d63f9fe7cb76bc7477382bdbb23bff9a5",
-   "bytes": 180344
+   "sha256": "3def3be15cdfe7f5083da0f4cfc179f949e8abbe04d4b42d9d3b79789473593b",
+   "bytes": 181669
   },
   "/data/canary_reminder_state.json": {
    "sha256": "44dd7d2452e7997f1d0992aa611eb702dbb67b04ac66301cc463f9d592da3128",
@@ -204,132 +204,136 @@
    "bytes": 6057
   },
   "/donate.html": {
-   "sha256": "8aaf88ffe056904ce6ae77dae401bec405aea8fedb55556427a8925ac702f87f",
-   "bytes": 40946
+   "sha256": "4729eaadb33dabc64a41ac63a5fb331969ec5b8051e41a44e8e5e699065b0b60",
+   "bytes": 40812
   },
   "/election-2026-map.html": {
-   "sha256": "1e77adf533ee77ee6269c7a399ce186a368dd468084251d5640a2eaf55805657",
-   "bytes": 179923
+   "sha256": "80d588397b4dbb7f5b6b507c9fea041665a5078baec9abd631c036acf25b1585",
+   "bytes": 179622
   },
   "/election-2026.html": {
-   "sha256": "74e9eb3f47f07db17d91eca0da07148b462bea7b04b578a2b028fc8c8406c9b0",
-   "bytes": 71663
+   "sha256": "62be19f1f880f3a94a88ef8c0b6e50303be3f3b85ee1e06883ac3602594be55a",
+   "bytes": 71362
   },
   "/espanol.html": {
-   "sha256": "a35c7310ac61d484c2a86b949cd85cd71abf3e7cfa1d958f6f260c731195d84b",
-   "bytes": 37439
+   "sha256": "d87a2e533b01eaa83144966ca99d724bd58143e6252f7f965ea6fc7d0004e379",
+   "bytes": 37305
   },
   "/favicon.svg": {
    "sha256": "31c49f612cf739f0caec7f7a1cb959c48ff2c6186ff4d0007c54f8deaf707de0",
    "bytes": 272
   },
   "/find-officials.html": {
-   "sha256": "3f5f64bf60df4a24b11ba3ecfe597395436fc8f21a2cba446a3e50ebd941496e",
-   "bytes": 49288
+   "sha256": "dd891075cd32bad244e8022f8dd04e914da89cde272df14cd4903a9e316c72e1",
+   "bytes": 49154
+  },
+  "/fonts/q-fonts.css": {
+   "sha256": "832273b1b3437611373d2c39d8e5b2938d6cf2121881f6bc61ab1eab4f4bdbc8",
+   "bytes": 1851
   },
   "/founder.html": {
-   "sha256": "d21a89746d141d004b53cae8ea5db8db80142667d1e527a602dad4173d9dd82a",
-   "bytes": 16276
+   "sha256": "bef9603af81a24a85d7f679d2bf5c5a39c5677d0b760a5d8d8b5c691f0aced96",
+   "bytes": 15975
   },
   "/fwmra-explained.html": {
-   "sha256": "cd74ef5996c8ba2928158f6aaa9e1c8203a1d5f26ab9f3e16b0229450f0515a6",
-   "bytes": 13968
+   "sha256": "0ec9065d7543be47200bcfb98a301a5ddb2aa140d12e797b1697f83ae7395c33",
+   "bytes": 13667
   },
   "/fwmra-v6.pdf": {
    "sha256": "f33c3881275c082f322778bff566ec42f7cc7da12fa6a16814d478a6882e989d",
    "bytes": 92515
   },
   "/get-involved.html": {
-   "sha256": "03cebdb0d22667792ed6f71a8a67482049d5a9141c130997f5540cea40a13385",
-   "bytes": 37278
+   "sha256": "4b5405a17520687b8e2ffb0e411ae2177ac57fd79f54ec43a7e935d1e51040b8",
+   "bytes": 37144
   },
   "/how-q-scores-work.html": {
-   "sha256": "68eb8ca364ec66ff00dde676e4ef35154ca188d2f89b04a95a3a0949c1c97c62",
-   "bytes": 42240
+   "sha256": "4eba9860a4e896a03baf9d8b429d174a2daac210b779804dc26bc08af6807b6f",
+   "bytes": 42106
   },
   "/hub-lenses.js": {
    "sha256": "dd090dfddfbaef15b89f6da5bf4a87926c63af7bcdeab562cfc42777d2f3a08c",
    "bytes": 33596
   },
   "/hub.html": {
-   "sha256": "f0fd3d88ecc06f3bef9a582bb6e24bcf02b0a996f81935cda5f12734142ef09e",
-   "bytes": 78474
+   "sha256": "2a6d9a28ec3ec57789cec5509e8eb251d1a35f9dec7d608c11d6ffcc4923fac2",
+   "bytes": 78340
   },
   "/humans.txt": {
    "sha256": "2a7acf99a5e273b7f9554d93e927a2d6c290a2c82ebfb9569f7e16e1e7c9b4f7",
    "bytes": 258
   },
   "/index.html": {
-   "sha256": "c11fb69753431d8eb7580e33dd881db6d33c26aad824f9ab8e8888dbb7d97adc",
-   "bytes": 53272
+   "sha256": "4578309768ad5df02e2e61d6a610aeecf5dbdb1644dc8154b80d618559556749",
+   "bytes": 52917
   },
   "/legislator.html": {
-   "sha256": "7e5ede528b153f330158ea5ba2045e5223eefd6e4ae1849105c2d07ca7ad5070",
-   "bytes": 73240
+   "sha256": "94d36c1c844aa27b2bced4c38374ce20c588373b80688ed73be99046aa04ef0e",
+   "bytes": 73106
   },
   "/national-profile.html": {
-   "sha256": "ecd894705952275e1d57b2e819da86006dca7e8f87a5ac267bc3d3fc40dd640e",
-   "bytes": 39706
+   "sha256": "d450690a4f0d15c95c1fcd11a18f9f571f5d4b6b9b65021a78b65308128f1fb0",
+   "bytes": 39572
   },
   "/national.json": {
    "sha256": "e660bc34ba52559593d8fd2d618323ea2ccc4a324512945cd64adc0500b98e33",
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "b66ec323f778e1c477cb8539dc6124b1bbc4144792cbb3b9e6bf4eb415ea580b",
-   "bytes": 22375
+   "sha256": "f420ab447261b8adf2d6983e162ae1346d4e061804e5a28c0c4a151079448f1b",
+   "bytes": 22074
   },
   "/notes/pbw-thu-2026-11-19.html": {
-   "sha256": "27fb342a2a726554d483eb8527e5d29bcce956d65b2e370759444acc04f2bb65",
-   "bytes": 8796
+   "sha256": "fc309610b0c1224961fae3ee613f0c846376d9d402f552df7d6920f9e2af12cd",
+   "bytes": 8671
   },
   "/notes/pbw-thu-2026-11-29.html": {
-   "sha256": "23c3c23c2e4c60c8d92db30b263c8d4105f7e61c16532ff016352f78e2f79714",
-   "bytes": 12931
+   "sha256": "91db6ba7507f7a58b96a0e34e65e5f732fea33a7ec884996cb35e35be8b95ef0",
+   "bytes": 12806
   },
   "/notes/pbw-thu-2026-12-10.html": {
-   "sha256": "65cc33713fff9fea67db248d4647e82c75e3c5715af29bad72e3e890d0ba6c5b",
-   "bytes": 13831
+   "sha256": "a8cfb96b7aeada0a6ff9e14dcd950f0a1654f195472f277b6b2f5f87625c8459",
+   "bytes": 13706
   },
   "/notes/pbw-trailer-2026-11-15.html": {
-   "sha256": "632745f00cbb4c529e1dfde6bd20572b893964e72a1929e874dddba9d7cd5d8c",
-   "bytes": 5813
+   "sha256": "30da753437fcaf3aadcda3907944e774236d2dfa7df627d9fcd2dab9aec3ff39",
+   "bytes": 5688
   },
   "/notes/pbw-weekly-2026-11-15.html": {
-   "sha256": "9ebb15fedededa728b8564d093ef95e4559e8d40e1a8eada3647ef1946567682",
-   "bytes": 7578
+   "sha256": "782a56535efedcc2d36d24b2cb285771dd7f1b646c069c067bebddcc9f871042",
+   "bytes": 7453
   },
   "/notes/pbw-weekly-2026-11-22.html": {
-   "sha256": "8711b03d0abbbd82d0af382ff1a2616a66ac03d8549405c35c26c689d663c759",
-   "bytes": 7447
+   "sha256": "72d9708abb44454e2a12215f561732a57cd1f0204b8d74b66c077e27c45f4917",
+   "bytes": 7322
   },
   "/notes/pbw-weekly-2026-11-29.html": {
-   "sha256": "09f92de758ff9eccfda130575987d9442930a9480aacb89f1a69e70558ef73b0",
-   "bytes": 7852
+   "sha256": "f7b2b330f78c161e31cd1cab3c8960ae3b3f2811f2f453442b3cf8220f9cef70",
+   "bytes": 7727
   },
   "/notes/pbw-weekly-2026-12-06.html": {
-   "sha256": "8f06f2331f03aa12a5df7ddc153eb8ee5e9d97010b5f62cd1e6b33211cef0bf8",
-   "bytes": 7745
+   "sha256": "f8ed212902fa0513746b9f41552b02bf114ebca8458d24f29351f5b994d27326",
+   "bytes": 7620
   },
   "/notes/pbw-weekly-2026-12-13.html": {
-   "sha256": "00693577e80912816b02689b22a044a2bdf66f2323c5eaec2f8c2e45efc6d15a",
-   "bytes": 7813
+   "sha256": "1bd9378160f7a039b7f764477a85869a25f161fad01661e7a9d460304e1380ee",
+   "bytes": 7688
   },
   "/official.html": {
-   "sha256": "716442e1656781d6d2bb45be22e51bbb942bc7218edf556bdf8ceb5460931bbd",
-   "bytes": 44323
+   "sha256": "f8bb5a581015de956f1474c084155bfb7c4300532157283bc3bd0cbd89759d6e",
+   "bytes": 44189
   },
   "/offline.html": {
-   "sha256": "e2426bc2eacd3c315abdc5cf45df2cf626ca812f30e00abe030747e268e0d1df",
-   "bytes": 9635
+   "sha256": "91f777bf399d5a0540896aeac86275d6af80a2714c6dc4b629f0c19efd5b5ce2",
+   "bytes": 9334
   },
   "/past-officials.html": {
-   "sha256": "48e9a9f394010fa7ab477c5c414f35e6608c73cf190e31359c669cb48eeacba3",
-   "bytes": 15483
+   "sha256": "1d74f62afa268d9c960b236c216485d523c070c0e7163845c2e6d81cd25f252f",
+   "bytes": 15182
   },
   "/podcast.html": {
-   "sha256": "5dd0e71bfa723d12ffde85dd6b7c754428929a35846bcd6508c87a0789baddf6",
-   "bytes": 28252
+   "sha256": "c84209310c08a23581dae8dce2ff8a78fb4a6edb57202d98f463460634bca09b",
+   "bytes": 28112
   },
   "/podcast/episodes.json": {
    "sha256": "0030a484f9d5cf650eadd29b5386f698e09f989614a8da4df9d4c41fbc2989de",
@@ -340,8 +344,8 @@
    "bytes": 17564
   },
   "/privacy.html": {
-   "sha256": "18fc117afe108abb904122749cc34475b1cebe55131f253c16149f247e5c6918",
-   "bytes": 40044
+   "sha256": "69fe41ae3a0a7ab28a21ba6516a88084e6075177f457d6cbb2da8932d08d5454",
+   "bytes": 39910
   },
   "/profile-coauthor.js": {
    "sha256": "a2dc6ece565bc532c41af2103901f60dba67345d3c047bd7ef1ea0622ca7e249",
@@ -380,12 +384,12 @@
    "bytes": 3010
   },
   "/q-humanize.css": {
-   "sha256": "4f26ea7b13807d5ed442eb041c0a4af962e109043b3f9541f4f3deab821d8f4e",
-   "bytes": 10752
+   "sha256": "7a3b24d01f4ad789d1fa19fe0e2194026693d03042049c9dd79da215914002ac",
+   "bytes": 10874
   },
   "/q-score-explained.html": {
-   "sha256": "4df4e75ab1fdb105b24e7787244f1272620c2ae3fb995fec5bf7f234d4c9ae1d",
-   "bytes": 16983
+   "sha256": "83b60aaf01336f698eb11f208679f3c5c49a0b1588d79f5d607e2c5f6a085544",
+   "bytes": 16682
   },
   "/q-share.js": {
    "sha256": "ad3310e2bc8048718af6ac5e5896d2f5387e418df6bbbbf59b686bd71736967b",
@@ -412,20 +416,20 @@
    "bytes": 13854
   },
   "/request-advocacy.html": {
-   "sha256": "fe0b2564e600842e0d5a8c12e2a2c67ffdc2496ca1192a946caba786ca99c193",
-   "bytes": 41374
+   "sha256": "1c350e0cbf4441146b05921c9da90bdadcf177015efb58d0f767ed63dc8a206f",
+   "bytes": 41240
   },
   "/response-policy.html": {
-   "sha256": "a671b825660d7a60b02574cad2d4ec02357653d0e9740e7873d51fe655868aea",
-   "bytes": 38132
+   "sha256": "7a50a3ea4b874733a44b49dd0141d9ce4701f37992988dc38f0d3674adbdf4c1",
+   "bytes": 37998
   },
   "/shutdown-averted-what-passed.html": {
-   "sha256": "6e20a514603ff06a0c73eaf837c72b7b8f34339da6c36729dbd4edcbf382765a",
-   "bytes": 14431
+   "sha256": "0e7603e020136f8ac7e8b4ddf2d95e6a230f9d0c0cb85bbb227d654b9f200740",
+   "bytes": 15862
   },
   "/shutdown-deadline-troop-threat.html": {
-   "sha256": "b6f9ad7774808af6be6086f159debba4a5dd4f431ac6bd91e2afe450cd75fa9f",
-   "bytes": 17213
+   "sha256": "547232b37761995c5c57055529a67e415638ac34c803e5882dbd6128a8ff737d",
+   "bytes": 16912
   },
   "/site-chrome.js": {
    "sha256": "2b8d63724c561ef57ffe5b5af6438c47c369df14eaa48a3347286a74c42fc026",
@@ -436,64 +440,64 @@
    "bytes": 5175
   },
   "/state-profile.html": {
-   "sha256": "8c632d25d6081bbb220da38ff5546c1c483d0a587ef6d9014bdfdb55fca3b87c",
-   "bytes": 20696
+   "sha256": "2daa7d79b7164449f0ec0de37b681c99977bf1b567bfdf32bf47997adfba46aa",
+   "bytes": 20567
   },
   "/sunday.html": {
-   "sha256": "2d3c9adc6f41e8270f0be9a389494ae7b2ba4824301f5306a3787ebc2fd02ba5",
-   "bytes": 39132
+   "sha256": "6f66e814a503138c7541483a1757e7e87a5cdd673cd0bf52243c09609a22faba",
+   "bytes": 38998
   },
   "/support-a-bill.html": {
-   "sha256": "2f2991f4392c0dc873b09ca311c31aaed573c026f9ac51c5a033ff32a382df9c",
-   "bytes": 38083
+   "sha256": "6f57b22909e5a7e161e48d1eec3f6a389b55e2d7a81b4183a08c98605772a2c4",
+   "bytes": 37949
   },
   "/sw.js": {
-   "sha256": "6c1f1ffd342aaf9a5213ab4985071efb0c87329cbd14a424db6312137096068f",
-   "bytes": 3133
+   "sha256": "e17039483b7b0390b64af05df3f6657a866ff949cf4629f3afe0a027859b5e96",
+   "bytes": 3743
   },
   "/the-long-game.html": {
-   "sha256": "01601097ca4ae668b608be0cde30ef4d4859f643b2756657d6b75563a1027316",
-   "bytes": 15204
+   "sha256": "fe26a43d23c47e61e9608a2d0830db90dc740a22080786c12c7dc983a4c5d8cc",
+   "bytes": 14903
   },
   "/the-work.html": {
-   "sha256": "1463454ddac778d95d0e579c9a67629d4811f83470374d9acc2d8e5526f3746a",
-   "bytes": 37697
+   "sha256": "1e9794ce6f998bde9d5f505a97afc5d82ffa6538d35f022b0c36f8625bd810a1",
+   "bytes": 37563
   },
   "/timeline.html": {
-   "sha256": "deed444f918e08670fd027617584bbd2d5c648a0df0dbe78e0b0ce214cac8028",
-   "bytes": 7278
+   "sha256": "d51226dce414f80294a95a82abe62e4a738380d23bffb71a83834da49f527388",
+   "bytes": 6977
   },
   "/us-rapa.pdf": {
    "sha256": "82a63efb862d27c25c1bb74c4cd8448a1fe25b07cd3898ac37e1d153c934e233",
    "bytes": 197562
   },
   "/welcome.html": {
-   "sha256": "bc905aaf11ccd62caf726057a6befa3923dc638e87b14c506fbd877e0d2ee472",
-   "bytes": 16617
+   "sha256": "d65e89d4a6401857594eb05d2a6c0cd208c6806e96c5579403c35b8d1b7a6b61",
+   "bytes": 16316
   },
   "/western-states.pdf": {
    "sha256": "896973fa412f4d5088bc20d6da964b8e1033d59eb8a14b00d17280d2aeb3b88a",
    "bytes": 234178
   },
   "/whats-next-2027.html": {
-   "sha256": "32da2134c4e495f86926c9f77ee6dc6148b6442a2074d7fd5dc0769dea03797a",
-   "bytes": 13244
+   "sha256": "c74e5b524a03e52776c3588c61c0ba29db920caf2ba80a9d76cc65193f300eb1",
+   "bytes": 12943
   },
   "/who-we-are.html": {
-   "sha256": "f9341f599578bfb3a6d0edee3b0dfef56af4dc2c0a11a38154c0427e46e9b0db",
-   "bytes": 13769
+   "sha256": "6b75c5b2dc1aa423203ee3e178a09736c213376e98a280726d815156f1d506ff",
+   "bytes": 13468
   },
   "/wip-notice.js": {
    "sha256": "128b02ab303c5a63185a4e8787081ecba68b92dbd5fb324da7bd553ff833426f",
    "bytes": 6121
   },
   "/work-with-us.html": {
-   "sha256": "0dc5bd69e0e13e90448866d628f3c72c8e04a2c45fc00d1b9c5170f5ea3b934e",
-   "bytes": 38204
+   "sha256": "94f3c314f90a4039eaef15007889409c156f6a69c012f59f25213d6db4e5f051",
+   "bytes": 38070
   },
   "/work.html": {
-   "sha256": "ad9d855665ca05d26c58e87c0af0cbbca47c21dfa7d4c5bb5d64461393d42adb",
-   "bytes": 16313
+   "sha256": "c1b72c86b5de1cdbcb912db220ff8d6f865e615e4840eaaf6d61e2e8fec895a4",
+   "bytes": 16012
   }
  }
 }
