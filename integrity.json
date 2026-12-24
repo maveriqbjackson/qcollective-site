@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24 19:39 UTC",
- "commit": "091a2ca",
+ "generated": "2026-12-24 20:16 UTC",
+ "commit": "60243ce",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -328,8 +328,8 @@
    "bytes": 15483
   },
   "/podcast.html": {
-   "sha256": "724302beed6f8328d464433e2a0709b6ad9be4f67b0cf8216d32deb997dc19fa",
-   "bytes": 28203
+   "sha256": "5dd0e71bfa723d12ffde85dd6b7c754428929a35846bcd6508c87a0789baddf6",
+   "bytes": 28252
   },
   "/podcast/episodes.json": {
    "sha256": "0030a484f9d5cf650eadd29b5386f698e09f989614a8da4df9d4c41fbc2989de",
