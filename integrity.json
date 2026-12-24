@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24 21:22 UTC",
- "commit": "75d7776",
+ "generated": "2026-12-24 22:17 UTC",
+ "commit": "f54495a",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -32,8 +32,8 @@
    "bytes": 35629
   },
   "/american-covenant.pdf": {
-   "sha256": "7a9b311c4bca6f2a1e5849ef2d028d8f3ec8f37f187f93a941339a80f5b946f6",
-   "bytes": 303245
+   "sha256": "5dc2c8a77285cece4dcb7f97524073db65e1146bd500332a4f272e3544a4acac",
+   "bytes": 365119
   },
   "/anatomy.html": {
    "sha256": "f1362dbebc750c15d636713abe476a321d5cfe2edd8908afc162f6bf74fb6e62",
@@ -88,8 +88,8 @@
    "bytes": 2346911
   },
   "/cesa.pdf": {
-   "sha256": "81ecef94065faa4cc7c92428b207e08742d3a253de9fd9e506eb22060bbaa40b",
-   "bytes": 2325261
+   "sha256": "389aee4bb8fcb8612915eaf8191746432a529b3378daeb386c30cf249ddec056",
+   "bytes": 2755413
   },
   "/citizen-champion-card.pdf": {
    "sha256": "1e62abd4ff1ef9208eae441fabb9c7924eaf257eef285fdfd207ac1541f3ae0b",
@@ -136,8 +136,8 @@
    "bytes": 23016
   },
   "/data/audit.json": {
-   "sha256": "374852101169df340e12d6124a9961cd1d52f9feb29b12dbfb78b2fed5af6593",
-   "bytes": 179270
+   "sha256": "8799b02ea56a7fe7baed68fa50b9921d63f9fe7cb76bc7477382bdbb23bff9a5",
+   "bytes": 180344
   },
   "/data/canary_reminder_state.json": {
    "sha256": "44dd7d2452e7997f1d0992aa611eb702dbb67b04ac66301cc463f9d592da3128",
@@ -368,8 +368,8 @@
    "bytes": 8944
   },
   "/q-collective-constitution.pdf": {
-   "sha256": "9ae143c5ea90b7c72e2e74d60e25820f5b7680ee7ca906b37964ded677cadc16",
-   "bytes": 47864
+   "sha256": "b0e45a03bf270a0130665756e95099adef2d14ce20d23dd239b030a63f100600",
+   "bytes": 47853
   },
   "/q-config.js": {
    "sha256": "ec48a29a6ef1cd6241af217d23916c5da711cfbb809fa7a0c8affdd722882347",
@@ -464,8 +464,8 @@
    "bytes": 7278
   },
   "/us-rapa.pdf": {
-   "sha256": "e60fe4db47c8b948faaa5a2bc439ec06cb638046fc583ab075fb4b63d658a96f",
-   "bytes": 328167
+   "sha256": "82a63efb862d27c25c1bb74c4cd8448a1fe25b07cd3898ac37e1d153c934e233",
+   "bytes": 197562
   },
   "/welcome.html": {
    "sha256": "bc905aaf11ccd62caf726057a6befa3923dc638e87b14c506fbd877e0d2ee472",
