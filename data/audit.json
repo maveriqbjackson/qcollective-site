@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 24, 2026 at 2:20 PM MST",
+ "updated": "December 24, 2026 at 3:16 PM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4699,6 +4699,40 @@
       "page": "PDF",
       "url": "citizen-champion-card.pdf",
       "what": "Marked up for screen readers. Same words, same look."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 24, 2026 at 3:16 PM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Layout fixes in four of our PDFs. The American Covenant now has the contents list its contents page was missing. No other words changed, and no score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "PDF",
+      "url": "us-rapa.pdf",
+      "what": "Set in larger, easier-to-read pages, so it runs 23 pages instead of 15. Same words."
+     },
+     {
+      "page": "PDF",
+      "url": "american-covenant.pdf",
+      "what": "Filled in the contents list, which was blank. Every other word is the same."
+     },
+     {
+      "page": "PDF",
+      "url": "cesa.pdf",
+      "what": "Fixed section titles that were cut off or crowded on five pages. Same words."
+     },
+     {
+      "page": "PDF",
+      "url": "q-collective-constitution.pdf",
+      "what": "Moved the QM mark back into its corner so it no longer covers text. Same words."
      }
     ]
    }
