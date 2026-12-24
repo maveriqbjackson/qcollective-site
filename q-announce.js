@@ -12,6 +12,8 @@
   var STORE_KEY = "qc_announce_seen";
   var DELAY_MS = 900;
 
+  // Never over the accessibility page: someone there may be telling us a pop-up is what they can't get past.
+  if (/accessibility(\.html)?$/.test(location.pathname)) return;
   function seen() { try { return localStorage.getItem(STORE_KEY) === ANNOUNCE_VERSION; } catch (e) { return false; } }
   function markSeen() { try { localStorage.setItem(STORE_KEY, ANNOUNCE_VERSION); } catch (e) {} }
   if (seen()) return;

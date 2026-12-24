@@ -510,6 +510,10 @@
   .pv-key{background:var(--navy-deep);border-radius:12px;padding:22px 26px;margin:6px 0 12px}
   .pv-key p{color:#fff;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:17px;line-height:1.55;text-align:center;margin:0}
   .pv-key .g{color:var(--gold-light);font-style:normal}
+  .tell{display:grid;gap:4px;max-width:520px;margin:14px 0 6px}.tell label{font-weight:600;font-size:15px;margin-top:10px}.tell label span{font-weight:400}
+  .tell input,.tell textarea,.tell select{font:inherit;font-size:16px;color:var(--navy-deep);background:#fff;border:1px solid #8A8F9C;border-radius:8px;padding:11px 12px;width:100%;box-sizing:border-box}
+  .tell button{justify-self:start;margin-top:14px;font:inherit;font-weight:600;background:var(--navy-deep);color:#fff;border:0;border-radius:999px;padding:13px 24px;min-height:44px;cursor:pointer}.tell p{margin:8px 0 0;font-weight:600}
+  .tell :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   .pv-note{background:var(--off-white);border:1px solid var(--border);border-radius:10px;padding:16px 20px;font-size:13.5px;color:var(--text-light);line-height:1.65;margin-top:26px}
 </style>
 
@@ -527,7 +531,34 @@
     <li>The election map's results are also in a plain table.</li>
   </ul>
   <p>In December 2026 we checked every page with an automated tool and fixed what it found. A tool can't catch everything, and we haven't finished checking our PDFs.</p>
-  <p><b>If something doesn't work for you, tell us.</b> Write to <a href="mailto:team@theQcollective.org">team@theQcollective.org</a> with the page and what happened. We'll answer within five business days and get you the information another way while we fix it.</p>
+  <p><b>If something doesn't work for you, tell us.</b> A person will answer within five business days and get you the information another way while we fix it. If the form is the part that doesn't work, email <a href="mailto:team@theQcollective.org">team@theQcollective.org</a>.</p>
+<form id="tell" class="tell" novalidate>
+<input type="hidden" name="site" value="q">
+<label for="arWhat">What happened?</label><textarea id="arWhat" name="what" rows="4" maxlength="4000" required aria-describedby="arMsg"></textarea>
+<label for="arPage">Which page? <span>(optional)</span></label><input id="arPage" name="page" maxlength="300" autocomplete="off">
+<label for="arEmail">Your email, so we can answer</label><input id="arEmail" name="email" type="email" maxlength="200" autocomplete="email" required aria-describedby="arMsg">
+<label for="arName">Your name <span>(optional)</span></label><input id="arName" name="name" maxlength="120" autocomplete="name">
+<div hidden><label for="arWeb">Leave this empty</label><input id="arWeb" name="website" tabindex="-1" autocomplete="off"></div>
+<button type="submit">Send it</button>
+<p id="arMsg" role="status"></p>
+</form>
+<script>
+(function () {
+  var f = document.getElementById('tell'), m = document.getElementById('arMsg'), q = new URLSearchParams(location.search), s = f.elements.site;
+  if (s.tagName === 'SELECT' && q.get('site')) s.value = q.get('site'); if (!s.value) s.value = 'aa';
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var b = f.querySelector('button'), body = {}; ['site', 'what', 'page', 'email', 'name', 'website'].forEach(function (k) { body[k] = f.elements[k].value; });
+    if (!body.what.trim()) { m.textContent = 'Tell us what happened.'; return f.elements.what.focus(); }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email.trim())) { m.textContent = 'Add an email so we can answer you.'; return f.elements.email.focus(); }
+    b.disabled = true; m.textContent = 'Sending…';
+    fetch('https://aetherandash.digital/api/access-report', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); }).then(function (r) {
+      b.disabled = false; if (!r.ok) { m.textContent = r.error || 'That didn’t go through. Please email us instead.'; return; }
+      f.reset(); m.textContent = 'We have it. A person will answer you by ' + r.by + '.';
+    }).catch(function () { b.disabled = false; m.textContent = 'That didn’t go through. Please email us instead.'; });
+  });
+})();
+</script>
 
   <h2>Everyone counts</h2>
   <p>We work for the people of every race, color, ethnicity, national origin, religion, sex, gender identity, sexual orientation, age, disability, language, veteran status, income and party, or no party.</p>
