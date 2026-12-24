@@ -125,6 +125,8 @@ def replace_audio(d, pub, ep, date):
         tr, trt = P.make_transcript(eid, out, ep.get("script") or "")
     except Exception as ex:
         log(f"transcript skipped: {ex}")
+    # Who read it can change with the new audio, so the description, the page and the transcript change with it.
+    pub.update({"ai": bool(ep.get("ai")), "summary": ep.get("summary") or pub.get("summary") or "", "script": ep.get("script") or pub.get("script") or ""})
     pub.update({"audio": out, "bytes": os.path.getsize(out), "seconds": secs, "audio_at": ep["recorded_at"],
                 "transcript": tr, "transcript_type": trt, "audio_replaced": dt.datetime.now(ZoneInfo("America/Denver")).isoformat(timespec="seconds")})
     P.save(d)
@@ -162,7 +164,7 @@ def publish_one(d, date, kind_hint=None):
         os.remove(out)
         return False
     P.add_episode(d, eid=eid, kind=kind, title=ep["title"], date=date, summary=ep.get("summary") or "", audio_path=out, script=ep.get("script") or "",
-                  tags=ep.get("tags") or [], season=ep.get("season"))
+                  tags=ep.get("tags") or [], season=ep.get("season"), ai=bool(ep.get("ai")))
     for e in d["episodes"]:
         if e["id"] == eid and ep.get("recorded_at"):
             e["audio_at"] = ep["recorded_at"]

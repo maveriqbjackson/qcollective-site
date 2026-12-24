@@ -816,7 +816,7 @@ def send_confirmations():
             # Signed up on the podcast page for new-episode emails only.
             off = f"{SITE}/podcast.html?do=episodes-off&token={urllib.parse.quote(s['token'])}"
             h = _shell(f"""<p>You're in. Every time Power Back Weekly has a new episode, we'll send you one short email with the link.</p>
-<p>Sundays: the week's record. Thursdays: our founder, in his own voice. Plus bonus episodes when something big moves.</p>
+<p>Sundays: the week's record. Thursdays: our founder, on what it means. Plus bonus episodes when something big moves.</p>
 <p><a href="{SITE}/podcast.html">Listen to the latest &rarr;</a></p>
 <p style="font-size:13px;color:#777">Changed your mind? <a href="{off}" style="color:#777">Stop these emails</a>.</p>""")
             t = f"You're in. Every time Power Back Weekly has a new episode, we'll email you the link.\n\nListen: {SITE}/podcast.html\n\nStop these emails: {off}\n"
