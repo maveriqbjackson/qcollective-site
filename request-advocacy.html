@@ -77,7 +77,7 @@
   /* SECTION SHELL */
   .section { padding: 84px 32px; position: relative; overflow: hidden; }
   .section-inner { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
-  .section-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .section-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-ink,#7A6119); margin-bottom: 14px; }
   .section-title { font-family: 'Playfair Display', serif; font-size: clamp(30px, 4.5vw, 50px); font-weight: 700; color: var(--navy-deep); line-height: 1.12; margin-bottom: 18px; }
   .section-divider { width: 52px; height: 3px; background: var(--gold); margin-bottom: 34px; }
   .section-lead { font-size: 17px; color: var(--text-light); line-height: 1.85; max-width: 720px; }
@@ -92,7 +92,7 @@
   .work { background: var(--white); border-top: 1px solid var(--border); }
   .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; background: var(--border); margin-top: 40px; }
   .work-card { background: var(--off-white); padding: 34px 32px; }
-  .work-card .wtag { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+  .work-card .wtag { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-ink,#7A6119); margin-bottom: 12px; }
   .work-card h3 { font-family: 'Playfair Display', serif; font-size: 23px; font-weight: 700; color: var(--navy-deep); line-height: 1.2; margin-bottom: 10px; }
   .work-card p { font-size: 14.5px; color: var(--text-light); line-height: 1.7; }
   .work-card .wmeta { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--text-muted); margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
@@ -140,8 +140,8 @@
   .reps-fed li { padding: 0; }
   .reps-fed a { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 14px; color: var(--navy); text-decoration: none; transition: color 0.2s; }
   .reps-fed li:last-child a { border-bottom: none; }
-  .reps-fed a:hover { color: var(--gold); }
-  .reps-fed .ext { margin-left: auto; color: var(--gold); font-size: 12px; }
+  .reps-fed a:hover { color: var(--gold-ink,#7A6119); }
+  .reps-fed .ext { margin-left: auto; color: var(--gold-ink,#7A6119); font-size: 12px; }
 
   /* CONTACT */
   .contact { background: var(--navy-deep); position: relative; overflow: hidden; text-align: center; }
@@ -182,12 +182,12 @@
     .crow { grid-template-columns: 1fr; }
     .crow > div { border-bottom: 1px solid var(--border); }
     .crow .clabel { background: var(--navy-deep); color: var(--gold-light); }
-    .crow .c-fw::before { content: 'Fair Work Act'; font-family:'DM Mono',monospace; font-size:10px; letter-spacing:1px; text-transform:uppercase; color:var(--gold); display:block; margin-bottom:4px; }
+    .crow .c-fw::before { content: 'Fair Work Act'; font-family:'DM Mono',monospace; font-size:10px; letter-spacing:1px; text-transform:uppercase; color:var(--gold-ink,#7A6119); display:block; margin-bottom:4px; }
     .crow.chead { display: none; }
     .hero-wm, .hero-wm2, .mission-wm, .pillars-wm, .contact-wm { display: none; }
   }
   section[id] { scroll-margin-top: 76px; }
-  .work-card .card-link { display:inline-block; margin-top:14px; font-family:'DM Mono',monospace; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--gold); text-decoration:none; border-bottom:1px solid transparent; transition:border-color 0.2s; }
+  .work-card .card-link { display:inline-block; margin-top:14px; font-family:'DM Mono',monospace; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--gold-ink,#7A6119); text-decoration:none; border-bottom:1px solid transparent; transition:border-color 0.2s; }
   .work-card .card-link:hover { border-bottom-color:var(--gold); }
   /* NEWSLETTER SIGNUP */
   .signup { background: var(--gold); padding: 66px 32px; text-align: center; }
@@ -225,7 +225,7 @@
     font-size: 10px;
     letter-spacing: 2.5px;
     text-transform: uppercase;
-    color: #B8962E;
+    color: var(--gold-ink,#7A6119);
     display: block;
     margin-bottom: 14px;
   }
@@ -297,7 +297,7 @@
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: #B8962E;
+    color: var(--gold-ink,#7A6119);
     margin-bottom: 12px;
     padding-bottom: 6px;
     border-bottom: 1px solid rgba(184,150,46,0.2);
@@ -383,7 +383,7 @@
     line-height: 1.6;
   }
 
-  .footer-bottom-left a { color: #B8962E; text-decoration: none; }
+  .footer-bottom-left a { color: var(--gold-ink,#7A6119); text-decoration: none; }
 
   .footer-bottom-right {
     display: flex;
@@ -425,7 +425,7 @@
 .narrow{max-width:780px}
 .center{text-align:center}
 .prose h2{font-family:'Playfair Display',serif;color:var(--navy-deep);font-size:30px;margin:36px 0 12px}
-.prose .plabel{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);display:block;margin-top:30px}
+.prose .plabel{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-ink,#7A6119);display:block;margin-top:30px}
 .prose p{font-size:18px;color:var(--text);line-height:1.8;margin-bottom:16px}
 .prose strong{color:var(--navy-deep)}
 .q-quote{border-left:3px solid var(--gold);padding:8px 0 8px 22px;margin:26px 0;font-family:'Playfair Display',serif;font-style:italic;font-size:22px;color:var(--navy-deep);line-height:1.6}
@@ -433,7 +433,7 @@
 .factbox p{margin:8px 0;font-size:16px;color:var(--text)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
 .step{background:var(--off-white);border:1px solid var(--border);border-top:3px solid var(--gold);padding:24px}
-.step .snum{font-family:'Playfair Display',serif;font-size:34px;color:var(--gold);font-weight:700;line-height:1}
+.step .snum{font-family:'Playfair Display',serif;font-size:34px;color:var(--gold-ink,#7A6119);font-weight:700;line-height:1}
 .step h4{font-family:'Playfair Display',serif;font-size:18px;color:var(--navy-deep);margin:8px 0}
 .step p{font-size:14.5px;color:var(--text-light);line-height:1.65;margin:0}
 .form{max-width:640px;background:var(--off-white);border:1px solid var(--border);border-radius:10px;padding:30px}
@@ -491,7 +491,7 @@
 .lookup-row input{flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--border);border-radius:6px;font-size:16px;font-family:'DM Sans',sans-serif;background:var(--white);color:var(--text)}
 .off-results{margin-top:22px;display:grid;gap:12px}
 .off-card{background:var(--white);border:1px solid var(--border);border-left:3px solid var(--gold);padding:15px 18px}
-.off-card .role{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+.off-card .role{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-ink,#7A6119)}
 .off-card .nm{font-family:'Playfair Display',serif;font-size:19px;color:var(--navy-deep);margin:3px 0}
 .off-card a{color:var(--navy-deep);font-size:14px;margin-right:14px}
 .privacy-note{font-size:13px;color:var(--text-muted);line-height:1.6;margin-top:14px;border-top:1px solid var(--border);padding-top:12px}
@@ -510,7 +510,7 @@
 .qbadge.pending{background:var(--off-white);color:var(--text-muted);border:1px solid var(--border)}
 .profile-link{display:inline-block;margin-left:14px;font-size:13px;color:var(--navy-deep)}
 .score-big{font-family:'Playfair Display',serif;font-size:60px;font-weight:700;color:var(--navy-deep);line-height:1}
-.score-label{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+.score-label{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-ink,#7A6119)}
 .score-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--border);font-size:15px}
 .score-row:last-child{border-bottom:none}.score-row .v{font-family:'DM Mono',monospace;color:var(--navy-deep)}
 

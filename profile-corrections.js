@@ -21,7 +21,7 @@
     ".qcx-sum{font-size:14px;color:#2a2a2a;line-height:1.6}" +
     ".qcx-src{font-family:'DM Mono',monospace;font-size:11px;color:#5a5a5a;margin-top:5px}" +
     ".qcx-foot{font-size:12px;color:#5a5a5a;margin-top:12px;padding-top:10px;border-top:1px solid #f0ece2;line-height:1.55}" +
-    ".qcx-foot a{color:#B8962E}";
+    ".qcx-foot a{color:var(--gold-ink,#7A6119)}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   fetch("data/corrections.json?v=" + Date.now())

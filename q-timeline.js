@@ -54,7 +54,7 @@
     ".qt-why b{color:var(--n)}",
     ".qt-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0}",
     ".qt-links a{font-size:15px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--g)}",
-    ".qt-today{position:relative;padding:0 0 26px 40px;font-size:14px;font-weight:700;color:var(--g)}",
+    ".qt-today{position:relative;padding:0 0 26px 40px;font-size:14px;font-weight:700;color:var(--gold-ink,#7A6119)}",
     ".qt-today:before{content:'';position:absolute;left:0;top:10px;width:20px;height:2px;background:var(--g)}",
     ".qt-empty{font-size:15px;color:var(--tm);padding-left:40px;margin:-10px 0 30px}",
     /* homepage */

@@ -60,7 +60,7 @@
       w.setAttribute("style", "position:fixed;inset:0;z-index:2147483600;background:rgba(10,22,44,.72);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto");
       w.innerHTML =
         '<div style="background:#fff;max-width:440px;width:100%;border-radius:14px;border-top:6px solid #B8962E;box-shadow:0 18px 50px rgba(0,0,0,.35);padding:26px 24px 22px;font-family:\'Public Sans\',Helvetica,Arial,sans-serif;color:#2a3242;text-align:left">' +
-          '<div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#B8962E;font-weight:700">One more step</div>' +
+          '<div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-ink,#7A6119);font-weight:700">One more step</div>' +
           '<h2 id="qs-confirm-h" style="font-family:Georgia,serif;font-size:23px;line-height:1.25;color:#122848;margin:6px 0 12px">Confirm your email to finish signing up</h2>' +
           '<p style="font-size:15px;line-height:1.6;margin:0 0 14px">You are <b>not signed up yet</b>. We\u2019re getting an unusual number of sign-ups right now, so we\u2019re asking everyone to confirm. It keeps strangers from signing you up.</p>' +
           '<div style="background:#FBF6E6;border:1px solid #E0D5BE;border-radius:10px;padding:14px 16px;margin:0 0 14px">' +
