@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24 20:16 UTC",
- "commit": "60243ce",
+ "generated": "2026-12-24 21:21 UTC",
+ "commit": "d0d80b5",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -12,16 +12,16 @@
    "bytes": 35988
   },
   "/accessibility.html": {
-   "sha256": "66da163ddbb4ee69db5f2627e7b5ab8a9c603545752f100af8c721069770c61f",
-   "bytes": 39475
+   "sha256": "d23ac5074fef3bf409bbce4bf7f33a357b772be2c2c5234a5add7051e21aecd1",
+   "bytes": 39659
   },
   "/account.html": {
    "sha256": "5546f4bc535ee24f1a775bfe704f0fada2fbb896a392269ac343cbca897e3b2c",
    "bytes": 50581
   },
   "/admt-comment-2026-10-02.pdf": {
-   "sha256": "1273a1e1b4c5b6c67eec915346c956e707732aca5c12baafa9d1c6198f8e5824",
-   "bytes": 113880
+   "sha256": "aaeb12c8fc72aed828d0e287a213749a9e0406d9bed1b72874a9cdb011f123cf",
+   "bytes": 109062
   },
   "/ai-rules-scorecard.html": {
    "sha256": "0a5f3645b72767c1938c1fb6862c32efbd711abd998625f50f48f085101fab40",
@@ -32,8 +32,8 @@
    "bytes": 35629
   },
   "/american-covenant.pdf": {
-   "sha256": "3ff95b5bd78d2849a4ae578b112c3329393af3c91bb4039e20358e094b7c23a4",
-   "bytes": 310812
+   "sha256": "7a9b311c4bca6f2a1e5849ef2d028d8f3ec8f37f187f93a941339a80f5b946f6",
+   "bytes": 303245
   },
   "/anatomy.html": {
    "sha256": "f1362dbebc750c15d636713abe476a321d5cfe2edd8908afc162f6bf74fb6e62",
@@ -88,12 +88,12 @@
    "bytes": 2346911
   },
   "/cesa.pdf": {
-   "sha256": "25498ad533a5812755a8b911657738210b2faf01f5f9d2272df3b2c14274fe7d",
-   "bytes": 2165604
+   "sha256": "81ecef94065faa4cc7c92428b207e08742d3a253de9fd9e506eb22060bbaa40b",
+   "bytes": 2325261
   },
   "/citizen-champion-card.pdf": {
-   "sha256": "61b855bca25ab3eb7f5e3de3696bdbf78ae3a9cb5078b8825e88b2af267c4a3c",
-   "bytes": 14018
+   "sha256": "1e62abd4ff1ef9208eae441fabb9c7924eaf257eef285fdfd207ac1541f3ae0b",
+   "bytes": 15676
   },
   "/citizen-champion.html": {
    "sha256": "f5a2a1e0597ecef2c12f68c7b4dae60d204086a2941a2b891b4ea871d247a187",
@@ -136,8 +136,8 @@
    "bytes": 23016
   },
   "/data/audit.json": {
-   "sha256": "28f523396807bbea8c760aec4e196008470cefd65203dfb7588500c2b8e81b5e",
-   "bytes": 177749
+   "sha256": "07daee43f679a0fb24a334faef28e94b38460e05492b60dfc003c1dabe20573a",
+   "bytes": 152721
   },
   "/data/canary_reminder_state.json": {
    "sha256": "44dd7d2452e7997f1d0992aa611eb702dbb67b04ac66301cc463f9d592da3128",
@@ -236,8 +236,8 @@
    "bytes": 13968
   },
   "/fwmra-v6.pdf": {
-   "sha256": "be7e9f8e6d0f128414f2efd064e4a2f6eaedfc34b053cd5d8e9f9a0e503d884b",
-   "bytes": 93826
+   "sha256": "f33c3881275c082f322778bff566ec42f7cc7da12fa6a16814d478a6882e989d",
+   "bytes": 92515
   },
   "/get-involved.html": {
    "sha256": "03cebdb0d22667792ed6f71a8a67482049d5a9141c130997f5540cea40a13385",
@@ -368,8 +368,8 @@
    "bytes": 8944
   },
   "/q-collective-constitution.pdf": {
-   "sha256": "c2fc87aff63f4f7cf1dc8ae8a21f590aadcd3e5ce02070d6dea88c35e8991d49",
-   "bytes": 51267
+   "sha256": "9ae143c5ea90b7c72e2e74d60e25820f5b7680ee7ca906b37964ded677cadc16",
+   "bytes": 47864
   },
   "/q-config.js": {
    "sha256": "ec48a29a6ef1cd6241af217d23916c5da711cfbb809fa7a0c8affdd722882347",
@@ -464,16 +464,16 @@
    "bytes": 7278
   },
   "/us-rapa.pdf": {
-   "sha256": "40725c96e5fc4342276fbfa13707f7421281dbf5b04f9d2321eca6db0663636f",
-   "bytes": 332730
+   "sha256": "e60fe4db47c8b948faaa5a2bc439ec06cb638046fc583ab075fb4b63d658a96f",
+   "bytes": 328167
   },
   "/welcome.html": {
    "sha256": "bc905aaf11ccd62caf726057a6befa3923dc638e87b14c506fbd877e0d2ee472",
    "bytes": 16617
   },
   "/western-states.pdf": {
-   "sha256": "6e8960a1916fadea35fc4f974f0740b926e883aac5c477fb82dc8a0a94f4ae32",
-   "bytes": 243018
+   "sha256": "896973fa412f4d5088bc20d6da964b8e1033d59eb8a14b00d17280d2aeb3b88a",
+   "bytes": 234178
   },
   "/whats-next-2027.html": {
    "sha256": "32da2134c4e495f86926c9f77ee6dc6148b6442a2074d7fd5dc0769dea03797a",
