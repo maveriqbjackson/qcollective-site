@@ -59,8 +59,9 @@ jobs:
           fi
 
       - name: Make sure ffmpeg is there (for Power Back Weekly)
-        if: steps.pick.outputs.mode == 'recap' || steps.pick.outputs.mode == 'test'
-        run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+        run: |
+          if [ "${{ steps.pick.outputs.mode }}" = "confirm" ] && ! grep -q '"script"' data/sunday_audio_pending.json 2>/dev/null; then exit 0; fi
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
 
       - name: Get Mav's podcast intro from Ash HQ
         run: curl -fsSL --max-time 30 https://aetherandash.digital/api/podcast/intro -o podcast/intro.mp3 || rm -f podcast/intro.mp3
@@ -80,13 +81,17 @@ jobs:
         run: python send_sunday_update.py
 
       - name: Publish this week's audio
-        if: steps.pick.outputs.mode == 'recap' || steps.pick.outputs.mode == 'test'
+        if: steps.pick.outputs.mode != 'samples' && steps.pick.outputs.mode != 'remind'
         run: |
           [ -d audio ] || exit 0
+          # the hourly run only saves something when a waiting episode was made (or you were told about one)
+          if [ "${{ steps.pick.outputs.mode }}" = "confirm" ] && git diff --quiet -- data/sunday_audio_pending.json; then exit 0; fi
           git config user.name "q-score-bot"
           git config user.email "q-score-bot@users.noreply.github.com"
           git add audio
-          [ "${{ steps.pick.outputs.mode }}" = "recap" ] && git add podcast notes notes.html || true
+          # confirm = the hourly run, which also makes any Sunday episode still waiting for its audio
+          [ "${{ steps.pick.outputs.mode }}" != "test" ] && git add podcast notes notes.html && git reset -q -- podcast/intro.mp3 || true
+          [ -f data/sunday_audio_pending.json ] && git add data/sunday_audio_pending.json || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Sunday Update audio and Power Back Weekly episode ($(date -u +%Y-%m-%d))"
           git pull --rebase --autostash origin main

@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 20, 2026 at 2:52 PM MST",
+ "updated": "December 24, 2026 at 7:58 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4623,6 +4623,30 @@
      },
      "summary": "legislator scores unchanged."
     }
+   }
+  },
+  {
+   "ts": "December 24, 2026 at 7:58 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Correction to the Sunday Update and Power Back Weekly. From November 15 to December 13, the Sunday recap said 501 bills became law in 2026. That count included resolutions, which are not laws. Of the 626 bills introduced, 435 were signed into law and 12 were vetoed. The recap now counts only House and Senate bills. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Power Back Weekly",
+      "url": "podcast.html",
+      "what": "A correction was added to the description of 5 Sunday episodes (November 15 through December 13, 2026)."
+     },
+     {
+      "page": "The Sunday Update",
+      "url": "sunday.html",
+      "what": "The session numbers now count only bills, not resolutions or memorials."
+     }
+    ]
    }
   }
  ]

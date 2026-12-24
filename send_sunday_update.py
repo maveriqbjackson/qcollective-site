@@ -506,26 +506,29 @@ def build_recap(now, prev, today):
         lines.append(f"{i}. {t}, {d}: {p['score']}")
     close = sorted([p for p in P.values() if 75 <= p["score"] < CHAMPION], key=lambda p: -p["score"])
     if close:
-        t, d = title_for(close[0])
-        lines.append(f"Closest to the line: {t}, {d}, at {close[0]['score']}.")
+        near = [", ".join(title_for(p)) for p in close if p["score"] == close[0]["score"]]   # everyone tied, never just one
+        lines.append(f"Closest to the line, at {close[0]['score']}: {'; '.join(near)}.")
     sections.append(("THE ACCOUNTABILITY CHAMPIONS", lines))
 
     # ---- session numbers -------------------------------------------------
+    # Only House and Senate bills can become law. Resolutions and memorials are left out: counting them made
+    # this say 501 laws instead of 435 until Dec 24, 2026.
     st = {}
-    for b in now["bills"].values():
-        st[b["status"]] = st.get(b["status"], 0) + 1
-    total = len(now["bills"])
+    for n, b in now["bills"].items():
+        if n[:2] in ("HB", "SB"):
+            st[b["status"]] = st.get(b["status"], 0) + 1
+    total = sum(st.values())
     if total:
         law = st.get("Passed/Enacted", 0)
         failed = st.get("Failed", 0)
         vetoed = st.get("Vetoed", 0)
         other = total - law - failed - vetoed
-        lines = [f"{total} bills tracked:",
-                 f"- {law} became law ({round(100 * law / total)}%)",
+        lines = [f"{total} bills introduced:",
+                 f"- {law} signed into law ({round(100 * law / total)}%)",
                  f"- {failed} failed",
                  f"- {vetoed} vetoed"]
         if other:
-            lines.append(f"- {other} {'died when the session ended' if today.month >= 6 else 'still in play'}")
+            lines.append(f"- {other} {'more did not become law by the end of the session' if today.month >= 6 else 'still in play'}")
         sections.append(("THE SESSION BY THE NUMBERS", lines))
 
     # ---- dates -----------------------------------------------------------
@@ -579,7 +582,10 @@ def make_audio(today, sections):
     if not (CF_AI_TOKEN and CF_ACCOUNT):
         log("audio: no CF_AI_TOKEN / CF_ACCOUNT_ID; skipping the audio version.")
         return None
-    text = audio_script(today, sections)
+    return audio_from(audio_script(today, sections), today)
+
+
+def audio_from(text, today):
     chunks, rest = [], text
     while rest:
         cut = len(rest) if len(rest) <= 1800 else max(rest.rfind(". ", 0, 1800) + 1, 900)
@@ -615,6 +621,59 @@ def make_audio(today, sections):
     mins = max(1, round(podcast_lib.seconds(name) / 60))
     log(f"audio: saved {name} ({len(audio)//1024} KB, about {mins} min)")
     return f"{SITE}/{name}", mins
+
+
+# --------------------------------------------------------------------------
+# an episode that couldn't be read yet (Cloudflare's free AI allowance runs out some days, and resets at
+# 5 PM Mountain). The script waits here, and the hourly run keeps trying until the episode is made.
+# --------------------------------------------------------------------------
+PENDING_FILE = os.path.join("data", "sunday_audio_pending.json")
+
+
+def episode_words(shown, subject, sections):
+    heads = [h.strip().rstrip(":").capitalize() for h, ln in sections if ln and h.strip() not in ("LOOK UP YOUR LAWMAKERS",)]
+    return (f"Week of {shown.strftime('%B %-d, %Y')}" + (f": {subject.split('|', 1)[1].strip()}" if "|" in subject else ""),
+            "This week on Power Back Weekly: " + "; ".join(heads[:5]).lower() + ". Every vote and link is at theqcollective.org.")
+
+
+def publish_episode(shown, title, summary, script, email=True):
+    pod = podcast_lib.load()
+    eid = f"weekly-{shown.isoformat()}"
+    podcast_lib.add_episode(pod, eid=eid, kind="weekly", title=title, date=shown.isoformat(), summary=summary,
+                            audio_path=f"audio/sunday/{shown.isoformat()}.mp3", script=script)
+    podcast_lib.save(pod)
+    log(f"podcast: {eid} is in the Power Back Weekly feed.")
+    ep = next((x for x in pod["episodes"] if x["id"] == eid), None)
+    if ep and email:
+        podcast_lib.email_new_episode(ep, only_episode_only=True)  # Sunday Update readers already have it
+
+
+def save_pending(items):
+    with open(PENDING_FILE, "w", encoding="utf-8") as fh:
+        json.dump(items, fh, indent=1, ensure_ascii=False)
+
+
+def make_waiting_episodes():
+    """Runs every hour. Makes any Sunday episode still waiting for its audio, one per run."""
+    items = load_json(PENDING_FILE) or []
+    now = dt.datetime.now(TZ)
+    for it in list(items):
+        if it.get("not_before") and now < dt.datetime.fromisoformat(it["not_before"]):
+            continue
+        shown = dt.date.fromisoformat(it["date"])
+        if audio_from(it["script"], shown):
+            publish_episode(shown, it["title"], it["summary"], it["script"], email=it.get("email", True))
+            items.remove(it)
+            save_pending(items)
+        elif not it.get("told") and now - dt.datetime.fromisoformat(it["since"]) > dt.timedelta(hours=12):
+            note = (f"The Sunday episode for {shown.strftime('%B %-d')} still has no audio. The email went out on time. "
+                    "The usual reason is Cloudflare's free AI allowance being used up. This keeps trying every hour, "
+                    "and the allowance resets at 5 PM Mountain.")
+            if send_email(TEST_TO, "Needs you: this Sunday's episode isn't made yet",
+                          f'<div style="font-family:Georgia,serif;font-size:15px;line-height:1.6;color:#2a3242;">{html.escape(note)}</div>', note):
+                it["told"] = True
+                save_pending(items)
+        return
 
 
 # --------------------------------------------------------------------------
@@ -870,22 +929,17 @@ def run_recap(test=False):
         log("every send failed; state NOT saved so next run can retry.")
         return False
     save_state(now, today)
-    if audio and sent:
+    if sent:
+        title, summary = episode_words(shown, subject, sections)
+        script = audio_script(shown, sections)
         try:
-            pod = podcast_lib.load()
-            heads = [h.strip().rstrip(":").capitalize() for h, ln in sections if ln and h.strip() not in ("LOOK UP YOUR LAWMAKERS",)]
-            podcast_lib.add_episode(pod, eid=f"weekly-{shown.isoformat()}", kind="weekly",
-                title=f"Week of {shown.strftime('%B %-d, %Y')}" + (f": {subject.split('|', 1)[1].strip()}" if "|" in subject else ""),
-                date=shown.isoformat(),
-                summary=("This week on Power Back Weekly: " + "; ".join(heads[:5]).lower() + ". "
-                         "Every vote and link is at theqcollective.org."),
-                audio_path=f"audio/sunday/{shown.isoformat()}.mp3",
-                script=audio_script(shown, sections))
-            podcast_lib.save(pod)
-            log("podcast: this week's episode is in the Power Back Weekly feed.")
-            ep = next((x for x in pod["episodes"] if x["id"] == f"weekly-{shown.isoformat()}"), None)
-            if ep:
-                podcast_lib.email_new_episode(ep, only_episode_only=True)  # Sunday Update readers already have it
+            if audio:
+                publish_episode(shown, title, summary, script)
+            elif SUNDAY_AUDIO:
+                waiting = [x for x in (load_json(PENDING_FILE) or []) if x["date"] != shown.isoformat()]
+                save_pending(waiting + [{"date": shown.isoformat(), "title": title, "summary": summary, "script": script,
+                                         "since": dt.datetime.now(TZ).isoformat(timespec="seconds"), "email": True}])
+                log("podcast: no audio yet; the hourly run will keep trying.")
         except Exception as e:
             log(f"podcast: couldn't add this week's episode ({e}); the email still went out.")
     if read_note() and sent:
@@ -929,6 +983,8 @@ def main():
             print(f"::notice title=Sample {label}::{delivery_status(eid)}", flush=True)
         return 0 if ok else 1
     send_confirmations()
+    if MODE == "confirm" and SUNDAY_AUDIO:
+        make_waiting_episodes()
     if MODE == "recap":
         # A failed recap turns the run red so GitHub emails you about it.
         return 0 if run_recap() else 1
