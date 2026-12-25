@@ -6,8 +6,8 @@
     <atom:link href="https://theqcollective.org/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>© 2026 The Q Collective</copyright>
-    <description>The record, read out loud. Every Sunday, Power Back Weekly walks through what your lawmakers actually did that week: the votes, the bills that moved, and whose record changed, straight from the public record and in plain English. Every Thursday, founder maveriQ B Jackson, in his own voice, on what it means and what you can do about it. Special Session episodes drop when something big moves, and On the Record brings lawmakers and Coloradans on the show. From The Q Collective, a nonpartisan, citizen-powered accountability project. Sunday episodes open with Mav and are read by an AI voice from our published data; every fact links back to the record at theqcollective.org.</description>
-    <itunes:summary>The record, read out loud. Every Sunday, Power Back Weekly walks through what your lawmakers actually did that week: the votes, the bills that moved, and whose record changed, straight from the public record and in plain English. Every Thursday, founder maveriQ B Jackson, in his own voice, on what it means and what you can do about it. Special Session episodes drop when something big moves, and On the Record brings lawmakers and Coloradans on the show. From The Q Collective, a nonpartisan, citizen-powered accountability project. Sunday episodes open with Mav and are read by an AI voice from our published data; every fact links back to the record at theqcollective.org.</itunes:summary>
+    <description>The record, read out loud. Every Sunday, Power Back Weekly walks through what your lawmakers actually did that week: the votes, the bills that moved, and whose record changed, straight from the public record and in plain English. Every Thursday, founder maveriQ B Jackson, on what it means and what you can do about it, usually in his own voice; when an AI voice reads his words, the episode says so. Special Session episodes drop when something big moves, and On the Record brings lawmakers and Coloradans on the show. From The Q Collective, a nonpartisan, citizen-powered accountability project. Sunday episodes open with Mav and are read by an AI voice from our published data; every fact links back to the record at theqcollective.org.</description>
+    <itunes:summary>The record, read out loud. Every Sunday, Power Back Weekly walks through what your lawmakers actually did that week: the votes, the bills that moved, and whose record changed, straight from the public record and in plain English. Every Thursday, founder maveriQ B Jackson, on what it means and what you can do about it, usually in his own voice; when an AI voice reads his words, the episode says so. Special Session episodes drop when something big moves, and On the Record brings lawmakers and Coloradans on the show. From The Q Collective, a nonpartisan, citizen-powered accountability project. Sunday episodes open with Mav and are read by an AI voice from our published data; every fact links back to the record at theqcollective.org.</itunes:summary>
     <itunes:author>The Q Collective</itunes:author>
     <itunes:owner><itunes:name>The Q Collective</itunes:name><itunes:email>maveriqbjackson@proton.me</itunes:email></itunes:owner>
     <itunes:image href="https://theqcollective.org/podcast/cover.jpg"/>
@@ -16,7 +16,23 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 07:58:57 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:31:48 -0700</lastBuildDate>
+    <item>
+      <title>Week of December 20, 2026</title>
+      <description>This week on Power Back Weekly: the headline; champion spotlight; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
+      <itunes:summary>This week on Power Back Weekly: the headline; champion spotlight; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#weekly-2026-12-20</link>
+      <guid isPermaLink="false">theqcollective-powerback-weekly-2026-12-20</guid>
+      <pubDate>Thu, 24 Dec 2026 22:31:48 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/audio/sunday/2026-12-20.mp3" length="2288532" type="audio/mpeg"/>
+      <itunes:duration>3:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <category>Sunday recap</category>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/weekly-2026-12-20.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Week of December 13, 2026</title>
       <description>This week on Power Back Weekly: the headline; champion spotlight; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org. Correction: this recap says 501 bills became law. That count included resolutions, which aren&#x27;t laws. Of the 626 bills introduced in 2026, 435 were signed into law.</description>
