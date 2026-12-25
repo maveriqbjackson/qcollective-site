@@ -7,6 +7,32 @@
  },
  "episodes": [
   {
+   "id": "thu-2026-12-24",
+   "type": "thursday",
+   "title": "Christmas Eve: the Epstein files law, a stalled defense bill, and Colorado's new team",
+   "date": "2026-12-24",
+   "summary": "Read by an AI voice. Written and approved by maveriQ.\n\nA short Christmas Eve episode. Congress overrode the veto, so the Epstein files bill is law. The defense bill stalled for the first time since 1961. Phil Weiser named more of his team before he takes office January 12, and our letter on Colorado's AI rules went out December 10.",
+   "audio": "podcast/episodes/thu-2026-12-24.mp3",
+   "bytes": 1821302,
+   "seconds": 152,
+   "published": "2026-12-25T06:36:03-07:00",
+   "script": "A quick note: this week’s episode was written by Mav for The Q Collective and is read by an AI voice.\n\nIt's Christmas Eve, and this is Thursday with Mav from The Q Collective. We'll keep it short tonight, because you've got people to be with. Four things: the Epstein files bill, the defense bill, who's joining Colorado's next governor, and what we're working on for you.\n\nThe President had until December 16 to act on the Epstein Files Transparency Act II. He vetoed it late that night. The next day, December 17, the House voted 415 to 5 to override, and the Senate voted 98 to 1. It's now law. Survivors, state attorneys general and members of Congress can sue the Justice Department to force the release of Epstein records, officials who knowingly hold files back face penalties, and survivors can see unredacted records about their own abuse. The Justice Department has said it may challenge parts of it in court, so we'll keep watching. Why it matters to us: a law that promises the public records only works if someone can enforce it. Now someone can.\n\nCongress has passed the annual defense bill every year since 1961. Not this year, at least not yet. On December 17 the House voted 205 to 216, short of what it needed. Early Sunday, December 20, the Senate voted 56 to 42 to move forward, four short of the 60 it needed. The sticking point was whether to limit offensive operations in the Iran war. Here's what that means at home: planned pay raises for troops are on hold until a bill passes. The Pentagon keeps running, because this bill sets policy and spending levels, it doesn't hand out the money. Funding for most of the federal government runs through March 19, 2027. On behalf of the people of Colorado, including every service member and family here, we'll track what Congress does next.\n\nPhil Weiser becomes governor on January 12. On December 15 he named more of his team: Mowa Haile, a construction company CEO, to lead the Department of Revenue, which needs state Senate confirmation; Stanton Dodge to lead the Office of Economic Development and International Trade; Rana Dershowitz to a new experience economy role; and Christine Heitz as chief strategy and partnerships officer. New leaders bring a new budget proposal and new priorities, and we'll be reading every one.\n\nOn December 10, we sent our letter on the state's AI rules and what counts as a \"substantial factor.\" More on that in the new year.\n\nThank you for being part of this. Rest up, hold your people close, and we'll see you next Thursday.\n\nTake the power back.",
+   "transcript": "podcast/transcripts/thu-2026-12-24.vtt",
+   "transcript_type": "text/vtt",
+   "ai": true,
+   "season": 1,
+   "episode": 10,
+   "tags": [
+    "Thursday with Mav",
+    "Epstein files",
+    "Defense bill",
+    "Colorado governor",
+    "AI rules",
+    "Christmas Eve"
+   ],
+   "audio_at": "2026-12-25T11:30:00.000Z"
+  },
+  {
    "id": "weekly-2026-12-20",
    "type": "weekly",
    "title": "Week of December 20, 2026",

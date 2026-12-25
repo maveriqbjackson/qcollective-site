@@ -16,7 +16,33 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 22:31:48 -0700</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:36:03 -0700</lastBuildDate>
+    <item>
+      <title>Christmas Eve: the Epstein files law, a stalled defense bill, and Colorado&#x27;s new team</title>
+      <description>Read by an AI voice. Written and approved by maveriQ.
+
+A short Christmas Eve episode. Congress overrode the veto, so the Epstein files bill is law. The defense bill stalled for the first time since 1961. Phil Weiser named more of his team before he takes office January 12, and our letter on Colorado&#x27;s AI rules went out December 10.</description>
+      <itunes:summary>Read by an AI voice. Written and approved by maveriQ.
+
+A short Christmas Eve episode. Congress overrode the veto, so the Epstein files bill is law. The defense bill stalled for the first time since 1961. Phil Weiser named more of his team before he takes office January 12, and our letter on Colorado&#x27;s AI rules went out December 10.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#thu-2026-12-24</link>
+      <guid isPermaLink="false">theqcollective-powerback-thu-2026-12-24</guid>
+      <pubDate>Fri, 25 Dec 2026 06:36:03 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/podcast/episodes/thu-2026-12-24.mp3" length="1821302" type="audio/mpeg"/>
+      <itunes:duration>2:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <category>Thursday with Mav</category>
+      <category>Epstein files</category>
+      <category>Defense bill</category>
+      <category>Colorado governor</category>
+      <category>AI rules</category>
+      <category>Christmas Eve</category>
+      <itunes:image href="https://theqcollective.org/podcast/cover-thursday.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/thu-2026-12-24.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Week of December 20, 2026</title>
       <description>This week on Power Back Weekly: the headline; champion spotlight; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
