@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24 23:26 UTC",
- "commit": "6562a53",
+ "generated": "2026-12-25 11:48 UTC",
+ "commit": "44ea0bc",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -180,8 +180,8 @@
    "bytes": 176
   },
   "/data/sunday_audio_pending.json": {
-   "sha256": "8530675bae4820802d744d2571f94b11b18bd1fcdf63f5ce7929dbacf48e4d7b",
-   "bytes": 2779
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "bytes": 2
   },
   "/data/sunday_note.txt": {
    "sha256": "ae513290210895f2cbd30969fb99d3c74a75ab9235f5baaf7f18955827bb160f",
@@ -280,8 +280,8 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "f420ab447261b8adf2d6983e162ae1346d4e061804e5a28c0c4a151079448f1b",
-   "bytes": 22074
+   "sha256": "9247f7ef385383ed5325899a505c61f26123af77d19ef90b436a2343e0bb7e8e",
+   "bytes": 22485
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "fc309610b0c1224961fae3ee613f0c846376d9d402f552df7d6920f9e2af12cd",
@@ -319,6 +319,10 @@
    "sha256": "1bd9378160f7a039b7f764477a85869a25f161fad01661e7a9d460304e1380ee",
    "bytes": 7688
   },
+  "/notes/pbw-weekly-2026-12-20.html": {
+   "sha256": "cdf5314f4c165ecbdba977293ff498306d74da95cb8ac725d8b2bd9ee3426690",
+   "bytes": 7270
+  },
   "/official.html": {
    "sha256": "f8bb5a581015de956f1474c084155bfb7c4300532157283bc3bd0cbd89759d6e",
    "bytes": 44189
@@ -336,12 +340,12 @@
    "bytes": 28112
   },
   "/podcast/episodes.json": {
-   "sha256": "0030a484f9d5cf650eadd29b5386f698e09f989614a8da4df9d4c41fbc2989de",
-   "bytes": 37565
+   "sha256": "f0ab4ad8458fe325e6b562e2c5ee5e6818074d6f83c22bebf7f358c187ca26f5",
+   "bytes": 40607
   },
   "/podcast/feed.xml": {
-   "sha256": "0e6b9f5dd8adef31ef40917814db249c2b618c5fc553638b3b8a60aef1d9409f",
-   "bytes": 17564
+   "sha256": "d46417390f5f8f606017424f9149fedaadbb33e25c234ba271c4f2ee4e75a7e5",
+   "bytes": 18948
   },
   "/privacy.html": {
    "sha256": "69fe41ae3a0a7ab28a21ba6516a88084e6075177f457d6cbb2da8932d08d5454",
