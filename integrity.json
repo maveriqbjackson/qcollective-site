@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25 11:48 UTC",
- "commit": "44ea0bc",
+ "generated": "2026-12-25 12:04 UTC",
+ "commit": "2941d39",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/404.html": {
@@ -8,8 +8,8 @@
    "bytes": 11072
   },
   "/about.html": {
-   "sha256": "942ba67718d98fd36e61c3d8135da68b9ce7914495c94cd826103f0d045abef0",
-   "bytes": 35854
+   "sha256": "18984c989f905c87dc52a268d78a3b080fe6723153cc47d82f1d325106419424",
+   "bytes": 35915
   },
   "/accessibility.html": {
    "sha256": "84c2c523d60e662bde1ebe981a5676027391c5e17a741b7cf9331f7f100bdfe6",
@@ -136,8 +136,8 @@
    "bytes": 22887
   },
   "/data/audit.json": {
-   "sha256": "3def3be15cdfe7f5083da0f4cfc179f949e8abbe04d4b42d9d3b79789473593b",
-   "bytes": 181669
+   "sha256": "15d93829e2c04937e4a1fec41e5f8a4bdce44a2784f2f26e33a389d8becf0208",
+   "bytes": 182232
   },
   "/data/canary_reminder_state.json": {
    "sha256": "44dd7d2452e7997f1d0992aa611eb702dbb67b04ac66301cc463f9d592da3128",
@@ -264,8 +264,8 @@
    "bytes": 258
   },
   "/index.html": {
-   "sha256": "4578309768ad5df02e2e61d6a610aeecf5dbdb1644dc8154b80d618559556749",
-   "bytes": 52917
+   "sha256": "0db6c6d96b6faf7e41b823377fc3e040d74174a4b1b19dc700e3638723d417f4",
+   "bytes": 52969
   },
   "/legislator.html": {
    "sha256": "94d36c1c844aa27b2bced4c38374ce20c588373b80688ed73be99046aa04ef0e",
@@ -464,8 +464,8 @@
    "bytes": 14903
   },
   "/the-work.html": {
-   "sha256": "1e9794ce6f998bde9d5f505a97afc5d82ffa6538d35f022b0c36f8625bd810a1",
-   "bytes": 37563
+   "sha256": "f16ea345ddb46f23be61540dc09b31d48e8aab106464795366dbe531d091ef79",
+   "bytes": 37615
   },
   "/timeline.html": {
    "sha256": "d51226dce414f80294a95a82abe62e4a738380d23bffb71a83834da49f527388",
