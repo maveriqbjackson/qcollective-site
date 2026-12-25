@@ -1,6 +1,6 @@
 {
  "engine": "v7.0",
- "updated": "December 24, 2026 at 4:23 PM MST",
+ "updated": "December 25, 2026 at 5:00 AM MST",
  "runs": [
   {
    "ts": "2026-07-11",
@@ -4773,6 +4773,25 @@
       "page": "Every page",
       "url": "index.html",
       "what": "The lettering files are stored on theqcollective.org, so opening a page no longer contacts Google for them."
+     }
+    ]
+   }
+  },
+  {
+   "ts": "December 25, 2026 at 5:00 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Spelled out GOARN on three pages and separated words that ran together for screen readers on the home page. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Home, The Work and About",
+      "url": "index.html",
+      "what": "GOARN now says what it stands for: the Government Operational and Regional Network."
      }
     ]
    }
