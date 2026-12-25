@@ -28,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # so a save can refresh the integrity list (below)
 
 concurrency:
   group: podcast
@@ -72,6 +73,8 @@ jobs:
           git commit -m "Power Back Weekly: ${{ inputs.mode }} (${{ inputs.source }}${{ inputs.draft }})"
           git pull --rebase --autostash origin main
           git push
+          # a robot's own push doesn't start other jobs, so ask for the integrity list to be redone (Dec 25: HQ flagged a new episode as tampering)
+          curl -sf -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" "${{ github.api_url }}/repos/${{ github.repository }}/actions/workflows/integrity.yml/dispatches" -d '{"ref":"main"}' || echo "integrity refresh not started"
       - name: Email the team if something failed
         if: failure()
         env:
