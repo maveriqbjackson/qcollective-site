@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26 14:34 UTC",
- "commit": "b6280e7",
+ "generated": "2026-12-26 15:09 UTC",
+ "commit": "e829c38",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -140,8 +140,8 @@
    "bytes": 22887
   },
   "/data/audit.json": {
-   "sha256": "646cb0b4514951e903be7426bfe5364f36692edb708716cc2492d64b12fe2739",
-   "bytes": 182776
+   "sha256": "44133e55131ac458f3a12dccaff173bf1431c0e72b8eb175dc14829913fdd8c4",
+   "bytes": 183297
   },
   "/data/canary_reminder_state.json": {
    "sha256": "44dd7d2452e7997f1d0992aa611eb702dbb67b04ac66301cc463f9d592da3128",
