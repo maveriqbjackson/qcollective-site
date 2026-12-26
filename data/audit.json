@@ -4795,6 +4795,25 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 26, 2026 at 7:34 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Added a small key file that lets us tell search engines when a page changes. The pages look the same. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Every page",
+      "url": "index.html",
+      "what": "A key file lets us tell Bing and other search engines when a page is new or changed."
+     }
+    ]
+   }
   }
  ]
 }
