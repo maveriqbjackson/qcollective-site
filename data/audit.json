@@ -4814,6 +4814,25 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 26, 2026 at 8:20 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Added a small picture of our logo for the emails we send. The pages look the same. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Every page",
+      "url": "index.html",
+      "what": "A small logo picture now shows in the signature of emails from The Q Collective."
+     }
+    ]
+   }
   }
  ]
 }
