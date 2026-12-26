@@ -4833,6 +4833,30 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 26, 2026 at 8:56 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Shorter descriptions for search results on 17 pages, and page details search engines read on 26 pages. What you read on the pages is the same. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Every page",
+      "url": "index.html",
+      "what": "The short description under our links in search results is shorter, so it isn't cut off."
+     },
+     {
+      "page": "Colorado's AI law",
+      "url": "colorado-ai-law.html",
+      "what": "The search description no longer mentions the October 26 comment deadline, which has passed."
+     }
+    ]
+   }
   }
  ]
 }
