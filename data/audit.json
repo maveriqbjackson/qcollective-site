@@ -4857,6 +4857,30 @@
      }
     ]
    }
+  },
+  {
+   "ts": "December 26, 2026 at 9:26 AM MST",
+   "run_type": "site_change",
+   "engine_version": "v7.0",
+   "git_sha": "",
+   "run_id": "",
+   "run_url": "",
+   "note": "Published two notes. No score moved.",
+   "site_change": {
+    "scores_affected": false,
+    "items": [
+     {
+      "page": "Note: the House votes on Iran war powers",
+      "url": "iran-war-powers-house-vote.html",
+      "what": "New note on the December 10 House vote, updated with where the resolution stands on December 26."
+     },
+     {
+      "page": "Note: Colorado's Medicaid Commission report",
+      "url": "medicaid-commission-report.html",
+      "what": "New note on the commission's report, updated with the final version and its 60 recommendations."
+     }
+    ]
+   }
   }
  ]
 }
