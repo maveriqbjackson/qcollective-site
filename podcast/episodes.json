@@ -7,6 +7,26 @@
  },
  "episodes": [
   {
+   "id": "weekly-2026-12-27",
+   "type": "weekly",
+   "title": "Week of December 27, 2026",
+   "date": "2026-12-27",
+   "summary": "This week on Power Back Weekly: the headline; a law you may have missed; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.",
+   "audio": "audio/sunday/2026-12-27.mp3",
+   "bytes": 2371601,
+   "seconds": 198,
+   "published": "2026-12-27T15:38:12-07:00",
+   "script": "For the week of December 27. The headline. Our engine checked all 100 members of the Colorado General Assembly and found no changes this week. That's expected. The legislature is out of session, so the record holds steady until the next session opens in January. Scores last updated December 27, 2026. A law you may have missed. HB1120: Mobile Home Property Taxation. Concerning the implementation of the recommendations of the mobile home taxation task force, and, in connection therewith, modifying the process for the collection of delinquent property taxes to align with real property tax lien sale and public auction procedures, extending the redemption period for mobile home owners, and clarifying that a mobile home owner under legal disability is entitled to an extended redemption period of up to nine years. Prime sponsors: Matthew Martinez, Elizabeth Velasco, Cathy Kipp, Cleave Simpson. Final action: June 1, 2026. The scoreboard. Statewide average: 63.2 out of 100. By chamber:. Senate (35 members): 66.3. House (65 members): 61.5. By party:. Democrats (66 members): 69.2. Republicans (34 members): 51.6. A note on the party gap: Democrats hold the majority in both chambers, and majority members sponsor and pass more bills. That lifts the sponsorship and impact parts of the score. The rubric is the same for all 100 members. It measures results on the seven pillars that keep a life stable, not party labels. The accountability champions. 7 legislators at 80 or higher:. 1. Rep. Andrew Boesenecker, HD 53: 87. 2. Sen. Dylan Roberts, SD 8: 82. 3. Rep. Elizabeth Velasco, HD 57: 81. 4. Rep. Lindsay Gilchrist, HD 8: 81. 5. Rep. Rebekah Stewart, HD 30: 80. 6. Rep. Jenny Willford, HD 34: 80. 7. Sen. Tony Exum, SD 11: 80. Closest to the line, at 79: Rep. Katie Stewart, HD 59; Sen. Adrienne Benavidez, SD 21; Sen. Michael Weissman, SD 28. The session by the numbers. 626 bills introduced:. 435 signed into law (69%). 141 failed. 12 vetoed. 38 more did not become law by the end of the session. Dates to know. Monday, January 11: The 2027 legislative session opens. Look up your lawmakers. Look up your own House and Senate members: what they scored, what lifted them, and what held them back. That's Power Back Weekly for this week. Every vote and every link is at the q collective dot org, and the show is free wherever you get your podcasts. Thanks for being here. The record was always public. Now you can actually hear it.",
+   "transcript": "podcast/transcripts/weekly-2026-12-27.vtt",
+   "transcript_type": "text/vtt",
+   "ai": false,
+   "season": 1,
+   "episode": 11,
+   "tags": [
+    "Sunday recap"
+   ]
+  },
+  {
    "id": "thu-2026-12-24",
    "type": "thursday",
    "title": "Christmas Eve: the Epstein files law, a stalled defense bill, and Colorado's new team",

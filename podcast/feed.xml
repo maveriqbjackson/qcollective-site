@@ -16,7 +16,23 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 25 Dec 2026 06:36:03 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:38:12 -0700</lastBuildDate>
+    <item>
+      <title>Week of December 27, 2026</title>
+      <description>This week on Power Back Weekly: the headline; a law you may have missed; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
+      <itunes:summary>This week on Power Back Weekly: the headline; a law you may have missed; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#weekly-2026-12-27</link>
+      <guid isPermaLink="false">theqcollective-powerback-weekly-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 15:38:12 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/audio/sunday/2026-12-27.mp3" length="2371601" type="audio/mpeg"/>
+      <itunes:duration>3:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <category>Sunday recap</category>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/weekly-2026-12-27.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Christmas Eve: the Epstein files law, a stalled defense bill, and Colorado&#x27;s new team</title>
       <description>Read by an AI voice. Written and approved by maveriQ.
