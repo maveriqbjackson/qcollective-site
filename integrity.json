@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27 22:38 UTC",
- "commit": "1809f52",
+ "generated": "2026-12-28 15:52 UTC",
+ "commit": "8ff0f72",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -28,8 +28,8 @@
    "bytes": 109062
   },
   "/ai-rules-scorecard.html": {
-   "sha256": "2093eebabb5118a2cbd0477c73da4d90c9819c01797a6c67f2136a58e85ab353",
-   "bytes": 14550
+   "sha256": "7ab73d0b1bb62d8bd464e44e21aa5693c52ba3eb61ab6bfd1c448daaa384e73a",
+   "bytes": 14915
   },
   "/alerts.html": {
    "sha256": "4ece40b7bda82a0e699dc8bed80a4cc9c7c4b7da89225c2956b5daa68da79823",
@@ -104,8 +104,8 @@
    "bytes": 7199
   },
   "/colorado-ai-law.html": {
-   "sha256": "ff41dc9db245e58d0865da757d72d0cf94a705ece88baa79f025e7c2fa2c5bea",
-   "bytes": 19916
+   "sha256": "915cfe22f9ad109ccd27a3898d3deb96432381f6c91f0c18ab1cc45b08e0dafa",
+   "bytes": 20875
   },
   "/constitution.html": {
    "sha256": "9d4275a6dabb0d0e66aef5684ecf8f91c65420d63b01f2c7f5045bb4ce60d5ca",
@@ -140,8 +140,8 @@
    "bytes": 22887
   },
   "/data/audit.json": {
-   "sha256": "ea384b4e9063c83bd29e9e4f138eb409326a602dd2191cb716139865246e41da",
-   "bytes": 185656
+   "sha256": "9a0e1b42b782b6cd3bfa609a47798328a09e42e7757b661f20f4eb6bf477eb3b",
+   "bytes": 186568
   },
   "/data/canary_reminder_state.json": {
    "sha256": "44dd7d2452e7997f1d0992aa611eb702dbb67b04ac66301cc463f9d592da3128",
@@ -196,16 +196,16 @@
    "bytes": 21300
   },
   "/data/timeline.json": {
-   "sha256": "e573bed89a85168bf46ba1aa4621182280b53f48da45d92c4c70ceee0cb2eb3d",
-   "bytes": 34012
+   "sha256": "4e3ba037e378273e78ac959a4931533c9d9f3fe733fa97a6a5ed3641b1562e71",
+   "bytes": 34142
   },
   "/data/transition_2027.json": {
    "sha256": "841e7221cdd9a7eea520114a6f99983e8b024a3a8911001971430dfbf3e6b5d2",
    "bytes": 4691
   },
   "/data/work.json": {
-   "sha256": "6f5a3dff73073cebdfa32e98ad6266f4238f66bf5a4a0ba6e4df0dc2df0476cd",
-   "bytes": 6057
+   "sha256": "aca8e25d452107fb476ab01d3120326eeba622103d7526f49faa4bae07c70d38",
+   "bytes": 6764
   },
   "/donate.html": {
    "sha256": "5d48d469f79e5e4c3788d730ae4791c0e99868897eb486fcf5098158c90ec813",
@@ -520,7 +520,7 @@
    "bytes": 38922
   },
   "/work.html": {
-   "sha256": "c1b72c86b5de1cdbcb912db220ff8d6f865e615e4840eaaf6d61e2e8fec895a4",
+   "sha256": "d641d45c487bd154d59bd4dc56c47c3d70075527b4f8f57606f0d0cd75b2ff6b",
    "bytes": 16012
   }
  }
