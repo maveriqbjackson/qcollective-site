@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28 15:52 UTC",
- "commit": "8ff0f72",
+ "generated": "2026-12-29 14:01 UTC",
+ "commit": "c38346d",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -456,16 +456,16 @@
    "bytes": 16745
   },
   "/site-chrome.js": {
-   "sha256": "2b8d63724c561ef57ffe5b5af6438c47c369df14eaa48a3347286a74c42fc026",
-   "bytes": 31194
+   "sha256": "0e590570e47265137f127486021ae565b92fa7a02d68e3571843910190de9261",
+   "bytes": 34004
   },
   "/sitemap.xml": {
    "sha256": "bfd7be8bce089f564e326fdef742282bcffc2a2dc8e88c5f3f0d0f55d539cbb0",
    "bytes": 5443
   },
   "/state-profile.html": {
-   "sha256": "2daa7d79b7164449f0ec0de37b681c99977bf1b567bfdf32bf47997adfba46aa",
-   "bytes": 20567
+   "sha256": "ea88991adac39afd7a501bc170354d143b316acde5ff26d35d53ae149abe52b7",
+   "bytes": 20639
   },
   "/sunday.html": {
    "sha256": "6f66e814a503138c7541483a1757e7e87a5cdd673cd0bf52243c09609a22faba",
