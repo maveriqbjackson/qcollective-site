@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 14:01 UTC",
- "commit": "c38346d",
+ "generated": "2026-12-29 14:04 UTC",
+ "commit": "5a4d9f4",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -464,8 +464,8 @@
    "bytes": 5443
   },
   "/state-profile.html": {
-   "sha256": "ea88991adac39afd7a501bc170354d143b316acde5ff26d35d53ae149abe52b7",
-   "bytes": 20639
+   "sha256": "bdfdd4aedff046882fbce92a8dd4788d0a23f2e6c4784fe8beba809f08ff83ca",
+   "bytes": 20158
   },
   "/sunday.html": {
    "sha256": "6f66e814a503138c7541483a1757e7e87a5cdd673cd0bf52243c09609a22faba",
