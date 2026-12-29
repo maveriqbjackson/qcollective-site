@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 21:52 UTC",
- "commit": "f1f3b6d",
+ "generated": "2026-12-29 23:19 UTC",
+ "commit": "c526ba3",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -239,6 +239,10 @@
    "sha256": "bef9603af81a24a85d7f679d2bf5c5a39c5677d0b760a5d8d8b5c691f0aced96",
    "bytes": 15975
   },
+  "/fresh.js": {
+   "sha256": "d0efed39ae17147a44c8b1ba05e87189d5c0e71711cc7052fff1ea71bb624406",
+   "bytes": 6649
+  },
   "/fwmra-explained.html": {
    "sha256": "0ec9065d7543be47200bcfb98a301a5ddb2aa140d12e797b1697f83ae7395c33",
    "bytes": 13667
@@ -456,8 +460,8 @@
    "bytes": 16745
   },
   "/site-chrome.js": {
-   "sha256": "0e590570e47265137f127486021ae565b92fa7a02d68e3571843910190de9261",
-   "bytes": 34004
+   "sha256": "b3a421fe060bd5019a85acb87c4cb63fbdbc3c1ed22df63c0753c4be0ecf894e",
+   "bytes": 34302
   },
   "/sitemap.xml": {
    "sha256": "bfd7be8bce089f564e326fdef742282bcffc2a2dc8e88c5f3f0d0f55d539cbb0",
