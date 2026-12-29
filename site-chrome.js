@@ -143,5 +143,7 @@ try { console.log('%cBuilt by maveriQ B Jackson, founder of The Q Collective · 
     var main=document.querySelector('main,[role=main]'); if(main&&!document.querySelector('.q-skip')){ if(!main.id) main.id='q-main'; if(!main.hasAttribute('tabindex')) main.setAttribute('tabindex','-1'); main.style.outline='none'; var a=document.createElement('a'); a.className='q-skip'; a.href='#'+main.id; a.textContent='Skip to the page'; document.body.insertBefore(a,document.body.firstChild); }
     name(); setTimeout(name,1500); setTimeout(name,4000);
   }
+  /* A page left open moves itself to the newest version (Dec 29, 2026). It waits if someone is typing, listening or has something open. */
+  try{ var fr=document.createElement('script'); fr.src='/fresh.js?v=1'; fr.async=true; (document.head||document.documentElement).appendChild(fr); }catch(e){}
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',go); else go();
 })();
