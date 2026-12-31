@@ -16,7 +16,28 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 27 Dec 2026 15:38:12 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:02:30 -0700</lastBuildDate>
+    <item>
+      <title>Eleven Days Before the Session: Your New Year&#x27;s Eve Civics Homework</title>
+      <description>Read by an AI voice. Written and approved by maveriQ.
+
+Mav goes through the numbers from the 2026 Colorado legislative session: 626 bills introduced, more than 430 signed into law and 12 vetoed. He covers the statewide scoreboard and why the record matters as the 2027 session opens January 11.</description>
+      <itunes:summary>Read by an AI voice. Written and approved by maveriQ.
+
+Mav goes through the numbers from the 2026 Colorado legislative session: 626 bills introduced, more than 430 signed into law and 12 vetoed. He covers the statewide scoreboard and why the record matters as the 2027 session opens January 11.</itunes:summary>
+      <link>https://theqcollective.org/podcast.html#thu-2026-12-31</link>
+      <guid isPermaLink="false">theqcollective-powerback-thu-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:02:30 -0700</pubDate>
+      <enclosure url="https://theqcollective.org/podcast/episodes/thu-2026-12-31.mp3" length="3487705" type="audio/mpeg"/>
+      <itunes:duration>4:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>12</itunes:episode>
+      <category>Thursday with Mav</category>
+      <itunes:image href="https://theqcollective.org/podcast/cover-thursday.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://theqcollective.org/podcast/transcripts/thu-2026-12-31.vtt" type="text/vtt" language="en" rel="captions"/>
+    </item>
     <item>
       <title>Week of December 27, 2026</title>
       <description>This week on Power Back Weekly: the headline; a law you may have missed; the scoreboard; the accountability champions; the session by the numbers. Every vote and link is at theqcollective.org.</description>
