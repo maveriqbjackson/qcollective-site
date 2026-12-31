@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 13:02 UTC",
- "commit": "0d9f4d9",
+ "generated": "2026-12-31 21:40 UTC",
+ "commit": "fe89e87",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -296,16 +296,16 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "f24b91c0f9734216f3469fcadf3cebffeb2a960fd503a0b30113367795ec04d3",
-   "bytes": 25789
+   "sha256": "f22183450920532aba0517145c38118478f22eb3feb63c6af444fd16b0a5af56",
+   "bytes": 25844
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "fc309610b0c1224961fae3ee613f0c846376d9d402f552df7d6920f9e2af12cd",
    "bytes": 8671
   },
   "/notes/pbw-thu-2026-11-29.html": {
-   "sha256": "91db6ba7507f7a58b96a0e34e65e5f732fea33a7ec884996cb35e35be8b95ef0",
-   "bytes": 12806
+   "sha256": "678023d2c9695fe8212a8e6868edfbe0411f4b4f19f5367f55fe5fbdf7cdb2a0",
+   "bytes": 13057
   },
   "/notes/pbw-thu-2026-12-10.html": {
    "sha256": "a8cfb96b7aeada0a6ff9e14dcd950f0a1654f195472f277b6b2f5f87625c8459",
@@ -368,12 +368,12 @@
    "bytes": 28951
   },
   "/podcast/episodes.json": {
-   "sha256": "3325ee242eb41723e11e1f6bbccbc4cd9fd14c97c3cdfcf32ab90eea80026342",
-   "bytes": 53189
+   "sha256": "d32da3f0535aa83643f6e7b755b833c16b05c8558a794fbd5289bb7e8f2305d3",
+   "bytes": 53442
   },
   "/podcast/feed.xml": {
-   "sha256": "7215b2a6fc84b81dc7a8314ab66c7e559fa903b2b8f97d3d9d733e4ef9f0311e",
-   "bytes": 23752
+   "sha256": "3388b721a1c2012ac06205d48a1a1349e21b21a913842286b11facc0a176bb78",
+   "bytes": 23877
   },
   "/privacy.html": {
    "sha256": "bd1ae96e9326f6c8a8b58d57ed1c98ae0d3193c87b04bc88c3c50642bc34c835",
