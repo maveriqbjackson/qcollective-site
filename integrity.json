@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 23:19 UTC",
- "commit": "c526ba3",
+ "generated": "2026-12-31 13:02 UTC",
+ "commit": "0d9f4d9",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -296,8 +296,8 @@
    "bytes": 2321
   },
   "/notes.html": {
-   "sha256": "05185dbe8da1f6e28d83dcc7e72402839ccf168d04687dfe87474254aad41ddd",
-   "bytes": 25225
+   "sha256": "f24b91c0f9734216f3469fcadf3cebffeb2a960fd503a0b30113367795ec04d3",
+   "bytes": 25789
   },
   "/notes/pbw-thu-2026-11-19.html": {
    "sha256": "fc309610b0c1224961fae3ee613f0c846376d9d402f552df7d6920f9e2af12cd",
@@ -314,6 +314,10 @@
   "/notes/pbw-thu-2026-12-24.html": {
    "sha256": "1de6d72a77499785b090f25d56d8623cb076ce7833ac47e2782f7fe8e67d3d24",
    "bytes": 8095
+  },
+  "/notes/pbw-thu-2026-12-31.html": {
+   "sha256": "c0767c2bb09241352929c53539b435c701e2ca6db98e1c784782e62106a7e40c",
+   "bytes": 10536
   },
   "/notes/pbw-trailer-2026-11-15.html": {
    "sha256": "30da753437fcaf3aadcda3907944e774236d2dfa7df627d9fcd2dab9aec3ff39",
@@ -364,12 +368,12 @@
    "bytes": 28951
   },
   "/podcast/episodes.json": {
-   "sha256": "4004cb89262929aceeca42ca4ba5b0078b6da797fd9d1244ec42d2c11202a77c",
-   "bytes": 47302
+   "sha256": "3325ee242eb41723e11e1f6bbccbc4cd9fd14c97c3cdfcf32ab90eea80026342",
+   "bytes": 53189
   },
   "/podcast/feed.xml": {
-   "sha256": "e15dd8ae7b764681d8f5ae61c910642f9a9db37ddff7722e2f2675a5c79d2cc5",
-   "bytes": 22141
+   "sha256": "7215b2a6fc84b81dc7a8314ab66c7e559fa903b2b8f97d3d9d733e4ef9f0311e",
+   "bytes": 23752
   },
   "/privacy.html": {
    "sha256": "bd1ae96e9326f6c8a8b58d57ed1c98ae0d3193c87b04bc88c3c50642bc34c835",
