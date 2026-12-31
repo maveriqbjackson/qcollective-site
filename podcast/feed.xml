@@ -16,7 +16,7 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 31 Dec 2026 06:02:30 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:40:05 -0700</lastBuildDate>
     <item>
       <title>Eleven Days Before the Session: Your New Year&#x27;s Eve Civics Homework</title>
       <description>Read by an AI voice. Written and approved by maveriQ.
@@ -152,13 +152,17 @@ A short Christmas Eve episode. Congress overrode the veto, so the Epstein files 
     </item>
     <item>
       <title>Thanksgiving weekend: how the holiday came to be, and our AI rules scorecard</title>
-      <description>A Thanksgiving weekend episode. How the holiday actually came about, from the 1621 harvest at Plymouth to the 1941 law that fixed the date, a few real things worth being thankful for, and the scorecard we owed you on Colorado&#x27;s new AI decision rules.</description>
-      <itunes:summary>A Thanksgiving weekend episode. How the holiday actually came about, from the 1621 harvest at Plymouth to the 1941 law that fixed the date, a few real things worth being thankful for, and the scorecard we owed you on Colorado&#x27;s new AI decision rules.</itunes:summary>
+      <description>Read by an AI voice. Written and approved by maveriQ.
+
+A Thanksgiving weekend episode. How the holiday actually came about, from the 1621 harvest at Plymouth to the 1941 law that fixed the date, a few real things worth being thankful for, and the scorecard we owed you on Colorado&#x27;s new AI decision rules.</description>
+      <itunes:summary>Read by an AI voice. Written and approved by maveriQ.
+
+A Thanksgiving weekend episode. How the holiday actually came about, from the 1621 harvest at Plymouth to the 1941 law that fixed the date, a few real things worth being thankful for, and the scorecard we owed you on Colorado&#x27;s new AI decision rules.</itunes:summary>
       <link>https://theqcollective.org/podcast.html#thu-2026-11-29</link>
       <guid isPermaLink="false">theqcollective-powerback-thu-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 18:31:15 -0700</pubDate>
-      <enclosure url="https://theqcollective.org/podcast/episodes/thu-2026-11-29.mp3" length="152805" type="audio/mpeg"/>
-      <itunes:duration>0:13</itunes:duration>
+      <enclosure url="https://theqcollective.org/podcast/episodes/thu-2026-11-29-r202612312110.mp3" length="6500146" type="audio/mpeg"/>
+      <itunes:duration>9:02</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <itunes:episode>5</itunes:episode>
