@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 21:40 UTC",
- "commit": "fe89e87",
+ "generated": "2027-01-01 21:04 UTC",
+ "commit": "166923a",
  "note": "SHA-256 of every public file, rebuilt on every commit.",
  "files": {
   "/2e55fbe9ff6a6b789f7edb0402e33e9e.txt": {
@@ -112,8 +112,8 @@
    "bytes": 49040
   },
   "/contact.html": {
-   "sha256": "5e860bbace6eea6d414d8c53c8d567452d03c06202ac0e848808855de400761f",
-   "bytes": 36189
+   "sha256": "5aaa8b8019bf279854301f1f31fd44a98a34e7cf8dada07b360d4e6c9a1ad614",
+   "bytes": 36464
   },
   "/data/CO.json": {
    "sha256": "8d098dbe482e97b8baf0d16348518a1d70ef444c7016d1e95c83e8d0858dcaaa",
@@ -376,8 +376,8 @@
    "bytes": 23877
   },
   "/privacy.html": {
-   "sha256": "bd1ae96e9326f6c8a8b58d57ed1c98ae0d3193c87b04bc88c3c50642bc34c835",
-   "bytes": 40689
+   "sha256": "7568741637ffabae7aa3b64448341f0f1bb9c9330a4bc6e9226cc8e2e7708d6a",
+   "bytes": 41103
   },
   "/profile-coauthor.js": {
    "sha256": "a2dc6ece565bc532c41af2103901f60dba67345d3c047bd7ef1ea0622ca7e249",
